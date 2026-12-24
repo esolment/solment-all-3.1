@@ -79,7 +79,7 @@ Windows: DISM, Планировщик задач, PowerShell, нативные �
 | `node-modules-installer.zip` | папка `node_modules/` установщика |
 | `node-modules-system.zip` | папка `node_modules/` системы |
 
-`sollogon` (Sysinternals Autologon) в репозиторий и релизы не входит: скрипт сборки скачивает его с сайта Microsoft и проверяет контрольную сумму.
+`sollogon` (Sysinternals Autologon) в репозиторий и релизы не входит: скрипт сборки скачивает актуальную версию с сайта Microsoft по HTTPS. В Windows дополнительно проверяется цифровая подпись Microsoft, в Ubuntu подпись не проверяется.
 
 Пустые папки сохраняются с помощью файлов `.gitkeep`. Скрипт сборки удаляет их из результата.
 

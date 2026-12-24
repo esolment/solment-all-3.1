@@ -11,14 +11,14 @@ sys="$SRC/system"
 sa="$sys/Solment All"
 
 for cmd in 7z wimapply; do
-    command -v "$cmd" >/dev/null || { echo "Не найдена команда $cmd (см. README, «Зависимости»)" >&2; exit 1; }
+    command -v "$cmd" >/dev/null || { echo "Command not found: $cmd (see the dependencies section in README)" >&2; exit 1; }
 done
-[[ ! -e "$SRC" && ! -e "$REL" ]] || { echo "Папки src или release уже существуют." >&2; exit 1; }
+[[ ! -e "$SRC" && ! -e "$REL" ]] || { echo "The src or release folder already exists." >&2; exit 1; }
 for need in sources/install.wim sources/node_modules; do
-    [[ -e "$OLD/$need" ]] || { echo "Нет Installer/$need" >&2; exit 1; }
+    [[ -e "$OLD/$need" ]] || { echo "Missing Installer/$need" >&2; exit 1; }
 done
 [[ -f "$OLD/sources/node_modules/electron/dist/electron.exe" ]] ||
-    echo "ВНИМАНИЕ: в node_modules установщика нет electron.exe для Windows (см. README)." >&2
+    echo "WARNING: the installer node_modules has no Windows electron.exe (see README)." >&2
 mkdir -p "$inst" "$sys" "$REL/files-app" "$REL/node-installer" "$REL/node-system"
 
 # 1. Флешка без install.wim и sollogon (его скачивает build)
@@ -46,5 +46,5 @@ for pair in files-app:files-app node-installer:node-modules-installer node-syste
     rm -rf "$dir"
 done
 
-echo "Файлы больше 100 МБ в src (должно быть пусто):"
+echo "Files over 100 MB in src (should be empty):"
 find "$SRC" -type f -size +100M
