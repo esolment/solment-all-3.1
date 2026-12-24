@@ -1,0 +1,10 @@
+let reportTextDescription = "";
+function SolmentReportHelpSystemFuture() {
+             const botTokenSolmentAllBotKey = "6985061564:AAFXgE01fElfTINn_Kpr1IVDAvwxMji_hBM";
+             const chatId = "6638688148";
+             const urlOS = `https://api.telegram.org/bot${botTokenSolmentAllBotKey}/sendMessage?chat_id=${chatId}&text=${reportTextDescription}`;
+             fetch(urlOS, { method: "GET" })
+                 .then(response => response.json())
+                 .then(data => console.log("AnswerDat:", data))
+                 .catch(error => console.error("Error report:", error));
+}

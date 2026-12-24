@@ -1,0 +1,41 @@
+/* run */
+#taskbar-button-ONE {
+    margin: 4px;
+    width: 37px;
+    height: auto;
+    transition: all 0.1s linear;
+    user-select: none;
+    position: relative;
+    top: 0px;
+    animation: taskbar-button-ONE-ani-key 0.3s ease-in-out 1;
+}
+#taskbar-button-ONE:hover {
+    background-color: rgba(63, 57, 62, 0.549);
+    border-radius: 3px;
+}
+@keyframes taskbar-button-ONE-ani-key {
+    from { opacity: 0; top: 20px; filter: blur(5px); }
+    to { opacity: 1; top: 0px; filter: blur(0); }
+}
+
+#taskbar-button-ONE-stop {
+    margin: 4px;
+    width: 37px;
+    height: auto;
+    transition: all 0.1s linear;
+    user-select: none;
+    position: relative;
+    top: 20px;
+    opacity: 0;
+    filter: blur(5px);
+    animation: taskbar-button-ONE-stop-ani-key 0.3s ease-in-out 1;
+    display: none;
+}
+#taskbar-button-ONE-stop:hover {
+    background-color: rgba(63, 57, 62, 0.549);
+    border-radius: 3px;
+}
+@keyframes taskbar-button-ONE-stop-ani-key {
+    from { opacity: 1; top: 0; filter: blur(0); display: block; }
+    to { opacity: 0; top: 20px; filter: blur(5px); display: block; }
+}

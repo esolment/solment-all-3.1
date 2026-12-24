@@ -1,0 +1,290 @@
+@font-face {
+    src: url("Fonts/SegUIVar.ttf");
+    font-family: "seguivargetstarted";
+}
+#text-just-a-moment-in-getstarted-GetStarted {
+    color: white;
+    font-family: seguivargetstarted;
+    position: relative;
+    top: 315px;
+    font-size: 36px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+#text-lets-name-your-device-in-getstarted-GetStarted {
+    color: white;
+    font-family: seguivargetstarted;
+    position: fixed;
+    top: 110px;
+    left: 680px;
+    font-size: 40px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+#text-in-lets-name-your-device-start-text-make-in-getstaret-GetStarted {
+    top: 200px;
+    left: 680px;
+    color: white;
+    font-family: seguivargetstarted;
+    position: fixed;
+    font-size: 20px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#text-in-cant-contain-only-numbers-and-td-in-name-device-getstarted-GetStarted {
+    top: 480px;
+    left: 680px;
+    color: white;
+    font-family: seguivargetstarted;
+    position: fixed;
+    font-size: 20px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#text-set-up-for-personal-use-in-getstarted-GetStarted {
+    color: white;
+    font-family: seguivargetstarted;
+    font-size: 30px;
+    position: relative;
+    left: 20px;
+}
+
+#text-description-to-set-up-for-in-getstarted-GetStarted {
+    position: relative;
+    color: white;
+    left: 20px;
+    font-family: seguivargetstarted;
+    font-size: 15px;
+}
+
+#text-wifi-name-in-getstarted-GetStarted {
+    color: white;
+    font-family: seguivargetstarted;
+    position: fixed;
+    left: 680px;
+    top: 229px;
+    font-size: 20px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#text-wifi-password-in-getstarted-GetStarted {
+    color: white;
+    font-family: seguivargetstarted;
+    position: fixed;
+    left: 680px;
+    top: 443px;
+    font-size: 20px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#text-sign-in-in-sign-in-solment-bros-account-in-GetStarted {
+    color: white;
+    font-family: seguivargetstarted;
+    position: fixed;
+    left: 680px;
+    top: 350px;
+    font-weight: 900;
+    font-size: 38px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#text-no-account-one-getstarted-GetStarted {
+    color: white;
+    font-family: seguivargetstarted;
+    position: fixed;
+    left: 680px;
+    top: 520px;
+}
+
+#text-create-one-two-getstarted-GetStarted {
+    color: blue;
+    font-family: seguivargetstarted;
+    position: fixed;
+    left: 800px;
+    top: 520px;
+}
+#text-create-one-two-getstarted-GetStarted:hover {
+    color: rgb(23, 23, 117);
+}
+
+#text-forgot-password-two-getstarted-GetStarted {
+    color: blue;
+    font-family: seguivargetstarted;
+    position: fixed;
+    left: 680px;
+    top: 560px;
+    animation: text-forgot-password-two-getstarted-GetStarted-ani-Key 0.5s ease-in-out 1;
+}
+@keyframes text-forgot-password-two-getstarted-GetStarted-ani-Key {
+    from { opacity: 1; left: 800px; }
+    to { opacity: 1; left: 680px; }
+}
+#text-forgot-password-two-getstarted-GetStarted:hover {
+    color: rgb(11, 11, 143);
+}
+
+#text-enter-password-in-sign-in-solment-bros-account-in-GetStarted {
+    color: white;
+    font-family: seguivargetstarted;
+    position: fixed;
+    left: 680px;
+    top: 370px;
+    font-weight: 900;
+    font-size: 38px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#text-email-in-sign-in-solment-bros-account-in-GetStarted {
+    position: fixed;
+    color: white;
+    left: 720px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    font-size: 25px;
+    top: 350px;
+    font-family: seguivargetstarted;
+}
+
+#text-log-in-two-getstarted-GetStarted {
+    color: blue;
+    font-family: seguivargetstarted;
+    position: fixed;
+    left: 850px;
+    top: 520px;
+}
+#text-log-in-two-getstarted-GetStarted:hover {
+    color: rgb(23, 23, 117);
+}
+
+#text-show-password-one-getstarted-GetStarted {
+    color: white;
+    font-family: seguivargetstarted;
+    position: fixed;
+    left: 715px;
+    top: 520px;
+}
+
+#text-in-choose-privace-settings-for-your-device-getstaret-GetStarted {
+    top: 260px;
+    left: 680px;
+    color: white;
+    font-family: seguivargetstarted;
+    position: fixed;
+    font-size: 20px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#text-location-in-privacy-settings-GetStarted {
+    color: white;
+    font-family: seguivargetstarted;
+    position: relative;
+    left: 20px;
+    font-weight: 800;
+    font-size: 30px;
+    top: -10px;
+}
+
+#text-location-in-privacy-settings-description-GetStarted {
+    color: white;
+    font-family: seguivargetstarted;
+    position: relative;
+    left: 20px;
+    font-size: 20px;
+    font-weight: 300;
+    top: -90px;
+}
+
+#text-gaming-in-experience-game-GetStarted {
+    color: white;
+    font-family: seguivargetstarted;
+    position: relative;
+    top: -50px;
+    font-size: 24px;
+    left: 90px;
+}
+
+#text-school-in-experience-school-GetStarted {
+    color: white;
+    font-family: seguivargetstarted;
+    position: relative;
+    top: -65px;
+    font-size: 24px;
+    left: 90px;
+}
+
+#text-creativity-in-experience-creativity-GetStarted {
+    color: white;
+    font-family: seguivargetstarted;
+    position: relative;
+    top: -65px;
+    font-size: 24px;
+    left: 75px;
+}
+
+#text-thank-you-to-stop-getstarted-in-GetStarted {
+    color: white;
+    font-weight: 900;
+    font-size: 60px;
+    position: fixed;
+    left: 600px;
+    top: 200px;
+    font-family: seguivargetstarted;
+}
+
+#text-thank-you-for-your-part-and-tacs-one-GetStarted {
+    color: white;
+    font-size: 20px;
+    position: fixed;
+    left: 500px;
+    top: 350px;
+    font-family: seguivargetstarted;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#text-thank-you-for-your-part-and-tacs-two-GetStarted {
+    color: white;
+    font-size: 20px;
+    position: fixed;
+    left: 530px;
+    top: 400px;
+    font-family: seguivargetstarted;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#text-solment-all-three-in-load-screen-in-GetStarted {
+    color: white;
+    font-family: seguivargetstarted;
+    text-align: center;
+    font-size: 140px;
+    animation: text-solment-all-three-in-load-screen-in-GetStarted-ani-Key 0.8s ease-in-out 1;
+}
+@keyframes text-solment-all-three-in-load-screen-in-GetStarted {
+    from { opacity: 0; font-size: 90px; }
+    to { opacity: 1; font-size: 140px; }
+}
+
+#text-dont-turn-off-your-pc-GetStarted {
+    color: white;
+    font-family: seguivargetstarted;
+    font-size: 30px;
+    position: relative;
+    bottom: 10px;
+    text-align: center;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#text-dont-turn-off-your-pc-two-GetStarted {
+    color: white;
+    font-family: seguivargetstarted;
+    font-size: 30px;
+    position: relative;
+    bottom: 10px;
+    text-align: center;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#text-hi-white-in-the-black-screen-in-GetStarted {
+    font-family: seguivargetstarted;
+    color: white;
+    font-size: 50px;
+    text-align: center;
+    position: relative;
+    top: 280px;
+}

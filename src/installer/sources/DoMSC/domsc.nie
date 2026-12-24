@@ -1,0 +1,23 @@
+// if the value is 1, the component is missing, if the value is 2, the file is running.
+
+let DOMSC_INF_ERDI = 1;
+
+let StSeJt_DoMSC = 1;
+let SystemAll3_DoMSC = 1;
+
+setTimeout(() => {
+    if (StSeJt_DoMSC == 1) {
+        DOMSC_INF_ERDI = 2;
+    }
+    if (SystemAll3_DoMSC == 1) {
+        DOMSC_INF_ERDI = 2;
+    } 
+}, 3000);
+
+setInterval (() => {
+    if (DOMSC_INF_ERDI == 2) {
+        console.log("HARD_ERROR");
+        BSOD_HARD_ERROR_START_VALUE = 2;
+        HARD_ERROR_CODE = "FAILED_DOMSC_COMPONENT";
+    }
+}, 4000);

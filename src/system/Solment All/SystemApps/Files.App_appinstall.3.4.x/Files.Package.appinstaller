@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AppInstaller
+	Uri="https://cdn.files.community/files/stable/Files.Package.appinstaller"
+	Version="3.4.1.0" xmlns="http://schemas.microsoft.com/appx/appinstaller/2018">
+	<MainBundle
+		Name="Files"
+		Version="3.4.1.0"
+		Publisher="CN=Yair Aichenbaum, O=Yair Aichenbaum, L=Baltimore, S=Maryland, C=US"
+		Uri="S:\install\Files.Package_3.4.x_x64_arm64_Stable\Files.Package_3.4.1.0_x64_arm64_Stable.msixbundle" />
+	<Dependencies>
+		<Package
+			Name="Microsoft.VCLibs.140.00"
+			Publisher="CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+			ProcessorArchitecture="arm64"
+			Uri="https://cdn.files.community/files/stable/Files.Package_3.4.1.0_Stable_Test/Dependencies/ARM64/Microsoft.VCLibs.ARM64.14.00.appx"
+			Version="14.0.30704.0" />
+		<Package
+			Name="Microsoft.VCLibs.140.00"
+			Publisher="CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+			ProcessorArchitecture="x64"
+			Uri="https://cdn.files.community/files/stable/Files.Package_3.4.1.0_Stable_Test/Dependencies/x64/Microsoft.VCLibs.x64.14.00.appx"
+			Version="14.0.30704.0" />
+		<Package
+			Name="Microsoft.WindowsAppRuntime.1.5"
+			Publisher="CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+			ProcessorArchitecture="x64"
+			Uri="https://cdn.files.community/files/stable/Files.Package_3.4.1.0_Stable_Test/Dependencies/x64/Microsoft.WindowsAppRuntime.1.5.msix"
+			Version="5001.119.156.0" />
+		<Package
+			Name="Microsoft.WindowsAppRuntime.1.5"
+			Publisher="CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+			ProcessorArchitecture="arm64"
+			Uri="https://cdn.files.community/files/stable/Files.Package_3.4.1.0_Stable_Test/Dependencies/ARM64/Microsoft.WindowsAppRuntime.1.5.msix"
+			Version="5001.119.156.0" />
+		<Package
+			Name="Microsoft.VCLibs.140.00.UWPDesktop"
+			Publisher="CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+			ProcessorArchitecture="arm64"
+			Uri="https://cdn.files.community/files/stable/Files.Package_3.4.1.0_Stable_Test/Dependencies/ARM64/Microsoft.VCLibs.ARM64.14.00.Desktop.appx"
+			Version="14.0.30704.0" />
+		<Package
+			Name="Microsoft.VCLibs.140.00.UWPDesktop"
+			Publisher="CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+			ProcessorArchitecture="x64"
+			Uri="https://cdn.files.community/files/stable/Files.Package_3.4.1.0_Stable_Test/Dependencies/x64/Microsoft.VCLibs.x64.14.00.Desktop.appx"
+			Version="14.0.30704.0" />
+	</Dependencies>
+	<UpdateSettings>
+		<OnLaunch
+			HoursBetweenUpdateChecks="255" />
+	</UpdateSettings>
+</AppInstaller>

@@ -1,0 +1,16 @@
+function buttonCloseRunSolmentAll() {
+    document.getElementById("containerStarter-run-SolmentAll").innerHTML = " <link rel='stylesheet' href='SystemAll3/SisAsa/runS - 13.10.2023/Starter-Breaker/run-stopPosition.css'>";
+    document.getElementById("run-SolmentAll").setAttribute("class", "run-SolmentAll-stopPosition");
+    }
+document.addEventListener('keydown', function(event) {
+    if (event.altKey && event.code === 'KeyR') {
+        document.getElementById("containerStarter-run-SolmentAll").innerHTML = " <link rel='stylesheet' href='SystemAll3/SisAsa/runS - 13.10.2023/Starter-Breaker/run-startPosition.css'>";
+        document.getElementById("run-SolmentAll").setAttribute("class", "run-SolmentAll-startPosition");
+        var btn = document.createElement("IMG");
+        btn.id = "start-menu-taskbar-button-start-two";
+        btn.src = "SystemAll3/LogImg/run.png";
+        btn.ondragstart = "hopend(event)";
+        btn.draggable = "true";
+        document.getElementById("taskbar").appendChild(btn);
+    }
+});

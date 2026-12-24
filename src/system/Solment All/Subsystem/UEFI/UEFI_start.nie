@@ -1,0 +1,62 @@
+let SYSTEM_TEMP_TYPE_ROOTFATSYSLOADER = 0;
+setTimeout(() => {
+    if (SOLMENTALL_RE_AUTO_LOAD_SOS_LOAD_TYPE == 2) {
+        SOLMENTALL_RE_AUTOMATIC_RECOVERY_NOTIFICATION_START_DEATH_TYPE = 1;
+        // off installer
+        setTimeout (() => {
+            document.getElementById("contianerBreakerStarterDesktop-SolmentAll").innerHTML = "<link rel='stylesheet' href='SystemAll3/SysRoot96/-rd-desktop-sol-desV-2.0.css'>";
+        }, 100);
+        document.getElementById("SHUTDOWN_ROOT_SUBSYSTEM_SCREEN_SYS_BLOKER_USERNIT").style.zIndex = "9999999999999999999999999999999999999999999999999999999999999999999999999999999999";
+        document.getElementById("SHUTDOWN_ROOT_SUBSYSTEM_SCREEN_SYS_BLOKER_USERNIT").style.display = "block";
+        document.getElementById("SHUTDOWN_ROOT_SUBSYSTEM_SCREEN_SYS_BLOKER_USERNIT").style.backgroundColor = "black";
+        setTimeout(() => {
+            document.getElementById("SHUTDOWN_ROOT_SUBSYSTEM_SCREEN_SYS_BLOKER_USERNIT").innerHTML = "<img id='SHUTDOWNBOOT_MAIN_IMAGE_LOGO_SA_ITA_ROOT' src='Subsystem/UEFI/uefiImg/SolmentAlllog.png'></img><br><div id='b20389274382982938BOC-392'></div>";
+            setTimeout(() => {
+                document.getElementById("b20389274382982938BOC-392").innerHTML = "<img id='image-two-oneStart_ROOT_SHUT_MAIN' src='Subsystem/UEFI/uefiImg/setup-load.gif'></img>";
+
+                if (SOLMENTALL_RE_AUTO_LOAD_T_SH == 2) {
+                    STSEJT_START_TESTER_NIE = 1;
+                            // block BSOD
+                            BSOD_HARD_ERROR_START_VALUE = 1;
+                            DOMSC_INF_ERDI = 1;
+                            // end block BSOD
+                            setTimeout(() => {
+                                document.getElementById("SHUTDOWN_ROOT_SUBSYSTEM_SCREEN_SYS_BLOKER_USERNIT").innerHTML = "<div id='system-diagnostics-black-screen-load_RE'></div><img src='Solment All 3.1 Present.png' id='image-one-oneStart-two_RE'><img src='Web/Animation/Getting ready.gif' id='image-two-oneStart_RE'><span id='text-preparing-diagnostic_RE'>Preparing automatic repair</span>";
+                                setTimeout(() => {
+                                    document.getElementById("SHUTDOWN_ROOT_SUBSYSTEM_SCREEN_SYS_BLOKER_USERNIT").innerHTML = "<img src='Solment All 3.1 Present.png' id='image-one-oneStart-two-no-ani-close_RE'><img src='Web/Animation/Getting ready.gif' id='image-two-oneStart_RE'><span id='text-preparing-diagnostic_RE'>Preparing automatic repair</span>";
+                                    setTimeout(() => {
+                                        document.getElementById("SHUTDOWN_ROOT_SUBSYSTEM_SCREEN_SYS_BLOKER_USERNIT").innerHTML = "<div id='system-diagnostics-black-screen-load_RE'></div><img src='Solment All 3.1 Present.png' id='image-one-oneStart-two-no-ani-close_RE'><img src='Web/Animation/Getting ready.gif' id='image-two-oneStart_RE'><span id='text-preparing-diagnostic_RE'>Diagnosing your PC</span>";
+                                        setTimeout(() => {
+                                            document.getElementById("SHUTDOWN_ROOT_SUBSYSTEM_SCREEN_SYS_BLOKER_USERNIT").innerHTML = "<img src='Solment All 3.1 Present.png' id='image-one-oneStart-two-no-ani-close_RE'><img src='Web/Animation/Getting ready.gif' id='image-two-oneStart_RE'><span id='text-preparing-diagnostic_RE'>Diagnosing your PC</span>";
+                                            systemScannowUtilitySystemFilesScan();
+                                        }, 2000);
+                                    }, 9000);
+                                }, 1400);
+                            }, 4000);
+                    
+                }
+            }, 1100);
+        }, 999);
+    
+    }
+}, 100);
+
+
+function systemScannowUtilitySystemFilesScan() {
+    // Computer, system diagnostic code:
+    // DoMSC
+    DOMSC_INF_ERDI = 1;
+    StSeJt_DoMSC = 1;
+    SystemAll3_DoMSC = 1;
+    // BSOD_HARD_ERROR
+    BSOD_HARD_ERROR_START_VALUE = 1;
+    setTimeout(() => {
+        document.getElementById("SHUTDOWN_ROOT_SUBSYSTEM_SCREEN_SYS_BLOKER_USERNIT").innerHTML = "";
+        setTimeout(SolREAutomaticRecoveryWindow, 2000);
+        setTimeout(() => {
+            document.getElementById("SHUTDOWN_ROOT_SUBSYSTEM_SCREEN_SYS_BLOKER_USERNIT").style.zIndex = "0";
+            document.getElementById("SHUTDOWN_ROOT_SUBSYSTEM_SCREEN_SYS_BLOKER_USERNIT").style.display = "none";
+            document.getElementById("SHUTDOWN_ROOT_SUBSYSTEM_SCREEN_SYS_BLOKER_USERNIT").style.backgroundColor = "black";
+        }, 2000);
+    }, 9000);
+}

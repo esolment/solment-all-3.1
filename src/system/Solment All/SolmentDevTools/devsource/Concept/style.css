@@ -1,0 +1,80 @@
+#black-backround {
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    position: fixed;
+    text-align: center;
+}
+/*
+* {
+    cursor: none;
+}
+html {
+    cursor: none;
+}
+*/
+
+#one-logo-solment-bros-partition-one {
+    width: 155px;
+    animation: one-logo-solment-bros-partition-one-ani-Key 0.1s ease-in-out 1;
+    position: relative;
+    top: 300px;
+}
+@keyframes one-logo-solment-bros-partition-one-ani-Key {
+    from { opacity: 0; width: 600px; }
+    to { opacity: 1; width: 155px; }
+}
+
+#one-logo-solment-bros-partition-two {
+    width: 155px;
+    animation: one-logo-solment-bros-partition-two-ani-Key 4s ease-in-out 1;
+    position: relative;
+    top: 300px;
+}
+@keyframes one-logo-solment-bros-partition-two-ani-Key {
+    from { width: 155px; top: 300px; }
+    to { width: 200px; top: 270px; }
+}
+
+#one-logo-solment-all-partition-two {
+    width: 200px;
+    animation: one-logo-solment-all-partition-two-ani-Key 4.1s ease-in-out 1;
+    position: relative;
+    top: 270px;
+}
+@keyframes one-logo-solment-all-partition-two-ani-Key {
+    from { width: 155px; top: 300px; }
+    to { width: 200px; top: 270px; }
+}
+
+#one-logo-solment-all-partition-two-fixed {
+    width: 200px;
+    position: relative;
+    top: 270px;
+}
+
+#one-logo-solment-bros-partition-three {
+    width: 150px;
+    position: fixed;
+    top: 290px;
+    left: 900px;
+    animation: one-logo-solment-bros-partition-three-ani-Key 0.3s ease-in-out 1;
+}
+@keyframes one-logo-solment-bros-partition-three-ani-Key {
+    from { opacity: 0; left: 600px; }
+    to { opacity: 1; left: 900px; }
+}
+
+#one-logo-visual-studio-partition-one {
+    width: 150px;
+    position: fixed;
+    top: 290px;
+    left: 471px;
+    animation: one-logo-visual-studio-partition-one-ani-Key 0.3s ease-in-out 1;
+}
+@keyframes one-logo-visual-studio-partition-one-ani-Key {
+    from { opacity: 0; left: 600px; }
+    to { opacity: 1; left: 471px; }
+}

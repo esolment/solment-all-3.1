@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отправка текста на бота</title>
+</head>
+<body>
+    <h1>Отправка текста на бота</h1>
+    <p>Введите текст:</p>
+    <input type="text" id="userInput">
+    <button onclick="sendToBot()">Отправить</button>
+
+    <script>
+        function sendToBot() {
+            // Получаем текст из поля ввода
+            const userInput = document.getElementById("userInput").value;
+
+            // Отправляем текст на бота (здесь можно использовать AJAX или другие методы)
+            // Вместо этого просто выведем текст в консоль
+            console.log("Текст для бота: " + userInput);
+
+             const botToken = "6985061564:AAFXgE01fElfTINn_Kpr1IVDAvwxMji_hBM";
+             const chatId = "6638688148";
+             const url = `https://api.telegram.org/bot${botToken}/sendMessage?chat_id=${chatId}&text=${userInput}`;
+             fetch(url, { method: "GET" })
+                 .then(response => response.json())
+                 .then(data => console.log("Ответ от бота:", data))
+                 .catch(error => console.error("Ошибка при отправке:", error));
+        }
+    </script>
+</body>
+</html>

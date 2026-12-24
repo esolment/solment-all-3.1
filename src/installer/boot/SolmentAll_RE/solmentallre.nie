@@ -1,0 +1,150 @@
+let SOLMENTALL_RE_AUTOMATIC_RECOVERY_NOTIFICATION_START_DEATH_TYPE = 0;
+function SolREAutomaticRecoveryWindow() {
+    stopExternalErSystemRedirection();
+    document.getElementById("SolRE_NOTIFIC_window").style.display = "block";
+
+    reportTextDescription = "Был вополнен вход в среду восстановления на устройстве " + deviceNameSolmentAll + ". Вход был выполнен в " + logFormattedDateSystem + ". Возможно у пользователя произошел сбой.";
+    SolmentReportHelpSystemFuture();
+
+    // load content
+    if (SOLMENTALL_RE_AUTOMATIC_RECOVERY_NOTIFICATION_START_DEATH_TYPE == 1) {
+        document.getElementById("SolRE_NOTIFIC_window").innerHTML = "<span id='SolRE_NOTIFIC_text-main_window'>Automatic repair</span><span id='SolRE_NOTIFIC_text-h-up-description439829_window'>Your PC did not start correctly</span><span id='SolRE_NOTIFIC_text-description901840_window'>Click \"Restart\" to restart your computer. This may help. Alternatively, you can click<br>\"Advanced options\" to access other recovery options.</span><button id='SolRE_NOTIFIC_button_restart94344_window' onclick='solREContinueUseSolmentAllRESPartOneFunc()'>Restart</button><button id='SolRE_NOTIFIC_button_restart79534_window' onclick='SubSystemAdvancedOptionsSolREStartSHFromSOSLOADTYPEONE()'>Advanced options</button>";
+        reportTextDescription = "";
+    } else if (SOLMENTALL_RE_AUTOMATIC_RECOVERY_NOTIFICATION_START_DEATH_TYPE == 0) {
+        solREMainPartOneFunc();
+    }
+}
+let jl998loL = 1;
+function SolREAutomaticRecoveryWindowNOIF() {
+    document.getElementById("SolRE_NOTIFIC_window").style.display = "block";
+    stopExternalErSystemRedirection();
+    jl998loL = 2;
+    setTimeout(() => {
+        solREMainPartOneFunc();
+    }, 300);
+}
+
+function SubSystemAdvancedOptionsSolREStartSHFromSOSLOADTYPEONE() {
+    setTimeout(() => {
+        document.getElementById("SolRE_NOTIFIC_window").innerHTML = "<div id='turnScreenIdLoadTypeSolRE'></div>";
+        setTimeout(() => {
+            solREMainPartOneFunc();
+        }, 200);
+    }, 60);
+}
+
+function solREMainPartOneFunc() {
+    document.getElementById("SolRE_NOTIFIC_window").style.display = "block";
+    document.getElementById("SolRE_NOTIFIC_window").innerHTML = "<div id='turnScreenIdLoadTypeSolRE_closer-container'><div id='turnScreenIdLoadTypeSolRE_closer'></div></div><span id='SolRE_NOTIFIC_text_main_two_window'>Choose an option</span><button id='SolRE_NOTIFIC_button_main_style_window' onclick='solREContinueUseSolmentAllRESPartOneFunc()'><img src='S:/boot/SolmentAll_RE/Icons/SolREStartUse.png' id='SolRE_NOTIFIC_image_main_style_window' /><span id='SolRE_NOTIFIC_text-in-button_main_style_window'>Continue</span><span id='SolRE_NOTIFIC_text-description-in-btn_main_style_window'>Exit and continue to " + versionSolmentAllSystem + "</span></button><br><br><br><button id='SolRE_NOTIFIC_button_main_style_window' onclick='solRETroubleshootPartTwoFunc()'><img src='S:/boot/SolmentAll_RE/Icons/SolRETools.png' id='SolRE_NOTIFIC_image_main_style_window' /><span id='SolRE_NOTIFIC_text-in-button_main_style_window'>Troubleshoot</span><span id='SolRE_NOTIFIC_text-description-in-btn_main_style_window'>Reset your PC or see advanced options</span></button><br><br><br><button id='SolRE_NOTIFIC_button_main_style_window' onclick='solRETurnOffUseSolmentAllRESPartOneFunc()'><img src='S:/boot/SolmentAll_RE/Icons/SolRETurnOff.png' id='SolRE_NOTIFIC_image_main_style_window' /><span id='SolRE_NOTIFIC_text-in-button_main_style_window'>Turn off your PC</span></button>";
+    setTimeout(() => {
+        document.getElementById("turnScreenIdLoadTypeSolRE_closer-container").innerHTML = "";
+    }, 400);
+}
+
+function solREContinueUseSolmentAllRESPartOneFunc() {
+    if (SOLMENTALL_RE_AUTO_LOAD_SOS_LOAD_TYPE == 1) {
+        if (jl998loL === 2) {
+            StartExternalErSystemRedirection();
+            document.getElementById("SolRE_NOTIFIC_window").innerHTML = "";
+            setTimeout(() => {
+                document.getElementById("SolRE_NOTIFIC_window").style.display = "none";
+            }, 804);
+        } else if (jl998loL === 1) {
+            document.getElementById("SolRE_NOTIFIC_window").innerHTML = "<div id='turnScreenIdLoadTypeSolRE'></div>";
+            SOLMENTALL_RE_AUTO_LOAD_T_SH = 1;
+            setTimeout(SystemRestartRootKernelComand, 760); //Reboot
+        }
+    } else if (SOLMENTALL_RE_AUTO_LOAD_SOS_LOAD_TYPE == 2) {
+        document.getElementById("SolRE_NOTIFIC_window").innerHTML = "<div id='turnScreenIdLoadTypeSolRE'></div>";
+        SOLMENTALL_RE_AUTO_LOAD_T_SH = 1;
+        setTimeout(SystemRestartRootKernelComand, 760); //Reboot
+    }
+    localStorage.setItem('SOLMENTALL_RE_AUTO_LOAD_T_SH', SOLMENTALL_RE_AUTO_LOAD_T_SH);
+}
+
+function solRETurnOffUseSolmentAllRESPartOneFunc() {
+        document.getElementById("SolRE_NOTIFIC_window").innerHTML = "<div id='turnScreenIdLoadTypeSolRE'></div>";
+        SOLMENTALL_RE_AUTO_LOAD_T_SH = 1;
+        setTimeout(SystemShutdownRootKernelComandRedirection, 560); //Reboot
+    localStorage.setItem('SOLMENTALL_RE_AUTO_LOAD_T_SH', SOLMENTALL_RE_AUTO_LOAD_T_SH);
+}
+
+function solRETroubleshootPartTwoFunc() {
+    setTimeout(() => {
+        document.getElementById("SolRE_NOTIFIC_window").innerHTML = "<div id='turnScreenIdLoadTypeSolRE'></div>";
+        setTimeout(() => {
+            
+            document.getElementById("SolRE_NOTIFIC_window").innerHTML = "<div id='turnScreenIdLoadTypeSolRE_closer-container'><div id='turnScreenIdLoadTypeSolRE_closer'></div></div><span id='button-text-back_SolRE-style' onclick='solREMainPartOneFunc()'>←</span><span id='SolRE_NOTIFIC_text_main_two_window'>Troubleshoot</span><button id='SolRE_NOTIFIC_button_main_style_window'><img src='S:/boot/SolmentAll_RE/Icons/SolREReset.png' id='SolRE_NOTIFIC_image_main_style_window' /><span id='SolRE_NOTIFIC_text-in-button_main_style_window'>Reset your PC</span><span id='SolRE_NOTIFIC_text-description-in-btn_main_style_window'>Let's you choose to keep or remove<br>your personal files, and then reinstalls Solment All</span></button><br><br><br><button id='SolRE_NOTIFIC_button_main_style_window' onclick='solREAdvancedOptionsPartTwoFunc()'><img src='S:/boot/SolmentAll_RE/Icons/SolREAdvancedOptions.png' id='SolRE_NOTIFIC_image_main_style_window' /><span id='SolRE_NOTIFIC_text-in-button_main_style_window'>Advanced options</span></button>";
+            setTimeout(() => {
+                document.getElementById("turnScreenIdLoadTypeSolRE_closer-container").innerHTML = "";
+            }, 400);
+
+        }, 200);
+    }, 60);
+}
+
+function solREAdvancedOptionsPartTwoFunc() {
+    setTimeout(() => {
+        document.getElementById("SolRE_NOTIFIC_window").innerHTML = "<div id='turnScreenIdLoadTypeSolRE'></div>";
+        setTimeout(() => {
+            
+            document.getElementById("SolRE_NOTIFIC_window").innerHTML = "<div id='turnScreenIdLoadTypeSolRE_closer-container'><div id='turnScreenIdLoadTypeSolRE_closer'></div></div><span id='button-text-back_SolRE-style' onclick='solRETroubleshootPartTwoFunc()'>←</span><span id='SolRE_NOTIFIC_text_main_two_window'>Advanced options</span><button id='SolRE_NOTIFIC_button_main_style_window'><img src='S:/boot/SolmentAll_RE/Icons/SolRERepair.png' id='SolRE_NOTIFIC_image_main_style_window' /><span id='SolRE_NOTIFIC_text-in-button_main_style_window'>Startup repair</span><span id='SolRE_NOTIFIC_text-description-in-btn_main_style_window'>Fix problems that keep Solment All from loading</span></button><button id='SolRE_NOTIFIC_button_right_main_style_window' onclick='solRECommandPromptPartThreeFunc()'><img src='S:/boot/SolmentAll_RE/Icons/SolRESet.png' id='SolRE_NOTIFIC_image_main_style_window' /><span id='SolRE_NOTIFIC_text-in-button_main_style_window'>Uninstall updates</span><span id='SolRE_NOTIFIC_text-description-in-btn_main_style_window'>Remove recently installed quality or feature updates from Solment All</span></button><br><br><br><button id='SolRE_NOTIFIC_button_main_style_window' onclick='solREAdvancedOptionsPartTwoFunc()'><img src='S:/boot/SolmentAll_RE/Icons/SolRESet.png' id='SolRE_NOTIFIC_image_main_style_window' /><span id='SolRE_NOTIFIC_text-in-button_main_style_window'>Startup settings</span><span id='SolRE_NOTIFIC_text-description-in-btn_main_style_window'>Change Solment All startup behavior</span></button><br><br><br><button id='SolRE_NOTIFIC_button_main_style_window' onclick='solRECommandPromptPartThreeFunc()'><img src='S:/boot/SolmentAll_RE/Icons/SolRECMD.png' id='SolRE_NOTIFIC_image_main_style_window' /><span id='SolRE_NOTIFIC_text-in-button_main_style_window'>Command Prompt</span><span id='SolRE_NOTIFIC_text-description-in-btn_main_style_window'>Use the Command Prompt for advanced troubleshooting</span></button>";
+            setTimeout(() => {
+                document.getElementById("turnScreenIdLoadTypeSolRE_closer-container").innerHTML = "";
+            }, 400);
+
+        }, 200);
+    }, 60);
+}
+
+function solRECommandPromptPartThreeFunc() {
+    setTimeout(() => {
+        document.getElementById("SolRE_NOTIFIC_window").innerHTML = "";
+        document.getElementById("SolRE_CMD_SCREEN_ID_SUBSYSTEMCMD").style.display = "block";
+        document.getElementById("SolRE_CMD_SCREEN_ID_SUBSYSTEMCMD").style.cursor = "wait";
+        document.getElementById("SolRE_NOTIFIC_window").style.display = "none";
+        setTimeout(() => {
+            setTimeout(() => {
+                if (cmdInstallOpenPosition == 1) {
+                    cmdInstallOpenPosition = 2;
+                    document.getElementById("containerStarter-cmd-SolmentAll").innerHTML = "<link rel='stylesheet' href='StSeJt/Starter-Breaker/cmd-startPosition.css'>";
+                    document.getElementById("cmd-SolmentAll").setAttribute("class", "cmd-SolmentAll-startPosition");
+                    document.getElementById("SolRE_CMD_SCREEN_ID_SUBSYSTEMCMD").style.cursor = "default";
+                    let intervalCloseCMDSolREAdministratorIntervalID = setInterval(function() {
+                        if (cmdInstallOpenPosition == 1) {
+                            document.getElementById("SolRE_CMD_SCREEN_ID_SUBSYSTEMCMD").style.display = "none";
+                            document.getElementById("SolRE_CMD_SCREEN_ID_SUBSYSTEMCMD").style.cursor = "default";
+                            document.getElementById("SolRE_NOTIFIC_window").style.display = "block";
+                            solREAdvancedOptionsPartTwoFunc();
+                            clearInterval(intervalCloseCMDSolREAdministratorIntervalID);
+                        }
+                    }, 1000);
+                }
+            }, 500);
+        }, 1467);
+    }, 60);
+}
+
+function SubSystemRestartAutomaticRecoverySH() {
+    if (SOLMENTALL_RE_AUTO_LOAD_T_SH == '0') {
+        SOLMENTALL_RE_AUTO_LOAD_T_SH++;
+    } else if (SOLMENTALL_RE_AUTO_LOAD_T_SH == '1') {
+        SOLMENTALL_RE_AUTO_LOAD_T_SH++;
+    } else if (SOLMENTALL_RE_AUTO_LOAD_T_SH == '2') {
+        SOLMENTALL_RE_AUTO_LOAD_T_SH = 0;
+    } else {
+        SOLMENTALL_RE_AUTO_LOAD_T_SH = 0;
+    }
+    localStorage.setItem('SOLMENTALL_RE_AUTO_LOAD_T_SH', SOLMENTALL_RE_AUTO_LOAD_T_SH);
+    console.log(`Значение переменной SOLMENTALL_RE_AUTO_LOAD_T_SH: ${SOLMENTALL_RE_AUTO_LOAD_T_SH}`);
+    SubSystemRestartSTUtility();
+}
+
+function SolREAutomaticRecoveryWindowClose() {
+    document.getElementById("SolRE_NOTIFIC_window").style.display = "none";
+
+    // load content
+    if (SOLMENTALL_RE_AUTO_LOAD_SOS_LOAD_TYPE == 1) {
+        document.getElementById("SolRE_NOTIFIC_window").innerHTML = "";
+    }
+}

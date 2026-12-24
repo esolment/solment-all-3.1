@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Поиск по приложениям</title>
+  <style>
+    #search {
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <input type="text" id="search" placeholder="Введите название приложения для поиска">
+  <div id="content">
+    <div class="app">
+      <h2>Камера</h2>
+      <p>Хорошая камера</p>
+    </div>
+    <div class="app">
+      <h2>CsGo</h2>
+      <p>крутая игра</p>
+    </div>
+    <div class="app">
+      <h2>chrome</h2>
+      <p>быстрый браузер</p>
+    </div>
+  </div>
+
+  <script>
+    const search = document.getElementById('search');
+    const content = document.getElementById('content');
+    const apps = content.getElementsByClassName('app');
+
+    search.addEventListener('keyup', () => {
+      const term = search.value.toLowerCase();
+
+      for (let i = 0; i < apps.length; i++) {
+        const app = apps[i];
+        const name = app.getElementsByTagName('h2')[0].innerText.toLowerCase();
+        const description = app.getElementsByTagName('p')[0].innerText.toLowerCase();
+
+        if (name.includes(term) || description.includes(term)) {
+          app.style.display = 'block';
+        } else {
+          app.style.display = 'none';
+        }
+      }
+    });
+  </script>
+</body>
+</html>

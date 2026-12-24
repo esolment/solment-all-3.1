@@ -1,0 +1,2 @@
+Solment All Update logs are now generated using ETW (Event Tracing for Solment All).
+Please run the Get-SolmentAllUpdateLog cmd command to convert ETW traces into a readable SolmentAllUpdate.log.

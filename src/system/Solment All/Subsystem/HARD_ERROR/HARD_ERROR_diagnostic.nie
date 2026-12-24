@@ -1,0 +1,137 @@
+let externalErSystemHardErrorStartPSTNBool = 0;
+function StartExternalErSystem() {
+externalErSystemHardErrorStartPSTNBool = 0;
+BSOD_HARD_ERROR_START_VALUE = 1;
+let mainIntervalDiagnosticsSystemHardErrorH1RootStateOnePage = setInterval (function() {
+    if (externalErSystemHardErrorStartPSTNBool == 0) {
+
+    if (BSOD_HARD_ERROR_START_VALUE == 2) {
+        BSOD_HARD_ERROR_START_VALUE = 1;
+        document.getElementById("BSOD_window").style.display = "block";
+        document.getElementById("BSOD_window").style.position = "fixed";
+        document.getElementById("BSOD_window").style.zIndex = "999999999999999999999999999999999999999999999999999999999999999999999999999999999";
+
+        let completeProcentBSOD_HARD_ERROR_PROCENT = 0;
+        document.getElementById("BSOD_HARD_ERROR_STOP_CODE").innerHTML = HARD_ERROR_CODE;
+        
+        setTimeout(() => {
+            BSODRepeatNumber++;
+            localStorage.setItem('BSODRepeatNumber', BSODRepeatNumber);
+        }, 500);
+
+        // off errors DoMSC
+        DOMSC_INF_ERDI = 1;
+
+        StSeJt_DoMSC = 2;
+        SystemAll3_DoMSC = 2;
+        // end off errors DoMSC
+
+        // add data error to log
+        HARD_ERROR_989389898982_DATE_49838 = logFormattedDateSystem;
+        HARD_ERROR_8938937438_ERROR_CODE_93399 = HARD_ERROR_CODE;
+        if (HARD_ERROR_CODE === 'FAILED_DOMSC_COMPONENT') {
+            HARD_ERROR_94729834_CRITICAL_PROCESS_973839 = 'domsc.nie';
+        } else if (HARD_ERROR_CODE === 'CRITICAL_COMPATIBILITY_KERNEL') {
+            HARD_ERROR_94729834_CRITICAL_PROCESS_973839 = 'UserAgent';
+        } else if (HARD_ERROR_CODE === 'CRITICAL_PROCESS_DIED') {
+            HARD_ERROR_94729834_CRITICAL_PROCESS_973839 = 'UNDEFINED_ERROR';
+        } else if (HARD_ERROR_CODE === 'BST_FAULT_NONPAGED_AREA') {
+            HARD_ERROR_94729834_CRITICAL_PROCESS_973839 = 'autoloadt.nie'
+        } else {
+            HARD_ERROR_94729834_CRITICAL_PROCESS_973839 = 'UNDEFINED_ERROR';
+        }
+
+        function updateCompleteHARDERROR() {
+            completeProcentBSOD_HARD_ERROR_PROCENT += 10;
+            if (completeProcentBSOD_HARD_ERROR_PROCENT == 100) {
+                clearInterval(completeHARD_ERRORintervalUpdate);
+                setTimeout(() => {
+                    BSODSystemRebootDiagnostics();
+                }, 681);
+            }
+            document.getElementById("completeProcentBSOD_HARD_ERROR").textContent = `${completeProcentBSOD_HARD_ERROR_PROCENT}`;
+        }
+        let completeHARD_ERRORintervalUpdate = setInterval(updateCompleteHARDERROR, 400);
+        console.log("BSoD_HARD_ERROR");
+
+        // SolmentAll_RE
+        if (SOLMENTALL_RE_AUTO_LOAD_T_SH == '0') {
+            SOLMENTALL_RE_AUTO_LOAD_T_SH++;
+        } else if (SOLMENTALL_RE_AUTO_LOAD_T_SH == '1') {
+            SOLMENTALL_RE_AUTO_LOAD_T_SH++;
+        } else if (SOLMENTALL_RE_AUTO_LOAD_T_SH == '2') {
+            SOLMENTALL_RE_AUTO_LOAD_T_SH = 0;
+        } else {
+            SOLMENTALL_RE_AUTO_LOAD_T_SH = 0;
+        }
+        localStorage.setItem('SOLMENTALL_RE_AUTO_LOAD_T_SH', SOLMENTALL_RE_AUTO_LOAD_T_SH);
+        console.log(`Значение переменной SOLMENTALL_RE_AUTO_LOAD_T_SH: ${SOLMENTALL_RE_AUTO_LOAD_T_SH}`);
+        // end SolmnetAll_RE
+    } else {
+        
+    }
+} else if (externalErSystemHardErrorStartPSTNBool == 1) {
+    console.log("externalErSystem is close")
+}
+}, 6004);
+
+function BSODSystemRebootDiagnostics() {
+    if (SOLMENTALL_RE_AUTO_LOAD_SOS_LOAD_TYPE == 1) {
+        setTimeout(BSODSystemLOGInfError, 100);// LOG files
+        BSODCLOSERFUNCTIONCODENONEDISPLAYFALSE();//CloseHARD_ERROR
+        SystemRestartRootKernelComandRedirection(); //Reboot
+    } else if (SOLMENTALL_RE_AUTO_LOAD_SOS_LOAD_TYPE == 2) {
+        setTimeout(BSODSystemLOGInfError, 100);// LOG files
+        BSODCLOSERFUNCTIONCODENONEDISPLAYFALSE();//CloseHARD_ERROR
+        SystemRestartRootKernelComandRedirection(); //Reboot
+    }
+}
+
+function BSODSystemLOGInfError() {
+    HARD_ERROR_832398928945_END_ERROR_DATE = logFormattedDateSystem;
+    HARD_ERROR_7398973997_ERROR_REPEAT_98983948 = BSODRepeatNumber;
+    setTimeout(() => {
+        let LOCAL_STORAGE_HARD_ERROR_LOGS_DATA_PC_DEBUG_NAN = HARD_ERROR_989389898982_DATE_49838 + ' BSOD ' +
+        'ErrorCode ' + HARD_ERROR_8938937438_ERROR_CODE_93399 +
+        ' ErrorProcess ' + HARD_ERROR_94729834_CRITICAL_PROCESS_973839 +
+        ' StartReboot ' + logFormattedDateSystem +
+        ' Repeated ' + HARD_ERROR_7398973997_ERROR_REPEAT_98983948;
+      
+      // Преобразование в строку и обновление значения в LocalStorage
+      let LOCAL_STORAGE_HARD_ERROR_LOGS_DATA_PC_DEBUG = LOCAL_STORAGE_HARD_ERROR_LOGS_DATA_PC_DEBUG_NAN.toString();
+      localStorage.setItem('LOCAL_STORAGE_HARD_ERROR_LOGS_DATA_PC', LOCAL_STORAGE_HARD_ERROR_LOGS_DATA_PC_DEBUG);
+    }, 500);
+}
+
+function BSODCLOSERFUNCTIONCODE() {
+    document.getElementById("BSOD_window").style.display = "none";
+    HARD_ERROR_CODE = "CRITICAL_PROCESS_DIED";
+    clearInterval(mainIntervalDiagnosticsSystemHardErrorH1RootStateOnePage);
+    BSOD_HARD_ERROR_START_VALUE = 1;
+}
+
+function BSODCLOSERFUNCTIONCODENONEDISPLAYFALSE() {
+    HARD_ERROR_CODE = "CRITICAL_PROCESS_DIED";
+    clearInterval(mainIntervalDiagnosticsSystemHardErrorH1RootStateOnePage);
+    BSOD_HARD_ERROR_START_VALUE = 1;
+}
+
+setInterval(() => {
+    if (SOLMENTALL_RE_AUTO_LOAD_SOS_LOAD_TYPE == 0) {
+        SOLMENTALL_RE_AUTO_LOAD_SOS_LOAD_TYPE = 1;
+        localStorage.setItem('SOLMENTALL_RE_AUTO_LOAD_SOS_LOAD_TYPE', SOLMENTALL_RE_AUTO_LOAD_SOS_LOAD_TYPE);
+        BSOD_HARD_ERROR_START_VALUE = 2;
+        HARD_ERROR_CODE = "BST_FAULT_NONPAGED_AREA";
+    }
+}, 10000);
+
+}
+function stopExternalErSystem() {
+    BSOD_HARD_ERROR_START_VALUE = 1;
+    externalErSystemHardErrorStartPSTNBool = 1;
+    HARD_ERROR_CODE = "CRITICAL_PROCESS_DIED";
+    document.getElementById("BSOD_window").style.display = "none";
+    document.getElementById("BSOD_window").style.position = "fixed";
+    document.getElementById("BSOD_window").style.zIndex = "0";
+}
+// ©️Solment Bros Corporation. All right reserved.

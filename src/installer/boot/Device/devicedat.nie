@@ -1,0 +1,24 @@
+function getRandomNumber(min, max) {
+    return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+
+const minNumber = 100;
+const maxNumber = 100000;
+const randomNum = getRandomNumber(minNumber, maxNumber);
+const randomNumTwo = getRandomNumber(minNumber, maxNumber);
+
+if (!localStorage.getItem('devicenumone')) {
+    const randomNumFreeze = Object.freeze(randomNum);
+    localStorage.setItem('devicenumone', randomNumFreeze);
+}
+
+if (!localStorage.getItem('devicenumtwo')) {
+    const randomNumTwoFreeze = Object.freeze(randomNumTwo);
+    localStorage.setItem('devicenumtwo', randomNumTwoFreeze);
+}
+
+const deviceNameSolmentAll = "DESKTOP-" + localStorage.getItem('devicenumone') + "-" + localStorage.getItem('devicenumtwo');
+
+if (!localStorage.getItem('devicename')) {
+    localStorage.setItem('devicename', deviceNameSolmentAll);
+}

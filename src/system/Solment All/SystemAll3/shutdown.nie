@@ -1,0 +1,40 @@
+const setButton = document.getElementById('btn')
+const titleInput = document.getElementById('title')
+const title = "Solment All 3"
+setButton.addEventListener('click', () => {
+  shutdownAvailableAction = "slpmd";
+  shutdownSystemTimeout = 0;
+  systemShutdownCommandRedirection();
+});
+
+function systemShutdownCommand() {
+  if (shutdownAvailableAction === "rbt") {
+    setTimeout(() => {
+      if (shutdownSolREType === true) {
+        localStorage.setItem('SolREStartStatus-shutdown.nie', '1');
+      } else {
+
+      }
+      window.shutdownSystemCommandAPIReboot.setTitle(title)
+
+    }, shutdownSystemTimeout);
+  } else if (shutdownAvailableAction === "shtdwn") {
+    setTimeout(() => {
+      if (shutdownSolREType === true) {
+        localStorage.setItem('SolREStartStatus-shutdown.nie', '1');
+      } else {
+
+      }
+      window.shutdownSystemCommandAPIShutdown.setTitle(title)
+    }, shutdownSystemTimeout);
+  } else if (shutdownAvailableAction === "slpmd") {
+    setTimeout(() => {
+      if (shutdownSolREType === true) {
+        localStorage
+      } else {
+
+      }
+      window.shutdownSystemCommandAPISleepMode.setTitle(title)
+    }, shutdownSystemTimeout);
+  }
+}

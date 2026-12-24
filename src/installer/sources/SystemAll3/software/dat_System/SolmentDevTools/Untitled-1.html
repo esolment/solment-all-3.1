@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<body><!-- Кнопка, которая открывает модальное окно -->
+<button onclick="createsimpleErrorStart()">Открыть модальное окно</button>
+<img src="C:/Solment All/appmachine/header/header icons/darkIcons/close_icon.png" alt="">
+
+<!-- CSS стили -->
+<style>
+.simpleErrorStart {
+  display: none;
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: auto;
+  height: 150px;
+  overflow: hidden;
+  background-color: rgb(0, 0, 0);
+}
+
+.simpleErrorStart-header {
+  background-color: #9f9c9c;
+  width: auto;
+  height: 30px;
+}
+</style>
+
+<script>
+let BOX_MESSAGE_MAIN_TEXT = "Error";
+let BOX_MESSAGE_DESCRIPTION = "Error" ;
+let BOX_MESSAGE_BUTTON_TEXT = "OK";
+var zIndex = 1;
+
+function createsimpleErrorStart() {
+  // Создаем модальное окно и его содержимое
+  var simpleErrorStart = document.createElement("div");
+  simpleErrorStart.className = "simpleErrorStart";
+  var content = document.createElement("div");
+  content.className = "simpleErrorStart-header";
+  var span = document.createElement("span");
+  span.className = "close";
+  span.innerHTML = "×";
+  var p = document.createElement("p");
+  p.textContent = BOX_MESSAGE_MAIN_TEXT;
+  content.appendChild(span);
+  content.appendChild(p);
+  simpleErrorStart.appendChild(content);
+  document.body.appendChild(simpleErrorStart);
+
+  // Показываем модальное окно
+  simpleErrorStart.style.display = "block";
+  simpleErrorStart.style.zIndex = zIndex++;
+
+  // Закрываем модальное окно при нажатии на <span> (x)
+  span.onclick = function() {
+    simpleErrorStart.style.display = "none";
+  }
+
+  // Перемещение модального окна
+  dragElement(simpleErrorStart, content);
+
+  // При клике на модальное окно, оно перемещается на передний план
+  simpleErrorStart.onclick = function() {
+    simpleErrorStart.style.zIndex = zIndex++;
+  }
+}
+
+function dragElement(simpleErrorElmnt, header) {
+  var simpleErrorPos1 = 0, simpleErrorPos2 = 0, simpleErrorPos3 = 0, simpleErrorPos4 = 0;
+  header.onmousedown = dragMouseDown;
+
+  function dragMouseDown(e) {
+    e = e || window.event;
+    e.preventDefault();
+    simpleErrorPos3 = e.clientX;
+    simpleErrorPos4 = e.clientY;
+    document.onmouseup = closeDragElement;
+    document.onmousemove = elementDrag;
+  }
+
+  function elementDrag(e) {
+    e = e || window.event;
+    e.preventDefault();
+    simpleErrorPos1 = simpleErrorPos3 - e.clientX;
+    simpleErrorPos2 = simpleErrorPos4 - e.clientY;
+    simpleErrorPos3 = e.clientX;
+    simpleErrorPos4 = e.clientY;
+    simpleErrorElmnt.style.top = (simpleErrorElmnt.offsetTop - simpleErrorPos2) + "px";
+    simpleErrorElmnt.style.left = (simpleErrorElmnt.offsetLeft - simpleErrorPos1) + "px";
+  }
+
+  function closeDragElement() {
+    document.onmouseup = null;
+    document.onmousemove = null;
+  }
+}
+</script>
+
+</body>
+</html>

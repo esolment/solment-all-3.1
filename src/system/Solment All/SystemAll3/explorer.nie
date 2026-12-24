@@ -1,0 +1,7 @@
+// ©️Solment Bros Corp. All right reserved.
+// File Explorer - file manager - spacedrive.
+
+function startSolmentAllFileExplorer() {
+    console.log("Work");
+    window.startFileExplorerSolmentAllSBELECTRONAPISYSTEM.setTitle(title)
+}

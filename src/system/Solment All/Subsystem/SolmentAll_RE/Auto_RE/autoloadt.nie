@@ -1,0 +1,9 @@
+// ©️Solment Bros. All right reserved.
+
+// for StSeJt
+let SOLMENTALL_RE_AUTO_LOAD_T_SH = parseInt(localStorage.getItem('SOLMENTALL_RE_AUTO_LOAD_T_SH')) || 0;
+localStorage.setItem('SOLMENTALL_RE_AUTO_LOAD_T_SH', SOLMENTALL_RE_AUTO_LOAD_T_SH);
+
+// obch
+let SOLMENTALL_RE_AUTO_LOAD_SOS_LOAD_TYPE = parseInt(localStorage.getItem('SOLMENTALL_RE_AUTO_LOAD_SOS_LOAD_TYPE')) || 1; // If load type = 0 system failed. If load type = 1 this is StSeJt. If load type = 2 this is OS.
+localStorage.setItem('SOLMENTALL_RE_AUTO_LOAD_SOS_LOAD_TYPE', SOLMENTALL_RE_AUTO_LOAD_SOS_LOAD_TYPE);

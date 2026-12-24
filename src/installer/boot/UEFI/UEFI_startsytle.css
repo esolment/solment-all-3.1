@@ -1,0 +1,19 @@
+#SHUTDOWNBOOT_MAIN_IMAGE_LOGO_SA_ITA_ROOT {
+    animation: SHUTDOWNBOOT_MAIN_IMAGE_LOGO_SA_ITA_ROOT-ani 1s ease-in-out 1;
+    top: 240px;
+    position: relative;
+    width: 190px;
+}
+@keyframes SHUTDOWNBOOT_MAIN_IMAGE_LOGO_SA_ITA_ROOT-ani {
+    from { opacity: 0; top: 350px; }
+    to { opacity: 1; top: 240px; }
+}
+#image-two-oneStart_ROOT_SHUT_MAIN {
+    text-align: center;
+    width: 300px;
+    display: block;
+    position: relative;
+    top: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}

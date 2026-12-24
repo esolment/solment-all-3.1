@@ -1,0 +1,6 @@
+#data "settings"
+#program "Parameters"
+
+gen(
+    log('') = ('');
+)

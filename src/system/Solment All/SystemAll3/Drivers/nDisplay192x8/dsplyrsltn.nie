@@ -1,0 +1,5 @@
+function SystemDisplayResolutionRnmRootKernelComand() {
+    setTimeout(() => {
+
+    }, 10);
+}

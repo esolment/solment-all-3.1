@@ -1,0 +1,104 @@
+@font-face {
+    font-family: seguivar;
+    src: url(fonts/SegUIVar.ttf);
+}
+#notification-Welcome-To-Solment-All {
+    width: 370px;
+    height: 160px;
+    position: fixed;
+    bottom: 10;
+    border-radius: 7px;
+    right: 20px;
+    top: 20px;
+    background-color: rgba(66, 11, 70, 0.699);
+    animation: notification-Welcome-To-Solment-All-ani-key 0.5s ease-in-out 1;
+    z-index: 1;
+    transform: rotate(0);
+    color: white;
+    font-family: seguivar;
+    border: 1px solid purple;
+}
+@keyframes notification-Welcome-To-Solment-All-ani-key {
+    from { opacity: 0; right: -500px; }
+    to { opacity: 1; right: 20px; }
+}
+
+#notification-Welcome-To-Solment-All-stop {
+    width: 370px;
+    height: 160px;
+    position: fixed;
+    bottom: 10;
+    border-radius: 7px;
+    right: -500px;
+    top: 20px;
+    background-color: rgba(66, 11, 70, 0.699);
+    animation: notification-Welcome-To-Solment-All-stop-ani-key 0.5s ease-in-out 1;
+    z-index: 1;
+    transform: rotate(0);
+    color: white;
+    font-family: seguivar;
+    border: 1px solid purple;
+    opacity: 0;
+    cursor: pointer;
+}
+@keyframes notification-Welcome-To-Solment-All-stop-ani-key {
+    from { opacity: 1; right: 20px; }
+    to { opacity: 0; right: -500px; }
+}
+
+#img-solment-all-in-notification-Welcome-To-Solment-All {
+    width: 30px;
+    margin-top: 10px;
+    margin-left: 10px;
+    user-select: none;
+}
+
+#img-three-points-in-notification-Welcome-To-Solment-All {
+    width: 15px;
+    position: relative;
+    top: -8px;
+    left: 10px;
+    user-select: none;
+}
+
+#img-close-in-notification-Welcome-To-Solment-All {
+    width: 15px;
+    position: relative;
+    top: 14px;
+    left: -14px;
+    float: right;
+    user-select: none;
+}
+
+#text-solment-all-in-notification-Welcome-To-Solment-All {
+    color:  white;
+    position: relative;
+    top: -9px;
+    left: 5px;
+    user-select: none;
+}
+
+#text-point-point-point-in-notification-Welcome-To-Solment-All {
+    color: white;
+    top: 2px;
+    left: -33px;
+    position: relative;
+    float: right;
+    user-select: none;
+}
+
+#text-Welcome-to-Solment-All-p-in-h2-in-notification-Welcome-to-Solment-All {
+    color: white;
+    font-family: seguivar;
+    font-size: 20px;
+    font-weight: 500;
+    margin-left: 10px;
+}
+
+#text-description-Welcome-to-your-new-OS-Solment-All-three-and-continue-in-notification-Welcome-to-Solment-All {
+    color: white;
+    font-family: seguivar;
+    margin-left: 10px;
+    font-size: 10px;
+    margin-bottom: 10px;
+}

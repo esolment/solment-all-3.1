@@ -1,0 +1,677 @@
+// ©Solment Bros Corporation. All rights reserved.
+function nameDevice() {
+    let deviceName = document.getElementById("input-name-device-in-getstarted-GetStarted").value;
+    
+    if (deviceName == 'A') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'B') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'C') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'D') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'E') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'F') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'G') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'H') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'I') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'J') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'K') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'L') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'M') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'N') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'O') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'P') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'Q') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'R') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'S') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'T') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'U') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'V') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'W') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'X') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'Y') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == 'Z') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == '') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted'>Next</button>";
+    }
+    if (deviceName == ' ') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted'>Next</button>";
+    }
+    if (deviceName == '1') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == '2') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == '3') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == '4') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == '5') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == '6') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == '7') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == '8') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+    if (deviceName == '9') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSelectCountryGetStarted()'>Next</button>";
+    }
+}
+
+function buttonNextToSelectCountryGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Is this the right country?</p><select name='user_cars[]' multiple='multiple' id='country-select-in-getstarted-GetStarted' required='required'> <option class='region-options' id='country1' onclick='country1()'>Australia</option> <option class='region-options' id='country2' onclick='country2()'>Austria</option> <option class='region-options' id='country3' onclick='country3()'>Azerbaijan</option> <option class='region-options' id='country4' onclick='country4()'>Albania</option> <option class='region-options' id='country5' onclick='country5()'>Algeria</option> <option class='region-options' id='country' onclick='country6()'>Angola</option> <option class='region-options' id='country' onclick='country7()'>Andorra</option> <option class='region-options' id='country' onclick='country8()'>Antigua and Barbuda</option> <option class='region-options' id='country' onclick='country9()'>Argentina</option> <option class='region-options' id='country' onclick='country10()'>Armenia</option> <option class='region-options' id='country' onclick='country11()'>Afghanistan</option> <option class='region-options' id='country' onclick='country12()'>Bahamas</option> <option class='region-options' id='country' onclick='country13()'>Bangladesh</option> <option class='region-options' id='country' onclick='country14()'>Barbados</option> <option class='region-options' id='country' onclick='country15()'>Bahrain</option> <option class='region-options' id='country' onclick='country16()'>Belize</option> <option class='region-options' id='country' onclick='country17()'>Belarus</option> <option class='region-options' id='country' onclick='country18()'>Belgium</option> <option class='region-options' id='country' onclick='country19()'>Benin</option> <option class='region-options' id='country' onclick='country20()'>Bulgaria</option> <option class='region-options' id='country' onclick='country21()'>Bolivia</option> <option class='region-options' id='country' onclick='country22()'>Bosnia and Herzegovina</option> <option class='region-options' id='country' onclick='country23()'>Botswana</option> <option class='region-options' id='country' onclick='country24()'>Brazil</option> <option class='region-options' id='country' onclick='country25()'>Brunei</option> <option class='region-options' id='country' onclick='country26()'>Burkina Faso</option> <option class='region-options' id='country' onclick='country27()'>Burundi</option> <option class='region-options' id='country' onclick='country28()'>Butane</option> <option class='region-options' id='country' onclick='country29()'>Vanuatu</option> <option class='region-options' id='country' onclick='country30()'>Vatican</option> <option class='region-options' id='country' onclick='country31()'>Great Britain</option> <option class='region-options' id='country' onclick='country32()'>Hungary</option> <option class='region-options' id='country' onclick='country33()'>Venezuela</option> <option class='region-options' id='country' onclick='country34()'>East Timor</option> <option class='region-options' id='country' onclick='country35()'>Vietnam</option> <option class='region-options' id='country' onclick='country36()'>Gabon</option> <option class='region-options' id='country' onclick='country37()'>Haiti</option> <option class='region-options' id='country' onclick='country38()'>Guyana</option> <option class='region-options' id='country' onclick='country39()'>Gambia</option> <option class='region-options' id='country' onclick='country40()'>Ghana</option> <option class='region-options' id='country' onclick='country41()'>Guatemala</option> <option class='region-options' id='country' onclick='country42()'>Guinea</option> <option class='region-options' id='country' onclick='country43()'>Guinea-Bissau</option> <option class='region-options' id='country' onclick='country44()'>Germany</option> <option class='region-options' id='country' onclick='country45()'>Honduras</option> <option class='region-options' id='country' onclick='country46()'>Grenada</option> <option class='region-options' id='country' onclick='country47()'>Greece</option> <option class='region-options' id='country' onclick='country48()'>Georgia</option> <option class='region-options' id='country' onclick='country49()'>Denmark</option> <option class='region-options' id='country' onclick='country50()'>Djibouti</option> <option class='region-options' id='country' onclick='country51()'>Dominica</option> <option class='region-options' id='country' onclick='country52()'>Dominican Republic</option> <option class='region-options' id='country' onclick='country53()'>Egypt</option> <option class='region-options' id='country' onclick='country54()'>Zambia</option> <option class='region-options' id='country' onclick='country55()'>West Sahara</option> <option class='region-options' id='country' onclick='country56()'>Zimbabwe</option> <option class='region-options' id='country' onclick='country57()'>Israel</option> <option class='region-options' id='country' onclick='country58()'>India</option> <option class='region-options' id='country' onclick='country59()'>Indonesia</option> <option class='region-options' id='country' onclick='country60()'>Jordan</option> <option class='region-options' id='country' onclick='country61()'>Iraq</option> <option class='region-options' id='country' onclick='country62()'>Iran</option> <option class='region-options' id='country' onclick='country63()'>Ireland</option> <option class='region-options' id='country' onclick='country64()'>Iceland</option> <option class='region-options' id='country' onclick='country65()'>Spain</option> <option class='region-options' id='country' onclick='country66()'>Italy</option> <option class='region-options' id='country' onclick='country67()'>Yemen</option> <option class='region-options' id='country' onclick='country68()'>Cape Verde</option> <option class='region-options' id='country' onclick='country69()'>Kazakhstan</option> <option class='region-options' id='country' onclick='country70()'>Cambodia</option> <option class='region-options' id='country' onclick='country71()'>Cameroon</option> <option class='region-options' id='country' onclick='country72()'>Canada</option> <option class='region-options' id='country' onclick='country73()'>Qatar</option> <option class='region-options' id='country' onclick='country74()'>Kenya</option> <option class='region-options' id='country' onclick='country75()'>Cyprus</option> <option class='region-options' id='country' onclick='country76()'>Kyrgyzstan</option> <option class='region-options' id='country' onclick='country77()'>Kiribati</option> <option class='region-options' id='country' onclick='country78()'>China</option> <option class='region-options' id='country' onclick='country78()'>Colombia</option> <option class='region-options' id='country' onclick='country79()'>Comoros</option> <option class='region-options' id='country' onclick='country80()'>Congo</option> <option class='region-options' id='country' onclick='country81()'>Congo (Dem. Rep.)</option> <option class='region-options' id='country' onclick='country82()'>Korea north</option> <option class='region-options' id='country' onclick='country83()'>Korea South</option> <option class='region-options' id='country' onclick='country84()'>Costa Rica</option> <option class='region-options' id='country' onclick='country85()'>Ivory Coast</option> <option class='region-options' id='country' onclick='country86()'>Cuba</option> <option class='region-options' id='country' onclick='country87()'>Kuwait</option> <option class='region-options' id='country' onclick='country88()'>Laos</option> <option class='region-options' id='country' onclick='country89()'>Latvia</option> <option class='region-options' id='country' onclick='country90()'>Lesotho</option> <option class='region-options' id='country' onclick='country91()'>Liberia</option> <option class='region-options' id='country' onclick='country92()'>Lebanon</option> <option class='region-options' id='country' onclick='country93()'>Libya</option> <option class='region-options' id='country' onclick='country94()'>Lithuania</option> <option class='region-options' id='country' onclick='country95()'>Liechtenstein</option> <option class='region-options' id='country' onclick='country96()'>Luxembourg</option> <option class='region-options' id='country' onclick='country97()'>Mauritius</option> <option class='region-options' id='country' onclick='country98()'>Mauritania</option> <option class='region-options' id='country' onclick='country99()'>Madagascar</option> <option class='region-options' id='country' onclick='country100()'>Malawi</option> <option class='region-options' id='country' onclick='country101()'>Malaysia</option> <option class='region-options' id='country' onclick='country102()'>Mali</option> <option class='region-options' id='country' onclick='country103()'>Maldives</option> <option class='region-options' id='country' onclick='country104()'>Malta</option> <option class='region-options' id='country' onclick='country105()'>Morocco</option> <option class='region-options' id='country' onclick='country106()'>Marshall Islands</option> <option class='region-options' id='country' onclick='country107()'>Mexico</option> <option class='region-options' id='country' onclick='country108()'>Micronesia</option> <option class='region-options' id='country' onclick='country109()'>Mozambique</option> <option class='region-options' id='country' onclick='country110()'>Moldova</option> <option class='region-options' id='country' onclick='country111()'>Monaco</option> <option class='region-options' id='country' onclick='country112()'>Mongolia</option> <option class='region-options' id='country' onclick='country113()'>Myanmar</option> <option class='region-options' id='country' onclick='country114()'>Namibia</option> <option class='region-options' id='country' onclick='country115()'>Nauru</option> <option class='region-options' id='country' onclick='country116()'>Nepal</option> <option class='region-options' id='country' onclick='country117()'>Niger</option> <option class='region-options' id='country' onclick='country118()'>Nigeria</option> <option class='region-options' id='country' onclick='country119()'>Netherlands</option> <option class='region-options' id='country' onclick='country120()'>Nicaragua</option> <option class='region-options' id='country' onclick='country121()'>New Zealand</option> <option class='region-options' id='country' onclick='country122()'>Norway</option> <option class='region-options' id='country' onclick='country123()'>UAE</option> <option class='region-options' id='country' onclick='country124()'>Oman</option> <option class='region-options' id='country' onclick='country125()'>Pakistan</option> <option class='region-options' id='country' onclick='country126()'>Palau</option> <option class='region-options' id='country' onclick='country127()'>Palestine</option> <option class='region-options' id='country' onclick='country128()'>Panama</option> <option class='region-options' id='country' onclick='country129()'>Papua New Guinea</option> <option class='region-options' id='country' onclick='country130()'>Paraguay</option> <option class='region-options' id='country' onclick='country131()'>Peru</option> <option class='region-options' id='country' onclick='country132()'>Poland</option> <option class='region-options' id='country' onclick='country133()'>Portugal</option> <option class='region-options' id='country' onclick='country134()'>Russia Federation</option> <option class='region-options' id='country' onclick='country135()'>Rwanda</option> <option class='region-options' id='country' onclick='country136()'>Romania</option> <option class='region-options' id='country' onclick='country137()'>Salvador</option> <option class='region-options' id='country' onclick='country138()'>Samoa</option> <option class='region-options' id='country' onclick='country139()'>San Marino</option> <option class='region-options' id='country' onclick='country140()'>Sao Tome and Principe</option> <option class='region-options' id='country' onclick='country141()'>Saudi Arabia</option> <option class='region-options' id='country' onclick='country142()'>North Macedonia</option> <option class='region-options' id='country' onclick='country143()'>Seychelles</option> <option class='region-options' id='country' onclick='country144()'>Senegal</option> <option class='region-options' id='country' onclick='country145()'>Saint Vincent and the Grenadines</option> <option class='region-options' id='country' onclick='country146()'>Saint Lucia</option> <option class='region-options' id='country' onclick='country147()'>Serbia</option> <option class='region-options' id='country' onclick='country148()'>Singapore</option> <option class='region-options' id='country' onclick='country149()'>Syria</option> <option class='region-options' id='country' onclick='country150()'>Slovakia</option> <option class='region-options' id='country' onclick='country151()'>Slovenia</option> <option class='region-options' id='country' onclick='country152()'>Solomon islands</option> <option class='region-options' id='country' onclick='country153()'>Somalia</option> <option class='region-options' id='country' onclick='country154()'>Sudan</option> <option class='region-options' id='country' onclick='country155()'>Suriname</option> <option class='region-options' id='country' onclick='country156()'>USA</option> <option class='region-options' id='country' onclick='country157()'>Sierra Leone</option> <option class='region-options' id='country' onclick='country158()'>Tajikistan</option> <option class='region-options' id='country' onclick='country159()'>Thailand</option> <option class='region-options' id='country' onclick='country160()'>Taiwan</option> <option class='region-options' id='country' onclick='country161()'>Tanzania</option> <option class='region-options' id='country' onclick='country162()'>Togo</option> <option class='region-options' id='country' onclick='country163()'>Tonga</option> <option class='region-options' id='country' onclick='country164()'>Trinidad and Tobago</option> <option class='region-options' id='country' onclick='country165()'>Tuvalu</option> <option class='region-options' id='country' onclick='country166()'>Tunisia</option> <option class='region-options' id='country' onclick='country167()'>Turkmenistan</option> <option class='region-options' id='country' onclick='country168()'>Turkey</option> <option class='region-options' id='country' onclick='country169()'>Uganda</option> <option class='region-options' id='country' onclick='country170()'>Uzbekistan</option> <option class='region-options' id='country' onclick='country171()'>Ukraine</option> <option class='region-options' id='country' onclick='country172()'>Uruguay</option> <option class='region-options' id='country' onclick='country173()'>Fiji</option> <option class='region-options' id='country' onclick='country174()'>Philippines</option> <option class='region-options' id='country' onclick='country175()'>Finland</option> <option class='region-options' id='country' onclick='country176()'>France</option> <option class='region-options' id='country' onclick='country177()'>Croatia</option> <option class='region-options' id='country' onclick='country178()'>Central African Republic</option> <option class='region-options' id='country' onclick='country179()'>Chad</option> <option class='region-options' id='country' onclick='country180()'>Montenegro</option> <option class='region-options' id='country' onclick='country181()'>Czech</option> <option class='region-options' id='country' onclick='country182()'>Chile</option> <option class='region-options' id='country' onclick='country183()'>Switzerland</option> <option class='region-options' id='country' onclick='country184()'>Sweden</option> <option class='region-options' id='country' onclick='country185()'>Sri Lanka</option> <option class='region-options' id='country' onclick='country186()'>Ecuador</option> <option class='region-options' id='country' onclick='country187()'>Equatorial Guinea</option> <option class='region-options' id='country' onclick='country188()'>Eritrea</option> <option class='region-options' id='country' onclick='country189()'>Eswatini</option> <option class='region-options' id='country' onclick='country190()'>Estonia</option> <option class='region-options' id='country' onclick='country191()'>Ethiopia</option> <option class='region-options' id='country' onclick='country192()'>South Africa</option> <option class='region-options' id='country' onclick='country193()'>South Sudan</option> <option class='region-options' id='country' onclick='country194()'>Jamaica</option> <option class='region-options' id='country' onclick='country195()'>Japan</option> </select><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonYesToSetUpDeviceGetStarted()'>Yes</button></div></div>";
+    document.getElementById("arrow-left-to-one-GetStart-in-container-GetStarted").innerHTML = "<img id='arrow-left-to-one-GetStart-in-GetStarted' src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/arrow-left.png' onclick='buttonStartDevelopingOneStartDELETETHINSDEATH()'>";
+    setTimeout (() => {
+        document.getElementById("animation-in-getstarted-div-container-in-getstarted-GetStarted").innerHTML = "<img src='SystemAll3/SysRoot96/LibarySolmentIcons/earth.png' id='animation-earth-in-select-country-in-getstarted-GetStarted'></img><img src='SystemAll3/SysRoot96/LibarySolmentIcons/country-logo-getstarted.png' id='animation-air-in-select-country-in-getstarted-GetStarted'></img>";
+    }, 400);
+}
+
+function buttonYesToSetUpDeviceGetStarted() {
+        document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed'><center><div id='loading-animation-in-just-a-moment-GetStarted'></div></center><br><p id='text-just-a-moment-in-getstarted-GetStarted'>Just a moment...</p></div>";
+        setTimeout (() => {
+            document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>How would you like to set up<br>this device?</p><div id='button-setup-for-personal-use-in-getstarted-GetStarted-container'><div id='button-setup-for-personal-use-in-getstarted-GetStarted' onclick='buttonSetUpForPersonalUseGetStarted()'><p id='text-set-up-for-personal-use-in-getstarted-GetStarted' onclick='buttonSetUpForPersonalUseGetStarted()'>Set up for personal use</p><p onclick='buttonSetUpForPersonalUseGetStarted()' id='text-description-to-set-up-for-in-getstarted-GetStarted'>Use a personal Solment Bros account to get set up and have<br>full control over this device.</p></div></div><div id='button-setup-for-work-or-school-in-getstarted-GetStarted-container'><div id='button-setup-for-work-or-schcool-in-getstarted-GetStarted' onclick='buttonSetUpForWordOrSchoolGetStarted()'><p id='text-set-up-for-personal-use-in-getstarted-GetStarted' onclick='buttonSetUpForWordOrSchoolGetStarted()'>Set up for work or school</p><p id='text-description-to-set-up-for-in-getstarted-GetStarted' onclick='buttonSetUpForWordOrSchoolGetStarted()'>Get access to your organization's resources like email,<br>Network, apps and services. Your organization will have<br>Full control over this device</p></div></div><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted'>Next</button></div></div>";
+        setTimeout (() => {
+            document.getElementById("animation-in-getstarted-div-container-in-getstarted-GetStarted").innerHTML = "<img src='SystemAll3/SysRoot96/LibarySolmentIcons/camera.png' id='animation-camera-in-set-up-for-getstarted-GetStarted'></img><img src='SystemAll3/SysRoot96/LibarySolmentIcons/file-ico.png' id='animation-file-ico-in-set-up-for-getstarted-GetStarted'></img><img src='SystemAll3/SysRoot96/LibarySolmentIcons/mail.png' id='animation-mail-in-set-up-for-getstarted-GetStarted'></img><img src='SystemAll3/SysRoot96/LibarySolmentIcons/galery.png' id='animation-galery-in-set-up-for-getstarted-GetStarted'></img><img src='SystemAll3/SysRoot96/LibarySolmentIcons/comment.png' id='animation-comment-in-set-up-for-in-getstarted-GetStarted'></img>";
+        }, 400);
+    }, 2421);
+}
+let setUpVarToGetStarted = 1;
+function buttonSetUpForPersonalUseGetStarted() {
+    setUpVarToGetStarted = 2;
+    document.getElementById("button-setup-for-personal-use-in-getstarted-GetStarted-container").innerHTML = "<div id='button-setup-for-personal-use-in-getstarted-GetStarted-active-GetStarted' onclick='buttonSetUpForPersonalUseGetStarted()'><p id='text-set-up-for-personal-use-in-getstarted-GetStarted' onclick='buttonSetUpForPersonalUseGetStarted()'>Set up for personal use</p><p onclick='buttonSetUpForPersonalUseGetStarted()' id='text-description-to-set-up-for-in-getstarted-GetStarted'>Use a personal Solment Bros account to get set up and have<br>full control over this device.</p></div>";
+    document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextPersonalizeYourDeviceGetStarted()'>Next</button>";
+}
+function buttonSetUpForWordOrSchoolGetStarted() {
+    document.getElementById("button-setup-for-work-or-school-in-getstarted-GetStarted-container").innerHTML = "<div id='button-setup-for-work-or-schcool-in-getstarted-GetStarted-active-GetStarted' onclick='buttonSetUpForWordOrSchoolGetStarted()'><p id='text-set-up-for-personal-use-in-getstarted-GetStarted' onclick='buttonSetUpForWordOrSchoolGetStarted()'>Set up for work or school</p><p id='text-description-to-set-up-for-in-getstarted-GetStarted' onclick='buttonSetUpForWordOrSchoolGetStarted()'>Get access to your organization's resources like email,<br>Network, apps and services. Your organization will have<br>Full control over this device</p></div>";
+    document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextPersonalizeYourDeviceGetStarted()'>Next</button>";
+    if (setUpVarToGetStarted == 2) {
+        document.getElementById("button-setup-for-personal-use-in-getstarted-GetStarted-container").innerHTML = "<div id='button-setup-for-personal-use-in-getstarted-GetStarted' onclick='buttonSetUpForPersonalUseGetStartedNoActive()'><p id='text-set-up-for-personal-use-in-getstarted-GetStarted' onclick='buttonSetUpForPersonalUseGetStartedNoActive()'>Set up for personal use</p><p onclick='buttonSetUpForPersonalUseGetStartedNoActive()' id='text-description-to-set-up-for-in-getstarted-GetStarted'>Use a personal Solment Bros account to get set up and have<br>full control over this device.</p></div>";
+    }
+}
+function buttonSetUpForPersonalUseGetStartedNoActive() {
+    document.getElementById("button-setup-for-work-or-school-in-getstarted-GetStarted-container").innerHTML = "<div id='button-setup-for-work-or-schcool-in-getstarted-GetStarted' onclick='buttonSetUpForWordOrSchoolGetStarted()'><p id='text-set-up-for-personal-use-in-getstarted-GetStarted' onclick='buttonSetUpForWordOrSchoolGetStarted()'>Set up for work or school</p><p id='text-description-to-set-up-for-in-getstarted-GetStarted' onclick='buttonSetUpForWordOrSchoolGetStarted()'>Get access to your organization's resources like email,<br>Network, apps and services. Your organization will have<br>Full control over this device</p></div>";
+    setUpVarToGetStarted = 2;
+    document.getElementById("button-setup-for-personal-use-in-getstarted-GetStarted-container").innerHTML = "<div id='button-setup-for-personal-use-in-getstarted-GetStarted-active-GetStarted' onclick='buttonSetUpForPersonalUseGetStarted()'><p id='text-set-up-for-personal-use-in-getstarted-GetStarted' onclick='buttonSetUpForPersonalUseGetStarted()'>Set up for personal use</p><p onclick='buttonSetUpForPersonalUseGetStarted()' id='text-description-to-set-up-for-in-getstarted-GetStarted'>Use a personal Solment Bros account to get set up and have<br>full control over this device.</p></div>";
+    document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextPersonalizeYourDeviceGetStarted()'>Next</button>";
+}
+
+function buttonNextPersonalizeYourDeviceGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed'><center><div id='loading-animation-in-just-a-moment-GetStarted'></div></center><br><p id='text-just-a-moment-in-getstarted-GetStarted'>Just a moment...</p></div>";
+    setTimeout (() => {
+        document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Personalize your device</p><p id='text-in-lets-name-your-device-start-text-make-in-getstaret-GetStarted'>More personalization options are available in the settings app.</p><img src='Web/4K/Wallpaper/Solment All/windows-flow-dark-wallpaper.png' onclick='editWallpaperInDesktopToWhiteSolmentAllFOURKGetStarted()' id='image-wallpaper-two-in-getstarted-GetStarted'></img><img src='Web/4K/Wallpaper/Solment All/windows-flow-dark-wallpaper.jpg' onclick='editWallpaperInDesktopToBlackSolmentAllFOURKGetStarted()' id='image-wallpaper-one-in-getstarted-GetStarted'></img><img src='SystemAll3/SysRoot96/SharedStyleStorage/img32.jpg' onclick='editWallpaperInDesktopToImg32SolmentAllFOURKGetStarted()' id='image-wallpaper-three-in-getstarted-GetStarted'></img><img src='SystemAll3/SysRoot96/SharedStyleStorage/Wallpaper/ThemeD/img33.jpg' onclick='editWallpaperInDesktopToImg33SolmentAllFOURKGetStarted()' id='image-wallpaper-four-in-getstarted-GetStarted'></img><img src='SystemAll3/SysRoot96/SharedStyleStorage/Wallpaper/ThemeD/img34.jpg' onclick='editWallpaperInDesktopToImg34SolmentAllFOURKGetStarted()' id='image-wallpaper-five-in-getstarted-GetStarted'></img><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToConnectWifiGetStarted()'>Next</button></div></div>";
+        setTimeout (() => {
+            document.getElementById("animation-in-getstarted-div-container-in-getstarted-GetStarted").innerHTML = "<img src='SystemAll3/SysRoot96/LibarySolmentIcons/monitor-display.png' id='animation-monitor-displey-in-personalize-your-device-in-GetStarted'></img><img src='SystemAll3/SysRoot96/LibarySolmentIcons/palette.png' id='animation-palette-in-personalize-your-device-in-GetStarted'></img><div id='animation-brush-in-personalize-your-device-in-GetStarted-container'><img src='SystemAll3/SysRoot96/LibarySolmentIcons/brush.png' id='animation-brush-in-personalize-your-device-in-GetStarted'></img></div>";
+        }, 400);
+        setTimeout (() => {
+            document.getElementById("animation-brush-in-personalize-your-device-in-GetStarted-container").innerHTML = "<img src='SystemAll3/SysRoot96/LibarySolmentIcons/brush.png' id='animation-two-for-brush-in-personalize-your-device-in-GetStarted'></img><div id='animation-sled-brush-red-in-animation-to-personalize-your-device-in-GetStarted'></div>";
+        }, 1150);
+}, 2421);
+}
+function editWallpaperInDesktopToWhiteSolmentAllFOURKGetStarted() {
+    document.getElementById("sharedStyleStorageContainer").innerHTML = "<link rel='stylesheet' href='SystemAll3/SysRoot96/SharedStyleStorage/WallpaperWhiteSolmentAll.css'>";
+}
+function editWallpaperInDesktopToBlackSolmentAllFOURKGetStarted() {
+    document.getElementById("sharedStyleStorageContainer").innerHTML = "<link rel='stylesheet' href='SystemAll3/SysRoot96/SharedStyleStorage/WallpaperDefault.css'>";
+}
+function editWallpaperInDesktopToImg32SolmentAllFOURKGetStarted() {
+    document.getElementById("sharedStyleStorageContainer").innerHTML = "<link rel='stylesheet' href='SystemAll3/SysRoot96/SharedStyleStorage/WallpaperImg32SolmentAll.css'>";
+}
+function editWallpaperInDesktopToImg33SolmentAllFOURKGetStarted() {
+    document.getElementById("sharedStyleStorageContainer").innerHTML = "<link rel='stylesheet' href='SystemAll3/SysRoot96/SharedStyleStorage/WallpaperImg33SolmentAll.css'>";
+}
+function editWallpaperInDesktopToImg34SolmentAllFOURKGetStarted() {
+    document.getElementById("sharedStyleStorageContainer").innerHTML = "<link rel='stylesheet' href='SystemAll3/SysRoot96/SharedStyleStorage/WallpaperImg34SolmentAll.css'>";
+}
+
+function buttonNextToConnectWifiGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed'><center><div id='loading-animation-in-just-a-moment-GetStarted'></div></center><br><p id='text-just-a-moment-in-getstarted-GetStarted'>Just a moment...</p></div>";
+    setTimeout (() => {
+        document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Connecting to Wi-Fi</p><p id='text-wifi-name-in-getstarted-GetStarted'>Wi-Fi name</p><input id='name-wifi' oninput='wifiName()'><input id='password-wifi' type='password' oninput='wifiPassword()'><p id='text-wifi-password-in-getstarted-GetStarted'>Wi-Fi password</p><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted'>Next</button></div></div>";
+        setTimeout (() => {
+            document.getElementById("animation-in-getstarted-div-container-in-getstarted-GetStarted").innerHTML = "<img src='SystemAll3/SysRoot96/LibarySolmentIcons/wifi.png' id='animation-in-connecting-wifi-in-getstarted-GetStarted'></img><img src='SystemAll3/SysRoot96/LibarySolmentIcons/block.png' id='animation-in-connecting-wifi-block-in-getstarted-GetStarted'></img>";
+        }, 400);
+        
+}, 2421);
+
+
+
+}
+
+function wifiName() {
+    // wifi name
+    let wifiNameRoot = document.getElementById("name-wifi").value;
+}
+
+function wifiPassword() {
+    // wifi password
+    let wifiPasswordRoot = document.getElementById("password-wifi").value;
+
+    if (wifiPasswordRoot == 'A') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'B') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'C') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'D') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'E') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'F') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'G') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'H') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'I') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'J') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'K') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'L') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'M') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'N') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'O') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'P') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'Q') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'R') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'S') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'T') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'U') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'V') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'W') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'X') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'Y') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'Z') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'a') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'b') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'c') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'd') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'e') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'f') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'g') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'h') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'i') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'j') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'k') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'l') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'm') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'n') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'o') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'p') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'q') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'r') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 's') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 't') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'u') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'v') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'w') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'x') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'y') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == 'z') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == '') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted'>Next</button>";
+    }
+    if (wifiPasswordRoot == ' ') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted'>Next</button>";
+    }
+    if (wifiPasswordRoot == '1') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == '2') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == '3') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == '4') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == '5') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == '6') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == '7') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == '8') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == '9') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+    if (wifiPasswordRoot == '0') {
+        document.getElementById("button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted").innerHTML = "<button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToKeyboardGetStarted()'>Next</button>";
+    }
+}
+
+function buttonNextToKeyboardGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed'><center><div id='loading-animation-in-just-a-moment-GetStarted'></div></center><br><p id='text-just-a-moment-in-getstarted-GetStarted'>Just a moment...</p></div>";
+    setTimeout (() => {
+        document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Is this the right keyboard layout?</p><select name='user_cars[]' multiple='multiple' id='country-select-in-getstarted-GetStarted' required='required'><option class='region-options' onclick='keyboardUS()'>English (United States)</option><option class='region-options' onclick='keyboardEnglish()'>English (United Kingdom)</option><option class='region-options' onclick='keyboardEnglish()'>English (India)</option><option class='region-options' onclick='keyboardEnglish()'>English (Australia)</option><option class='region-options' onclick='keyboardEnglish()'>English (Belize)</option><option class='region-options' onclick='keyboardEnglish()'>English (Zimbabwe)</option><option class='region-options' onclick='keyboardEnglish()'>English (Canada)</option><option class='region-options' onclick='keyboardEnglish()'>English (Ireland)</option><option class='region-options' onclick='keyboardEnglish()'>English (Caribbean)</option><option class='region-options' onclick='keyboardEnglish()'>English (Malaysia)</option><option class='region-options' onclick='keyboardEnglish()'>English (New Zealand)</option><option class='region-options' onclick='keyboardEnglish()'>English (United Arab Emirates)</option><option class='region-options' onclick='keyboardEnglish()'>English (Singapore)</option><option class='region-options' onclick='keyboardEnglish()'>English (Trinidad and Tobago)</option><option class='region-options' onclick='keyboardEnglish()'>English (Philippines)</option><option class='region-options' onclick='keyboardEnglish()'>English (South Africa)</option><option class='region-options' onclick='keyboardEnglish()'>English (Jamaica)</option><option class='region-options' onclick='keyboardIrish()'>Irish</option><option class='region-options' onclick='keyboardChinese()'>Chinese</option><option class='region-options' onclick='keyboardRussian()'>Russian</option><option class='region-options' onclick='keyboardRussian()'>Russian (Belarus)</option><option class='region-options' onclick='keyboardRussian()'>Russian (Kazakhstan)</option><option class='region-options' onclick='keyboardRussian()'>Russian (typewriting)</option><option class='region-options' onclick='keyboardRussian()'>Russian (mnemonic)</option><option class='region-options' onclick='keyboardBashkir()'>Bashkir</option><option class='region-options' onclick='keyboardAzerbaijani()'>Azerbaijani</option> </select><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonYesToAddASecondKeyboardGetStarted()'>Yes</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+        setTimeout (() => {
+            document.getElementById("container-to-animation-in-div-GetStarted").innerHTML = "<img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/keyboard.png' id='animation-keyboard-in-keyboard-selection-in-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/keyboards-ico-blue.png' id='animation-keyboard-blue-in-keyboard-selection-in-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/numpad.png' id='animation-numpad-in-keyboard-selection-in-GetStarted'></img>";
+        }, 400);
+}, 2421);
+}
+
+function buttonYesToAddASecondKeyboardGetStarted() {
+        document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Want too add a second<br>keyboard layout?</p><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-add-layout-in-selection-keyboard-layout-in-GetStarted' onclick='buttonAddLayoutToAddTwoLayoutGetStarted()'>Add layout</button><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonScipToGetStarted()'>Skip</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+}
+
+function buttonAddLayoutToAddTwoLayoutGetStarted() {
+        document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>What other keyboard layout<br>do you want to add?</p><select name='user_cars[]' multiple='multiple' id='two-keyboard-layout-select-in-getstarted-GetStarted' required='required'><option class='region-options' onclick='keyboardUS()'>English (United States)</option><option class='region-options' onclick='keyboardEnglish()'>English (United Kingdom)</option><option class='region-options' onclick='keyboardEnglish()'>English (India)</option><option class='region-options' onclick='keyboardEnglish()'>English (Australia)</option><option class='region-options' onclick='keyboardEnglish()'>English (Belize)</option><option class='region-options' onclick='keyboardEnglish()'>English (Zimbabwe)</option><option class='region-options' onclick='keyboardEnglish()'>English (Canada)</option><option class='region-options' onclick='keyboardEnglish()'>English (Ireland)</option><option class='region-options' onclick='keyboardEnglish()'>English (Caribbean)</option><option class='region-options' onclick='keyboardEnglish()'>English (Malaysia)</option><option class='region-options' onclick='keyboardEnglish()'>English (New Zealand)</option><option class='region-options' onclick='keyboardEnglish()'>English (United Arab Emirates)</option><option class='region-options' onclick='keyboardEnglish()'>English (Singapore)</option><option class='region-options' onclick='keyboardEnglish()'>English (Trinidad and Tobago)</option><option class='region-options' onclick='keyboardEnglish()'>English (Philippines)</option><option class='region-options' onclick='keyboardEnglish()'>English (South Africa)</option><option class='region-options' onclick='keyboardEnglish()'>English (Jamaica)</option><option class='region-options' onclick='keyboardIrish()'>Irish</option><option class='region-options' onclick='keyboardChinese()'>Chinese</option><option class='region-options' onclick='keyboardRussian()'>Russian</option><option class='region-options' onclick='keyboardRussian()'>Russian (Belarus)</option><option class='region-options' onclick='keyboardRussian()'>Russian (Kazakhstan)</option><option class='region-options' onclick='keyboardRussian()'>Russian (typewriting)</option><option class='region-options' onclick='keyboardRussian()'>Russian (mnemonic)</option><option class='region-options' onclick='keyboardBashkir()'>Bashkir</option><option class='region-options' onclick='keyboardAzerbaijani()'>Azerbaijani</option> </select><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonScipToGetStarted()'>Add</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+}
+
+function buttonScipToGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed'><center><div id='loading-animation-in-just-a-moment-GetStarted'></div></center><br><p id='text-just-a-moment-in-getstarted-GetStarted'>Just a moment...</p></div>";
+    setTimeout (() => {
+        document.getElementById("container-to-animation-in-div-GetStarted").innerHTML = "";
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Let's sign in to Solment Bros</p><p id='text-in-lets-name-your-device-start-text-make-in-getstaret-GetStarted'>One account connects your device across Solment Bros apps<br>and services, like Bbax, Solment Teams, Aviar and Solment Store</p><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Solment Bros White.png' id='img-solment-bros-account-in-get-started-in-sign-in-solment-bros-account-GetStarted'></img><p id='text-enter-password-in-sign-in-solment-bros-account-in-GetStarted'>Sign In</p><input type='text' id='input-email-Solment-Bros-Accont-Root' placeholder='Email or phone number' oninput='emailSolmentBrosAccountInput()'><p id='text-no-account-one-getstarted-GetStarted'>No account?</p><p id='text-create-one-two-getstarted-GetStarted' onclick='createSolmentBrosAccountGetStarted()'>Create one!</p><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSolmentBrosAccountPasswordGetStarted()'>Next</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+    setTimeout(() => {
+        document.getElementById("container-to-animation-in-div-GetStarted").innerHTML = "<img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Solment Bros-log.png' id='animation-bbax-log-in-email-to-solmentbros-account-in-getstarted-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Aviar-log.png' id='animation-aviar-log-in-email-to-solmentbros-account-in-getstarted-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Solment Teams-log.png' id='animation-solment-teams-log-in-email-to-solmentbros-account-in-getstarted-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Solment Protection-log.png' id='animation-solment-protection-log-in-email-to-solmentbros-account-in-getstarted-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Solment Store-log.png' id='animation-solment-store-log-in-email-to-solmentbros-account-in-getstarted-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Mail-log.png' id='animation-mail-log-in-email-to-solmentbros-account-in-getstarted-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Bbax-log.png' id='animation-solment-bros-log-in-email-to-solmentbros-account-in-getstarted-GetStarted'><p id='text-email-in-sign-in-solment-bros-account-in-GetStarted'></p>";
+    }, 400);
+}, 2421);
+}
+
+function emailSolmentBrosAccountInput() {
+    let solmentBrosAccountEmailRoot = document.getElementById("input-email-Solment-Bros-Accont-Root").value;
+    document.getElementById("text-email-in-sign-in-solment-bros-account-in-GetStarted").innerHTML = solmentBrosAccountEmailRoot;
+}
+
+function buttonLeftStrelToEnterEmailTwoGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Let's sign in to Solment Bros</p><p id='text-in-lets-name-your-device-start-text-make-in-getstaret-GetStarted'>One account connects your device across Solment Bros apps<br>and services, like Bbax, Solment Teams, Aviar and Solment Store</p><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Solment Bros White.png' id='img-solment-bros-account-in-get-started-in-sign-in-solment-bros-account-GetStarted'></img><p id='text-enter-password-in-sign-in-solment-bros-account-in-GetStarted'>Sign In</p><input type='text' id='input-email-Solment-Bros-Accont-Root' placeholder='Email or phone number' oninput='emailSolmentBrosAccountInput()'><p id='text-no-account-one-getstarted-GetStarted'>No account?</p><p id='text-create-one-two-getstarted-GetStarted' onclick='createSolmentBrosAccountGetStarted()'>Create one!</p><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSolmentBrosAccountPasswordGetStarted()'>Next</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+}
+
+function createSolmentBrosAccountGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Creating an account</p><p id='text-in-lets-name-your-device-start-text-make-in-getstaret-GetStarted'>One account connects your device across Solment Bros apps<br>and services, like Bbax, Solment Teams, Aviar and Solment Store</p><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Solment Bros White.png' id='img-solment-bros-account-in-get-started-in-sign-in-solment-bros-account-GetStarted'></img><p id='text-enter-password-in-sign-in-solment-bros-account-in-GetStarted'>Sign Up</p><input type='text' id='input-email-Solment-Bros-Accont-Root' placeholder='Email or phone number' oninput='emailSolmentBrosAccountInput()'><p id='text-no-account-one-getstarted-GetStarted'>Have an account?</p><p id='text-log-in-two-getstarted-GetStarted' onclick='buttonLeftStrelToEnterEmailTwoGetStarted()'>Log in!</p><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='createSolmentBrosPasswordAccountGetStarted()'>Next</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+}
+
+function createSolmentBrosPasswordAccountGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed'><center><div id='loading-animation-in-just-a-moment-GetStarted'></div></center><br><p id='text-just-a-moment-in-getstarted-GetStarted'>Just a moment...</p></div>";
+    setTimeout (() => {
+        document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Creating an account</p><p id='text-in-lets-name-your-device-start-text-make-in-getstaret-GetStarted'>One account connects your device across Solment Bros apps<br>and services, like Bbax, Solment Teams, Aviar and Solment Store</p><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Solment Bros White.png' id='img-solment-bros-account-in-get-started-in-sign-in-solment-bros-account-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/install-object-to-sign-in.png' id='img-install-object-to-sign-in-in-sign-in-in-getstarted-GetStarted' onclick='createSolmentBrosAccountGetStarted()'></img><p id='text-enter-password-in-sign-in-solment-bros-account-in-GetStarted'>Creating a password</p><input type='password' name='login' id='input-password-Solment-Bros-Accont-Root' placeholder='Password' oninput='passwordSolmentBrosAccountInput()'><input type='checkbox' id='input-ckeckbox-in-text-forgot-password-in-creation-password-to-solmentbros-in-GetStarted' onclick='buttonCheckboxToShowPasswordGetStarted()'><p id='text-show-password-one-getstarted-GetStarted'>Show password</p><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='createSolmentBrosDateOfBirthAccountGetStarted()'>Next</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+}, 2421);
+}
+
+function buttonCheckboxToShowPasswordGetStarted() {
+    var showPassowrdGetStarted = document.getElementById("input-password-Solment-Bros-Accont-Root");
+    if (showPassowrdGetStarted.type === "password") {
+        showPassowrdGetStarted.type = "text";
+    } else {
+        showPassowrdGetStarted.type = "password";
+    }
+}
+
+function createSolmentBrosDateOfBirthAccountGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Creating an account</p><p id='text-in-lets-name-your-device-start-text-make-in-getstaret-GetStarted'>One account connects your device across Solment Bros apps<br>and services, like Bbax, Solment Teams, Aviar and Solment Store</p><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Solment Bros White.png' id='img-solment-bros-account-in-get-started-in-sign-in-solment-bros-account-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/install-object-to-sign-in.png' id='img-install-object-to-sign-in-in-sign-in-in-getstarted-GetStarted' onclick='createSolmentBrosAccountGetStarted()'></img><p id='text-enter-password-in-sign-in-solment-bros-account-in-GetStarted'>Your name</p><input type='text' id='input-surname-Solment-Bros-Accont-Root' placeholder='Surname' oninput='surnameSolmentBrosAccount()'><input type='text' id='input-name-Solment-Bros-Accont-Root' placeholder='Name' oninput='nameSolmentBrosAccount()'><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='createSolmentBrosDateOfBirthTwoAccountGetStarted()'>Next</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+}
+
+function createSolmentBrosDateOfBirthTwoAccountGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Creating an account</p><p id='text-in-lets-name-your-device-start-text-make-in-getstaret-GetStarted'>One account connects your device across Solment Bros apps<br>and services, like Bbax, Solment Teams, Aviar and Solment Store</p><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Solment Bros White.png' id='img-solment-bros-account-in-get-started-in-sign-in-solment-bros-account-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/install-object-to-sign-in.png' id='img-install-object-to-sign-in-in-sign-in-in-getstarted-GetStarted' onclick='createSolmentBrosAccountGetStarted()'></img><p id='text-enter-password-in-sign-in-solment-bros-account-in-GetStarted'>Date of birth</p><input type='date' id='input-surname-Solment-Bros-Accont-Root' oninput='dateOfBirthSolmentBrosAccount()'><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSetUpPinGetStarted()'>Next</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+}
+
+function surnameSolmentBrosAccount() {
+    let surnameSolmentBrosAccountRoot = document.getElementById("input-surname-Solment-Bros-Accont-Root").value;
+}
+
+function nameSolmentBrosAccount() {
+    let nameSolmentBrosAccountRoot = document.getElementById("input-name-Solment-Bros-Accont-Root").value;
+}
+
+function buttonNextToSolmentBrosAccountPasswordGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Let's sign in to Solment Bros</p><p id='text-in-lets-name-your-device-start-text-make-in-getstaret-GetStarted'>One account connects your device across Solment Bros apps<br>and services, like Bbax, Solment Teams, Aviar and Solment Store</p><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Solment Bros White.png' id='img-solment-bros-account-in-get-started-in-sign-in-solment-bros-account-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/install-object-to-sign-in.png' id='img-install-object-to-sign-in-in-sign-in-in-getstarted-GetStarted' onclick='buttonLeftStrelToEnterEmailTwoGetStarted()'></img><p id='text-enter-password-in-sign-in-solment-bros-account-in-GetStarted'>Enter password</p><input type='password' name='login' id='input-password-Solment-Bros-Accont-Root' placeholder='Password' oninput='passwordSolmentBrosAccountInput()'><input type='checkbox' id='input-ckeckbox-in-text-forgot-password-in-creation-password-to-solmentbros-in-GetStarted' onclick='buttonCheckboxToShowPasswordGetStarted()'><p id='text-show-password-one-getstarted-GetStarted'>Show password</p><p id='text-forgot-password-two-getstarted-GetStarted' onclick='forgotPasswordGetStarted()'>Forgot password?</p><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSolmentBrosAccountUsernameGetStarted()'>Next</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+}
+function passwordSolmentBrosAccountInput() {
+    let solmentBrosAccountPasswordRoot = document.getElementById("input-password-Solment-Bros-Accont-Root").value;
+}
+
+function forgotPasswordGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Password recovery</p><p id='text-in-lets-name-your-device-start-text-make-in-getstaret-GetStarted'>To recover your password, enter your name</p><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Solment Bros White.png' id='img-solment-bros-account-in-get-started-in-sign-in-solment-bros-account-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/install-object-to-sign-in.png' id='img-install-object-to-sign-in-in-sign-in-in-getstarted-GetStarted' onclick='buttonLeftStrelToEnterEmailTwoGetStarted()'></img><p id='text-enter-password-in-sign-in-solment-bros-account-in-GetStarted'>Your name</p><input type='text' id='input-surname-Solment-Bros-Accont-Root' placeholder='Surname' oninput='surnameSolmentBrosAccount()'><input type='text' id='input-name-Solment-Bros-Accont-Root' placeholder='Name' oninput='nameSolmentBrosAccount()'><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='forgotPasswordTwoGetStarted()'>Next</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+}
+
+function forgotPasswordTwoGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Password recovery</p><p id='text-in-lets-name-your-device-start-text-make-in-getstaret-GetStarted'>To recover your password, enter your date of birth</p><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Solment Bros White.png' id='img-solment-bros-account-in-get-started-in-sign-in-solment-bros-account-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/install-object-to-sign-in.png' id='img-install-object-to-sign-in-in-sign-in-in-getstarted-GetStarted' onclick='buttonLeftStrelToEnterEmailTwoGetStarted()'></img><p id='text-enter-password-in-sign-in-solment-bros-account-in-GetStarted'>Date of birth</p><input type='date' id='input-surname-Solment-Bros-Accont-Root' oninput='dateOfBirthSolmentBrosAccount()'><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='forgotPasswordThreeGetStarted()'>Next</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+}
+
+function forgotPasswordThreeGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Password recovery</p><p id='text-in-lets-name-your-device-start-text-make-in-getstaret-GetStarted'>Come up with a new password</p><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Solment Bros White.png' id='img-solment-bros-account-in-get-started-in-sign-in-solment-bros-account-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/install-object-to-sign-in.png' id='img-install-object-to-sign-in-in-sign-in-in-getstarted-GetStarted' onclick='buttonLeftStrelToEnterEmailTwoGetStarted()'></img><p id='text-enter-password-in-sign-in-solment-bros-account-in-GetStarted'>New password</p><input type='password' name='login' id='input-password-Solment-Bros-Accont-Root' placeholder='Password' oninput='passwordSolmentBrosAccountInput()'><input type='checkbox' id='input-ckeckbox-in-text-forgot-password-in-creation-password-to-solmentbros-in-GetStarted' onclick='buttonCheckboxToShowPasswordGetStarted()'><p id='text-show-password-one-getstarted-GetStarted'>Show password</p><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSolmentBrosAccountUsernameGetStarted()'>Next</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+}
+
+function buttonNextToSolmentBrosAccountUsernameGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Let's sign in to Solment Bros</p><p id='text-in-lets-name-your-device-start-text-make-in-getstaret-GetStarted'>One account connects your device across Solment Bros apps<br>and services, like Bbax, Solment Teams, Aviar and Solment Store</p><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Solment Bros White.png' id='img-solment-bros-account-in-get-started-in-sign-in-solment-bros-account-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/install-object-to-sign-in.png' id='img-install-object-to-sign-in-in-sign-in-in-getstarted-GetStarted' onclick='buttonLeftStrelToEnterEmailTwoGetStarted()'></img><p id='text-enter-password-in-sign-in-solment-bros-account-in-GetStarted'>Enter name</p><input type='text' id='input-surname-Solment-Bros-Accont-Root' placeholder='Surname' oninput='surnameSolmentBrosAccount()'><input type='text' id='input-name-Solment-Bros-Accont-Root' placeholder='Name' oninput='nameSolmentBrosAccount()'><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSolmentBrosAccountDateOfBirthGetStarted()'>Next</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+}
+
+function buttonNextToSolmentBrosAccountDateOfBirthGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Let's sign in to Solment Bros</p><p id='text-in-lets-name-your-device-start-text-make-in-getstaret-GetStarted'>One account connects your device across Solment Bros apps<br>and services, like Bbax, Solment Teams, Aviar and Solment Store</p><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Solment Bros White.png' id='img-solment-bros-account-in-get-started-in-sign-in-solment-bros-account-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/install-object-to-sign-in.png' id='img-install-object-to-sign-in-in-sign-in-in-getstarted-GetStarted' onclick='buttonLeftStrelToEnterEmailTwoGetStarted()'></img><p id='text-enter-password-in-sign-in-solment-bros-account-in-GetStarted'>Date of birth</p><input type='date' id='input-surname-Solment-Bros-Accont-Root' oninput='dateOfBirthSolmentBrosAccount()'><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToSetUpPinGetStarted()'>Next</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+}
+
+function buttonNextToSetUpPinGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed'><center><div id='loading-animation-in-just-a-moment-GetStarted'></div></center><br><p id='text-just-a-moment-in-getstarted-GetStarted'>Just a moment...</p></div>";
+    setTimeout (() => {
+        document.getElementById("container-to-animation-in-div-GetStarted").innerHTML = "";
+        document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Set up PIN</p><p id='text-in-lets-name-your-device-start-text-make-in-getstaret-GetStarted'>A Solment Hi PIN is a fast, secure way to sign in to your device,<br>Apps and services</p><input type='number' id='input-pin-GetStarted' placeholder='PIN' oninput='pinCodeBlocking()'><input type='number' id='input-pin-confirm-GetStarted' placeholder='Confirm PIN'><input type='checkbox' id='input-ckeckbox-in-text-forgot-password-in-creation-password-to-solmentbros-in-GetStarted' onclick='buttonCheckboxToShowPinCodeGetStarted()'><p id='text-show-password-one-getstarted-GetStarted'>Include leetters and symbols</p><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-skip-to-skip-set-up-pin-in-GetStarted' onclick='confirmPinCodeAndChoosePrivacySettingsForYourDeviceGetStarted()'>Skip</button><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='confirmPinCodeAndChoosePrivacySettingsForYourDeviceGetStarted()'>Ok</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+        setTimeout(() => {
+            document.getElementById("container-to-animation-in-div-GetStarted").innerHTML = "<img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/lock.png' id='animation-lock-in-set-up-pin-in-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/pin-code.png' id='animation-pin-code-img-in-set-up-pin-in-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/key.png' id='animation-key-img-in-set-up-pin-in-GetStarted'></img>";
+        }, 400);
+
+}, 2421);
+
+
+
+}
+
+function buttonCheckboxToShowPinCodeGetStarted() {
+    var showPinOneGetStarted = document.getElementById("input-pin-GetStarted");
+    if (showPinOneGetStarted.type === "number") {
+        showPinOneGetStarted.type = "text";
+    } else {
+        showPinOneGetStarted.type = "number";
+    }
+
+    var showPinTwoGetStarted = document.getElementById("input-pin-confirm-GetStarted");
+    if (showPinTwoGetStarted.type === "number") {
+        showPinTwoGetStarted.type = "text";
+    } else {
+        showPinTwoGetStarted.type = "number";
+    }
+}
+
+function pinCodeBlocking() {
+    let pinCode = document.getElementById("input-pin-confirm-GetStarted").value;
+}
+
+function confirmPinCodeAndChoosePrivacySettingsForYourDeviceGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed'><center><div id='loading-animation-in-just-a-moment-GetStarted'></div></center><br><p id='text-just-a-moment-in-getstarted-GetStarted'>Just a moment...</p></div>";
+    setTimeout (() => {
+        document.getElementById("container-to-animation-in-div-GetStarted").innerHTML = "";
+        document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Choose privacy settings for<br>your device</p><p id='text-in-choose-privace-settings-for-your-device-getstaret-GetStarted'>Solment Bros puts you in control of your privacy. Your<br>settings, then select Accept to save them. You can change<br>these settings at any time.</p><div id='privacy-settings-div-GetStarted'><p id='text-location-in-privacy-settings-GetStarted'>Location</p><label class='label-to-switch-one-GetStarted'><input type='checkbox' id='checkbox-input-to-switch-in-privacy-settings-GetStarted' checked><span class='switch-GetStarted round'></span></label><p id='text-location-in-privacy-settings-description-GetStarted'>Get location-based experiences like directions and weather. Let<br>Solment All and apps request your location and allow Solment Bros<br>to use your location data to improve location services.</p><p id='text-location-in-privacy-settings-GetStarted'>Find my device</p><label class='label-to-switch-one-GetStarted'><input type='checkbox' id='checkbox-input-to-switch-in-privacy-settings-GetStarted' checked><span class='switch-GetStarted round'></span></label><p id='text-location-in-privacy-settings-description-GetStarted'>Turn on Find my device and use your device's location data to<br>help you find your device if you lose it. You must sign in to<br>Solment All with your Solment Bros account to use this feature.</p><p id='text-location-in-privacy-settings-GetStarted'>Diagnostic data</p><label class='label-to-switch-one-GetStarted'><input type='checkbox' id='checkbox-input-to-switch-in-privacy-settings-GetStarted' checked><span class='switch-GetStarted round'></span></label><p id='text-location-in-privacy-settings-description-GetStarted'>Send information about the websites visited, the use of applications<br>and functions, additional information about the health and<br>application of the device, as well as extensions error reports.<br>Mandatory diagnostic data is always added if you choose to send optional diagnostic data.</p><p id='text-location-in-privacy-settings-GetStarted'>Handwriting and keyboard input</p><label class='label-to-switch-one-GetStarted'><input type='checkbox' id='checkbox-input-to-switch-in-privacy-settings-GetStarted' checked><span class='switch-GetStarted round'></span></label><p id='text-location-in-privacy-settings-description-GetStarted'>Send Solment Bros optional diagnostic data about handwriting and keyboard input to improve the language recognition and<br>text sentence functions that are used in applications and services in<br>Solment All.</p><p id='text-location-in-privacy-settings-GetStarted'>Individual capabilities</p><label class='label-to-switch-one-GetStarted'><input type='checkbox' id='checkbox-input-to-switch-in-privacy-settings-GetStarted' checked><span class='switch-GetStarted round'></span></label><p id='text-location-in-privacy-settings-description-GetStarted'>Allow Solment Bros to use your diagnostic data (with the exception<br>of information about the websites viewed) to provide you with<br>personalized advice, advertising and recommendations to<br>improve your experience with Solment Bros services.</p><p id='text-location-in-privacy-settings-GetStarted'>Ad ID</p><label class='label-to-switch-one-GetStarted'><input type='checkbox' id='checkbox-input-to-switch-in-privacy-settings-GetStarted' checked><span class='switch-GetStarted round'></span></label><p id='text-location-in-privacy-settings-description-GetStarted'>The identifier of the ad recipient can be used in applications to<br>provide more personalized advertising in accordance with the<br>privacy policy of application providers.</p></div><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToCustomizsYourExperienceGetStarted()'>Next</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+        setTimeout(() => {
+            document.getElementById("container-to-animation-in-div-GetStarted").innerHTML = "<img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/comment.png' id='animation-lock-in-set-up-pin-in-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Privacy policy.png' id='animation-privacy-policy-img-in-choose-privacy-settings-for-your-device-in-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/Solment Protection.png' id='animation-solment-protection-img-in-choose-privacy-settings-for-your-device-in-GetStarted'></img>";
+        }, 400);
+
+}, 2421);
+
+
+
+}
+
+function buttonNextToCustomizsYourExperienceGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed'><center><div id='loading-animation-in-just-a-moment-GetStarted'></div></center><br><p id='text-just-a-moment-in-getstarted-GetStarted'>Just a moment...</p></div>";
+    setTimeout (() => {
+
+        document.getElementById("container-to-animation-in-div-GetStarted").innerHTML = "";
+        document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-lets-name-your-device-in-getstarted-GetStarted'>Let's customize your experience</p><p id='text-in-lets-name-your-device-start-text-make-in-getstaret-GetStarted'>Select all the ways you plan to use your device to get<br>customized suggestions for tips, tools services. You can<br>always change in Settings.</p><div id='experience-game-container-GetStarted'><div id='experience-game-GetStarted'><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/game-log-two.png' id='game-log-in-experience-game-GetStarted'></img><p id='text-gaming-in-experience-game-GetStarted'>Gaming</p><input type='checkbox' id='checkbox-gaming-in-experience-game-GetStarted' onclick='activeGameExperienceGetStarted()'></div></div><div id='experience-school-container-GetStarted'><div id='experience-school-GetStarted'><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/school-log.png' id='school-log-in-experience-school-GetStarted'></img><p id='text-school-in-experience-school-GetStarted'>School</p><input type='checkbox' id='checkbox-school-in-experience-school-GetStarted' onclick='activeSchoolExperienceGetStarted()'></div></div><div id='experience-family-container-GetStarted'><div id='experience-family-GetStarted'><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/family-log.png' id='school-log-in-experience-school-GetStarted'></img><p id='text-school-in-experience-school-GetStarted'>Family</p><input type='checkbox' id='checkbox-school-in-experience-school-GetStarted' onclick='activeFamilyExperienceGetStarted()'></div></div><div id='experience-entertainment-container-GetStarted'><div id='experience-entertainment-GetStarted'><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/fun-log.png' id='school-log-in-experience-school-GetStarted'></img><p id='text-school-in-experience-school-GetStarted'>Fun</p><input type='checkbox' id='checkbox-school-in-experience-school-GetStarted' onclick='activeEntertainmentExperienceGetStarted()'></div></div><div id='experience-creativity-container-GetStarted'><div id='experience-creativity-GetStarted'><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/creativity-log.png' id='school-log-in-experience-school-GetStarted'></img><p id='text-creativity-in-experience-creativity-GetStarted'>Creativity</p><input type='checkbox' id='checkbox-school-in-experience-school-GetStarted' onclick='activeCreativityExperienceGetStarted()'></div></div><div id='experience-business-container-GetStarted'><div id='experience-business-GetStarted'><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/business-log.png' id='school-log-in-experience-school-GetStarted'></img><p id='text-school-in-experience-school-GetStarted'>Business</p><input type='checkbox' id='checkbox-school-in-experience-school-GetStarted' onclick='activeBusinessExperienceGetStarted()'></div></div><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-next-no-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonNextToThankYouGetStarted()'>Next</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+        setTimeout(() => {
+            document.getElementById("container-to-animation-in-div-GetStarted").innerHTML = "<img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/card.png' id='animation-card-in-select-your-experience-fixed-GetStarted'></img>";
+        }, 400);
+        setTimeout(() => {
+            document.getElementById("container-to-animation-in-div-GetStarted").innerHTML = "<img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/card-purple.png' id='animation-card-in-select-your-experience-three-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/card pink.png' id='animation-card-in-select-your-experience-two-GetStarted'></img><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/card.png' id='animation-card-in-select-your-experience-GetStarted'></img>";
+        }, 1200);
+}, 2421);
+
+
+
+
+}
+
+function activeGameExperienceGetStarted() {
+    document.getElementById("experience-game-container-GetStarted").innerHTML = "<div id='experience-game-active-GetStarted'><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/game-log-two.png' id='game-log-in-experience-game-GetStarted'></img><p id='text-gaming-in-experience-game-GetStarted'>Gaming</p><input type='checkbox' id='checkbox-gaming-in-experience-game-GetStarted' checked onclick='activeDonTGameExperienceGetStarted()'></div>";
+}
+
+function activeDonTGameExperienceGetStarted() {
+    document.getElementById("experience-game-container-GetStarted").innerHTML = "<div id='experience-game-GetStarted'><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/game-log-two.png' id='game-log-in-experience-game-GetStarted'></img><p id='text-gaming-in-experience-game-GetStarted'>Gaming</p><input type='checkbox' id='checkbox-gaming-in-experience-game-GetStarted' onclick='activeGameExperienceGetStarted()'></div>";
+}
+
+function activeSchoolExperienceGetStarted() {
+    document.getElementById("experience-school-container-GetStarted").innerHTML = "<div id='experience-school-active-GetStarted'><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/school-log.png' id='school-log-in-experience-school-GetStarted'></img><p id='text-school-in-experience-school-GetStarted'>School</p><input type='checkbox' id='checkbox-school-in-experience-school-GetStarted' checked onclick='activeDonTSchoolExperienceGetStarted()'></div>";
+}
+
+function activeDonTSchoolExperienceGetStarted() {
+    document.getElementById("experience-school-container-GetStarted").innerHTML = "<div id='experience-school-GetStarted'><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/school-log.png' id='school-log-in-experience-school-GetStarted'></img><p id='text-school-in-experience-school-GetStarted'>School</p><input type='checkbox' id='checkbox-school-in-experience-school-GetStarted' onclick='activeSchoolExperienceGetStarted()'></div>";
+}
+
+function activeFamilyExperienceGetStarted() {
+    document.getElementById("experience-family-container-GetStarted").innerHTML = "<div id='experience-family-active-GetStarted'><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/family-log.png' id='school-log-in-experience-school-GetStarted'></img><p id='text-school-in-experience-school-GetStarted'>Family</p><input type='checkbox' checked id='checkbox-school-in-experience-school-GetStarted' onclick='activeDonTFamilyExperienceGetStarted()'></div>";
+}
+
+function activeDonTFamilyExperienceGetStarted() {
+    document.getElementById("experience-family-container-GetStarted").innerHTML = "<div id='experience-family-GetStarted'><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/family-log.png' id='school-log-in-experience-school-GetStarted'></img><p id='text-school-in-experience-school-GetStarted'>Family</p><input type='checkbox' id='checkbox-school-in-experience-school-GetStarted' onclick='activeFamilyExperienceGetStarted()'></div>";
+}
+
+function activeEntertainmentExperienceGetStarted() {
+    document.getElementById("experience-entertainment-container-GetStarted").innerHTML = "<div id='experience-entertainment-active-GetStarted'><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/fun-log.png' id='school-log-in-experience-school-GetStarted'></img><p id='text-school-in-experience-school-GetStarted'>Fun</p><input type='checkbox' checked id='checkbox-school-in-experience-school-GetStarted' onclick='activeDonTEntertainmentExperienceGetStarted()'></div>";
+}
+
+function activeDonTEntertainmentExperienceGetStarted() {
+    document.getElementById("experience-entertainment-container-GetStarted").innerHTML = "<div id='experience-entertainment-GetStarted'><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/fun-log.png' id='school-log-in-experience-school-GetStarted'></img><p id='text-school-in-experience-school-GetStarted'>Fun</p><input type='checkbox' id='checkbox-school-in-experience-school-GetStarted' onclick='activeEntertainmentExperienceGetStarted()'></div>";
+}
+
+function activeCreativityExperienceGetStarted() {
+    document.getElementById("experience-creativity-container-GetStarted").innerHTML = "<div id='experience-creativity-active-GetStarted'><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/creativity-log.png' id='school-log-in-experience-school-GetStarted'></img><p id='text-creativity-in-experience-creativity-GetStarted'>Creativity</p><input type='checkbox' id='checkbox-school-in-experience-school-GetStarted' checked onclick='activeDontTCreativityExperienceGetStarted()'></div>";
+}
+
+function activeDontTCreativityExperienceGetStarted() {
+    document.getElementById("experience-creativity-container-GetStarted").innerHTML = "<div id='experience-creativity-GetStarted'><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/creativity-log.png' id='school-log-in-experience-school-GetStarted'></img><p id='text-creativity-in-experience-creativity-GetStarted'>Creativity</p><input type='checkbox' id='checkbox-school-in-experience-school-GetStarted' onclick='activeCreativityExperienceGetStarted()'></div>";
+}
+
+function activeBusinessExperienceGetStarted() {
+    document.getElementById("experience-business-container-GetStarted").innerHTML = "<div id='experience-business-active-GetStarted'><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/business-log.png' id='school-log-in-experience-school-GetStarted'></img><p id='text-school-in-experience-school-GetStarted'>Business</p><input type='checkbox' id='checkbox-school-in-experience-school-GetStarted' checked onclick='activeDonTBusinessExperienceGetStarted()'></div>";
+}
+
+function activeDonTBusinessExperienceGetStarted() {
+    document.getElementById("experience-business-container-GetStarted").innerHTML = "<div id='experience-business-GetStarted'><img src='SystemAll3/SysRoot96/LibaryRootSolmentIcons/business-log.png' id='school-log-in-experience-school-GetStarted'></img><p id='text-school-in-experience-school-GetStarted'>Business</p><input type='checkbox' id='checkbox-school-in-experience-school-GetStarted' onclick='activeBusinessExperienceGetStarted()'></div>";
+}
+
+function buttonNextToThankYouGetStarted() {
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed'><center><div id='loading-animation-in-just-a-moment-GetStarted'></div></center><br><p id='text-just-a-moment-in-getstarted-GetStarted'>Just a moment...</p></div>";
+    setTimeout (() => {
+        document.getElementById("container-to-animation-in-div-GetStarted").innerHTML = "";
+        document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div><p id='text-thank-you-to-stop-getstarted-in-GetStarted'>Thank you!</p><p id='text-thank-you-for-your-part-and-tacs-one-GetStarted'>Thank you for your participate in this Solment All 3 setup.</p><p id='text-thank-you-for-your-part-and-tacs-two-GetStarted'>Your Solment All 3 is ready for use now. Let's go!</p><div id='button-next-no-active-in-getstarted-GetStarted-container-to-active-this-button-GetStarted'><button id='button-finish-active-in-getstarted-GetStarted-active-GetStarted' onclick='buttonFinishToStartDesktopGetStarted()'>Finish</button></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+        setTimeout(() => {
+            document.getElementById("container-to-animation-in-div-GetStarted").innerHTML = "";
+        }, 400);
+        
+}, 2421);
+
+
+
+}
+
+function buttonFinishToStartDesktopGetStarted() {
+    twoPartitionNSTLLStSeJtMN_VARIABLE_STORAGE = 0;
+    localStorage.setItem('stSeJtTwoPartitionNSTLL', twoPartitionNSTLLStSeJtMN_VARIABLE_STORAGE);
+    document.getElementById("arrow-left-to-one-GetStart-in-container-GetStarted").innerHTML = "";
+    document.getElementById("container-to-animation-in-div-GetStarted").innerHTML = "";
+    document.getElementById("container-to-div-s-GetStarted").innerHTML = "<div id='cont-to-get-started-div-ht-GetStarted-stoped-fixed-no-text-align-GetStarted'><div id='animation-in-getstarted-div-container-in-getstarted-GetStarted'></div></div><div id='two-animaiton-container-to-the-keyboard-in-GetStarted'></div>";
+    
+    setTimeout (() => {
+         document.getElementById("restart-to-install-container-to-div").innerHTML = "<div id='restart-to-install-StSeJt-fixed-ani-transparen-fixed'><p id='setup-is-starting-services-p-text-StSeJt'>Just a moment...</p><div id='loading-animation-installing-solment-all-StSeJt-two'></div></div>";
+    }, 2000);
+    setTimeout (() => {
+        document.getElementById("restart-to-install-container-to-div").innerHTML = "";
+        document.getElementById("container-to-desktop-getting-ready-GetStarted").innerHTML = "<div id='load-screen-for-desktop-GetStarted'></div>";
+   }, 7000);
+   setTimeout (() => {
+    document.getElementById("load-screen-for-desktop-GetStarted").innerHTML = "<img src='SystemAll3/Solment All 3.1 Present.png' id='img-solment-all-in-load-screen-GetStarted'></img><p id='text-solment-all-three-in-load-screen-in-GetStarted'>Solment All 3</p><p id='text-dont-turn-off-your-pc-GetStarted'>Don't turn off or unplug your device.</p>";
+    }, 7200);
+    setTimeout (() => {
+        document.getElementById("container-to-desktop-getting-ready-GetStarted").innerHTML = "<div id='load-screen-for-desktop-stoped-GetStarted'></div>";
+        document.getElementById("restart-to-install-container-to-div").innerHTML = "<div id='restart-to-install-StSeJt-fixed-ani-transparen-fixed'><p id='setup-is-starting-services-p-text-StSeJt'>Getting ready...</p><p id='text-dont-turn-off-your-pc-two-GetStarted'>Don't turn off or unplug your device.</p><div id='loading-animation-installing-solment-all-StSeJt-two'></div></div>";
+    }, 10200);
+    setTimeout (() => {
+        document.getElementById("container-to-desktop-getting-ready-GetStarted").innerHTML = "<div id='load-screen-for-desktop-black-GetStarted'><p id='text-hi-white-in-the-black-screen-in-GetStarted'>Hello.</p><div id='div-to-load-ani-in-the-black-screen-GetStarted'></div></div>";
+        document.getElementById("restart-to-install-container-to-div").innerHTML = "";
+    }, 13200);
+    setTimeout (() => {
+        document.getElementById("div-to-load-ani-in-the-black-screen-GetStarted").innerHTML = "<div id='loading-animation-installing-solment-all-StSeJt-two'></div>";
+    }, 14500);
+    setTimeout (() => {
+        document.getElementById("container-to-desktop-getting-ready-GetStarted").innerHTML = "<div id='load-screen-for-desktop-black-stoped-GetStarted'></div>";
+    }, 16500);
+    setTimeout (() => {
+        document.getElementById("contianerBreakerStarterDesktop-SolmentAll").innerHTML = "<link rel='stylesheet' href='SystemAll3/SysRoot96/-rd-desktop-sol-desV-2.0.css'>";
+        document.getElementById("container-to-stoped-getstarted-stylesheets-installer").innerHTML = "";
+        document.getElementById("container-to-stoped-StSeJt-Sytles-commonCss").innerHTML = "";
+        document.getElementById("container-rd-d-e-conect-hotkeys").innerHTML = "<script src='SystemAll3/pg start/run.js'></script>";
+        document.getElementById("taskbar-container").innerHTML = "<div id='taskbar-ani-start'></div>";
+    }, 17500);
+    setTimeout (() => {
+        document.getElementById("notification-Welcome-To-Solment-All-container").innerHTML = "<div id='notification-Welcome-To-Solment-All'><img src='SystemAll3/Solment All 3.1 Present.png' id='img-solment-all-in-notification-Welcome-To-Solment-All'></img><b id='text-solment-all-in-notification-Welcome-To-Solment-All'>Solment All</b><img onclick='buttonCloseNotificationWelcomeToSolmentAll()' src='System-log/close/@close-image-theme-light.png' id='img-close-in-notification-Welcome-To-Solment-All'></img><i id='text-point-point-point-in-notification-Welcome-To-Solment-All'>. . .</i><p id='text-Welcome-to-Solment-All-p-in-h2-in-notification-Welcome-to-Solment-All'>Welcome to Solment All</p><p id='text-description-Welcome-to-your-new-OS-Solment-All-three-and-continue-in-notification-Welcome-to-Solment-All'>Welcome to your new OS, Solment All 3, we have a lot of a<br>changes and the new features! So, let's get started!</p></div>";
+        document.getElementById("audio").play();
+    }, 19500);
+}
+
+// ©Solment Bros Corporation. All rights reserved.

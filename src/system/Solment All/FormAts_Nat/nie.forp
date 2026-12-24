@@ -1,0 +1,5 @@
+@format <nie>
+
+gen(
+	log('nie') = ('app');
+)

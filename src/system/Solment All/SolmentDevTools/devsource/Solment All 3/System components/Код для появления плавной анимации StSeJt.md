@@ -1,0 +1,1 @@
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;

@@ -1,0 +1,4 @@
+// change in every version
+let versionSolmentAllSystem = 'Solment All 3';
+let versionPHSolmentAllSystem;  // changesSys.
+let buildSolmentAllSystem = "24086";

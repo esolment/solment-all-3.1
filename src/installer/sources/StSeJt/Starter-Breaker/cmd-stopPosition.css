@@ -1,0 +1,8 @@
+.cmd-SolmentAll-stopPosition {
+    display: none;
+    animation: cmd-SolmentAll-stopPosition-ani-key-anti-load 0.3s ease-in-out 1;
+}
+@keyframes cmd-SolmentAll-stopPosition-ani-key-anti-load {
+    from { display: block; opacity: 1; }
+    to { display: none; opacity: 0; }
+}

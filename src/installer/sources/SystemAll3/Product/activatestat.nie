@@ -1,0 +1,13 @@
+// ©️Solment Bros Corporation. All rights reserved.
+let solmentAllSystemActivateStatus = parseInt(localStorage.getItem('solmentAllSystemActivateStatus')) || 0;
+localStorage.setItem('solmentAllSystemActivateStatus', solmentAllSystemActivateStatus);
+
+function disableSystemActivateSolmentAllKeyActivate() {
+    solmentAllSystemActivateStatus = 0; // system no activate
+    localStorage.setItem('solmentAllSystemActivateStatus', solmentAllSystemActivateStatus);
+}
+
+function onSystemActivateSolmentAllKeyActivate() {
+    solmentAllSystemActivateStatus = 1; // system activate
+    localStorage.setItem('solmentAllSystemActivateStatus', solmentAllSystemActivateStatus);
+}

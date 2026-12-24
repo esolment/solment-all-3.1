@@ -1,0 +1,10 @@
+/Installer/
+/build/
+/release/
+/.cache/
+node_modules/
+*.wim
+*.msixbundle
+/src/installer/sources/SystemAll3/FileExplorer/
+/src/system/Solment All/SystemAll3/FileExplorer/
+/src/installer/sources/sollogon*.exe

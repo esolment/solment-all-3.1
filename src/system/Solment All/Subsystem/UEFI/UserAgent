@@ -1,0 +1,45 @@
+const userAgent = navigator.userAgent.toLowerCase();
+const userAgentSys = navigator.userAgent.toLowerCase();
+
+setTimeout(() => {
+    // Проверяем, содержит ли строка userAgent имя браузера Vivaldi
+if (userAgent.includes('chrome', 'vivaldi')) {
+    // X
+    console.log("X");
+} else if (userAgent.includes('yandex')) {
+    HARD_ERROR_CODE = "CRITICAL_COMPATIBILITY_KERNEL";
+    BSOD_HARD_ERROR_START_VALUE = 2;
+    console.log("yandex");
+} else if (userAgent.includes('firefox')) {
+    HARD_ERROR_CODE = "CRITICAL_COMPATIBILITY_KERNEL";
+    BSOD_HARD_ERROR_START_VALUE = 2;
+    console.log("firefox");
+} else if (userAgent.includes('safari')) {
+    HARD_ERROR_CODE = "CRITICAL_COMPATIBILITY_KERNEL";
+    BSOD_HARD_ERROR_START_VALUE = 2;
+    console.log("safari");
+} else if (userAgent.includes('opera')) {
+    HARD_ERROR_CODE = "CRITICAL_COMPATIBILITY_KERNEL";
+    BSOD_HARD_ERROR_START_VALUE = 2;
+    console.log("opera");
+} else {
+    HARD_ERROR_CODE = "CRITICAL_COMPATIBILITY_KERNEL";
+    BSOD_HARD_ERROR_START_VALUE = 2;
+    console.log("else");
+}
+
+
+if (userAgentSys.includes("windows")) {
+    console.log("Пользователь использует Windows.");
+} else if (userAgentSys.includes("linux")) {
+    console.log("Пользователь использует Linux.");
+    HARD_ERROR_CODE = "CRITICAL_COMPATIBILITY_KERNEL";
+    BSOD_HARD_ERROR_START_VALUE = 2;
+} else if (userAgentSys.includes("mac os")) {
+    HARD_ERROR_CODE = "CRITICAL_COMPATIBILITY_KERNEL";
+    BSOD_HARD_ERROR_START_VALUE = 2;
+} else {
+    HARD_ERROR_CODE = "CRITICAL_COMPATIBILITY_KERNEL";
+    BSOD_HARD_ERROR_START_VALUE = 2;
+}
+}, 1000);

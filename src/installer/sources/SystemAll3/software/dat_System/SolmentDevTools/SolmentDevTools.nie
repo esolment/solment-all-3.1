@@ -1,0 +1,17 @@
+let SOLMENT_DEV_TOOLS_WINDOW_START_POSITION = 1;
+let SOLMENT_DEV_TOOLS_WINDOW_START_POSITION_TASK = 1;
+
+setInterval(() => {
+    if (SOLMENT_DEV_TOOLS_WINDOW_START_POSITION == 2) {
+        SOLMENT_DEV_TOOLS_WINDOW_START_POSITION = 1;
+        SOLMENT_DEV_TOOLS_WINDOW_START_POSITION_TASK = 2;
+        document.getElementById("SolmentDevToolsPassword_WINDOW").style.display = "block";
+
+    }
+}, 2000);
+
+function buttonCloseSolmentDevToolsSolmentAll() {
+
+}
+
+//

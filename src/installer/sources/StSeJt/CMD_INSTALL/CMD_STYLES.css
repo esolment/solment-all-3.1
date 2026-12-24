@@ -1,0 +1,136 @@
+@font-face {
+    font-family: cmdMono;
+    src: url(font/Solment\ Mono.ttf);
+}
+#cmd-SolmentAll {
+    position: absolute;
+    z-index: auto;
+    width: 1181px;
+    background-color: #000000;
+    color: white;
+    text-align: left;
+    border-radius: 8px;
+    border: 2px solid rgb(50, 48, 49);
+    height: 650px;
+    resize: both;
+    overflow: auto;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    min-width: 700px;
+    min-height: 500px;
+    z-index: 10;
+}
+
+#cmd-SolmentAllheader {
+    z-index: 10;
+    color: #fff;
+    padding: 10px;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+    height: 22px;
+    background-color: rgb(26, 25, 25);
+}
+
+#cmdConsole {
+    background-color: black;
+    font-family: cmdMono;
+    font-size: 15px;
+    margin-left: 20px;
+    overflow-y: scroll;
+    scroll-behavior: smooth;
+    height: 580px;
+}
+
+#commandInput {
+    background-color: black;
+    color: white;
+    font-family: cmdMono;
+    margin-left: 20px;
+    outline: none;
+    position: relative;
+    top: 83px;
+    left: 130px;
+    border: none;
+    width: 800px;
+    font-size: 15px;
+}
+
+#img-cmd-in-cmd-SolmentAllheader-header-SolmentAll {
+    width: 30px;
+    position: relative;
+    top: -4px;
+    left: 3px;
+    user-select: none;
+}
+
+#text-administrator-command-prompt-in-cmd-SolmentAllheader-header-SolmentAll {
+    color: rgb(149, 142, 142);
+    position: relative;
+    top: -48px;
+    left: 43px;
+    font-size: 14px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    user-select: none;
+}
+
+#cmd-SolmentAllheader-close-SolmentAll {
+    padding: 10px;
+    border-top-right-radius: 10px;
+    z-index: 10;
+    position: absolute;
+    top: 0;
+    right: 10px;
+    margin-right: -10px;
+    height: 23px;
+    width: 23px;
+    background-color: rgb(26, 25, 25);
+    tansition: all .1s linear;
+    -webkit-transition: all .1s linear;
+    -moz-transition: all .1s linear; 	
+    text-transform: uppercase;
+    text-align: center;
+}
+
+#cmd-SolmentAllheader-close-SolmentAll:hover {
+    background: #ff0000;
+    tansition: all .1s linear;
+    -webkit-transition: all .1s linear;
+    -moz-transition: all .1s linear;
+}
+
+#cmd-SolmentAllheader-close-image-SolmentAll {
+    width: 14px;
+    top: 0px;
+    position: relative;
+    user-select: none;
+}
+
+#cmd-SolmentAllheader-fullscreen-SolmentAll {
+    padding: 10px;
+    z-index: 10;
+    position: absolute;
+    top: 0;
+    right: 43px;
+    height: 23px;
+    width: 23px;
+    background-color: rgb(26, 25, 25);
+    tansition: all .1s linear;
+    -webkit-transition: all .1s linear;
+    -moz-transition: all .1s linear; 	
+    text-transform: uppercase;
+    text-align: center;
+}
+
+#cmd-SolmentAllheader-fullscreen-SolmentAll:hover {
+    background: #ff0000;
+    tansition: all .1s linear;
+    -webkit-transition: all .1s linear;
+    -moz-transition: all .1s linear;
+}
+
+#cmd-SolmentAllheader-fullscreen-image-SolmentAll {
+    width: 16px;
+    top: 2px;
+    position: relative;
+    user-select: none;
+}

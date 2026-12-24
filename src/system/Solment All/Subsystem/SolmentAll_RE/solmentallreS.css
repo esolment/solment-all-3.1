@@ -1,0 +1,262 @@
+#image-one-oneStart-two_RE {
+    top: 240px;
+    position: relative;
+    width: 190px;
+    animation: image-one-oneStart-two_RE-ani 1.2s ease-in-out 1;
+}
+@keyframes image-one-oneStart-two_RE-ani {
+    from { top: 300px; width: 200px; }
+    to { top: 240px; width: 190px; }
+}
+
+#image-one-oneStart-two-no-ani_RE {
+    top: 240px;
+    position: relative;
+    width: 190px;
+}
+
+#image-two-oneStart_RE {
+    text-align: center;
+    width: 110px;
+    display: block;
+    position: relative;
+    top: 350px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#text-preparing-diagnostic_RE {
+    color: white;
+    user-select: none;
+    font-family: seguivarstsejt;
+    position: relative;
+    top: 370px;
+    font-size: 40px;
+    font-weight: 100;
+}
+
+#system-diagnostics-black-screen-load_RE {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    text-align: center;
+    background-color: black;
+    cursor: none;
+    z-index: 3874344839849;
+}
+
+#image-one-oneStart-two-no-ani-close_RE {
+    top: 240px;
+    position: relative;
+    width: 190px;
+    animation: image-one-oneStart-two-no-ani-close_RE-ani 3s ease-in-out 1;
+}
+@keyframes image-one-oneStart-two-no-ani-close_RE-ani {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+
+/* SolRE */
+#SolRE_NOTIFIC_window {
+    width: 100%;
+    height: 100%;
+    background-color: #300327;
+    position: fixed;
+    z-index: 999999999999999999;
+    display: none;
+    left: 0;
+    top: 0;
+}
+#SolRE_NOTIFIC_text-main_window {
+    font-family: seguivarstsejt;
+    color: white;
+    font-size: 68px;
+    font-weight: 200;
+    position: fixed;
+    top: 55px;
+    left: 215px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+#SolRE_NOTIFIC_text-h-up-description439829_window {
+    font-family: seguivarstsejt;
+    color: white;
+    font-size: 28px;
+    font-weight: 200;
+    position: fixed;
+    top: 190px;
+    left: 215px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+#SolRE_NOTIFIC_text-description901840_window {
+    font-family: seguivarstsejt;
+    color: white;
+    font-size: 20px;
+    font-weight: 150;
+    position: fixed;
+    top: 242px;
+    left: 215px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+#SolRE_NOTIFIC_button_restart94344_window {
+    background-color: #300327;
+    color: white;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    font-family: seguivarstsejt;
+    font-size: 15px;
+    position: fixed;
+    top: 360px;
+    left: 620px;
+    border: white 3px solid;
+    height: 30px;
+    padding-left: 17px;
+    padding-right: 17px;
+}
+#SolRE_NOTIFIC_button_restart94344_window:hover {
+    background-color: #4a1c45;
+}
+#SolRE_NOTIFIC_button_restart79534_window {
+    background-color: #300327;
+    color: white;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    font-family: seguivarstsejt;
+    font-size: 15px;
+    position: fixed;
+    top: 360px;
+    left: 730px;
+    border: white 3px solid;
+    height: 30px;
+    padding-left: 17px;
+    padding-right: 17px;
+}
+#SolRE_NOTIFIC_button_restart79534_window:hover {
+    background-color: #4a1c45;
+}
+
+
+#SolRE_NOTIFIC_text_main_two_window {
+    font-family: seguivarstsejt;
+    color: white;
+    font-size: 58px;
+    font-weight: 200;
+    position: fixed;
+    top: 55px;
+    left: 115px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+
+#SolRE_NOTIFIC_button_main_style_window {
+    position: relative;
+    width: 485px;
+    height: 160px;
+    top: 184px;
+    left: 115px;
+    background-color: #300327;
+    border: none;
+    color: white;
+}
+#SolRE_NOTIFIC_button_main_style_window:hover {
+    background-color: #502848;
+}
+#SolRE_NOTIFIC_button_main_style_window:active {
+    color: #300327;
+    background-color: #ffffff;
+}
+
+#SolRE_NOTIFIC_button_right_main_style_window {
+    position: relative;
+    width: 485px;
+    height: 160px;
+    top: 184px;
+    left: 115px;
+    background-color: #300327;
+    border: none;
+    color: white;
+    margin-left: 60px;
+}
+#SolRE_NOTIFIC_button_right_main_style_window:hover {
+    background-color: #502848;
+}
+#SolRE_NOTIFIC_button_right_main_style_window:active {
+    color: #300327;
+    background-color: #ffffff;
+}
+
+#SolRE_NOTIFIC_image_main_style_window {
+    width: 140px;
+    position: absolute;
+    left: 10px;
+    top: 9px;
+}
+
+#SolRE_NOTIFIC_text-in-button_main_style_window {
+    font-family: seguivarstsejt;
+    font-size: 33px;
+    position: absolute;
+    left: 170px;
+    top: 9px;
+    font-weight: 400;
+}
+#SolRE_NOTIFIC_text-description-in-btn_main_style_window {
+    font-family: seguivarstsejt;
+    font-size: 18px;
+    position: absolute;
+    left: 170px;
+    top: 60px;
+    text-align: left;
+    font-weight: 300;
+}
+
+#turnScreenIdLoadTypeSolRE {
+    background-color: #300327;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    position: fixed;
+    z-index: 839943;
+}
+#turnScreenIdLoadTypeSolRE_closer {
+    background-color: #300327;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    position: fixed;
+    z-index: 9899899883943489988;
+    opacity: 0;
+    animation: turnScreenIdLoadTypeSolRE_closer-ani-close 1s ease-in-out 1;
+}
+@keyframes turnScreenIdLoadTypeSolRE_closer-ani-close {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+
+#button-text-back_SolRE-style {
+    color: white;
+    font-family: seguivarstsejt;
+    position: fixed;
+    top: 49px;
+    left: 27px;
+    font-size: 65px;
+}
+#button-text-back_SolRE-style:hover {
+    color: rgb(169, 167, 167);
+}
+
+
+/* SolRE SolRE_CMD_SCREEN_ID_SUBSYSTEMCMD */
+
+#SolRE_CMD_SCREEN_ID_SUBSYSTEMCMD {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #4a1c45;
+    z-index: 9;
+    display: none;
+}

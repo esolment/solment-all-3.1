@@ -1,0 +1,1216 @@
+#cont-to-get-started-div-ht-GetStarted {
+    width: 1100px;
+    height: 700px;
+    position: relative;
+    background-color: rgb(47 17 40 / 86%);
+    display: block;
+    margin-top: auto;
+    top: 90px;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+    animation: cont-to-get-started-div-ht-GetStarted-ani-Key 1s ease-in-out 1;
+}
+@keyframes cont-to-get-started-div-ht-GetStarted-ani-Key {
+    from { width: 99999px; height: 99999px; top: 0px; background-color: rgba(35, 9, 26, 0.863); }
+    to { width: 1100px; height: 700px; top: 90px; background-color: rgb(47 17 40 / 86%); }
+}
+
+#cont-to-get-started-div-ht-GetStarted-stoped-fixed-no-text-align-GetStarted {
+    width: 1px;
+    height: 1px;
+    position: relative;
+    background-color: rgb(47 17 40 / 86%);
+    display: block;
+    margin-top: auto;
+    top: 500px;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+    opacity: 0;
+    animation: cont-to-get-started-div-ht-GetStarted-stoped-fixed-no-text-align-GetStarted-ani-Key 1s ease-in-out 1;
+}
+@keyframes cont-to-get-started-div-ht-GetStarted-stoped-fixed-no-text-align-GetStarted-ani-Key {
+    from { opacity: 1; width: 1100px; height: 700px; top: 90px; }
+    to { opacity: 0; width: 1; height: 1px; top: 500px; }
+}
+
+#arrow-left-to-one-GetStart-in-GetStarted {
+    position: fixed;
+    width: 50px;
+    left: 270px;
+    top: 130px;
+}
+
+#cont-to-get-started-div-ht-GetStarted-fixed {
+    width: 1100px;
+    height: 700px;
+    position: relative;
+    background-color: rgb(47 17 40 / 86%);
+    display: block;
+    margin-top: auto;
+    top: 90px;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+    text-align: center;
+}
+
+#cont-to-get-started-div-ht-GetStarted-fixed-no-text-align-GetStarted {
+    width: 1100px;
+    height: 700px;
+    position: relative;
+    background-color: rgb(47 17 40 / 86%);
+    display: block;
+    margin-top: auto;
+    top: 90px;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+}
+
+#loading-animation-in-just-a-moment-GetStarted {
+    border: 16px solid rgb(255, 255, 255);
+    border-radius: 50%;
+    border-top: 16px solid transparent;
+    width: 50px;
+    height: 50px;
+    -webkit-animation: spio 2s linear infinite;
+    animation: spio 2s linear infinite;
+    position: relative;
+    top: 300px;
+}
+@-webkit-keyframes spio {
+    0% { -webkit-transform: rotate(0deg); }
+    100% { -webkit-transform: rotate(360deg); }
+}
+@keyframes spio {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+#input-name-device-in-getstarted-GetStarted {
+    background-color: rgb(29, 2, 18);
+    color: white;
+    width: 380px;
+    height: 39px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    border-bottom: 5px solid rgb(88, 13, 74);
+    border-radius: 7px;
+    
+    position: fixed;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    top: 420px;
+    font-family: seguivargetstarted;
+    left: 680px;
+    outline: none;
+}
+
+#animation-in-name-device-one-laptop-in-getstarted-GetStarted {
+    position: fixed;
+    width: 300px;
+    top: 300px;
+    left: 250px;
+    animation: animation-in-name-device-one-laptop-in-getstarted-GetStarted-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes animation-in-name-device-one-laptop-in-getstarted-GetStarted-ani-Key {
+    from { opacity: 0; width: 250px; top: 500px; }
+    to { opacity: 1; width: 300px; top: 300px; }
+}
+
+#animation-in-name-device-two-visit-account-in-getstarted-GetStarted {
+    position: fixed;
+    width: 150px;
+    top: 280px;
+    left: 420px;
+    animation: animation-in-name-device-two-visit-account-in-getstarted-GetStarted-ani-Key 0.7s ease-in-out 1;
+}
+@keyframes animation-in-name-device-two-visit-account-in-getstarted-GetStarted-ani-Key {
+    from { opacity: 0; top: 400px; }
+    to { opacity: 1; top: 280px; }
+}
+
+#country-select-in-getstarted-GetStarted {
+    background-color: rgb(19, 1, 21);
+    border-radius: 15px;
+    color: white;
+    height: 400px;
+    
+    width: 570px;
+    position: fixed;
+    left: 680px;
+    top: 250px;
+    border: purple solid 3px;
+    font-size: 30px;
+    outline: none;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+#country-select-in-getstarted-GetStarted::-webkit-scrollbar {
+    width: 0;
+}
+
+#animation-earth-in-select-country-in-getstarted-GetStarted {
+    width: 220px;
+    position: fixed;
+    top: 310px;
+    left: 318px;
+    animation: animation-earth-in-select-country-in-getstarted-GetStarted-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes animation-earth-in-select-country-in-getstarted-GetStarted-ani-Key {
+    from { opacity: 0; top: 360px; }
+    to { opacity: 1; top: 310px; }
+}
+
+#animation-air-in-select-country-in-getstarted-GetStarted {
+    width: 160px;
+    position: fixed;
+    top: 310px;
+    left: 400px;
+    animation: animation-air-in-select-country-in-getstarted-GetStarted-ani-Key 0.8s ease-in-out 1;
+}
+@keyframes animation-air-in-select-country-in-getstarted-GetStarted-ani-Key {
+    from { opacity: 0; left: 200px; top: 500px; }
+    to { opacity: 1; left: 400px; top: 310px; }
+}
+
+#button-setup-for-personal-use-in-getstarted-GetStarted {
+    position: fixed;
+    background-color: transparent;
+    left: 680px;
+    top: 300px;
+    width: 500px;
+    border-radius: 15px;
+    height: 180px;
+}
+#button-setup-for-personal-use-in-getstarted-GetStarted:hover {
+    background: linear-gradient(0.25turn, rgba(194, 29, 194, 0.425), rgba(0, 0, 255, 0.414));
+}
+
+#button-setup-for-work-or-schcool-in-getstarted-GetStarted {
+    position: fixed;
+    background-color: transparent;
+    left: 680px;
+    top: 500px;
+    width: 500px;
+    border-radius: 15px;
+    height: 180px;
+}
+#button-setup-for-work-or-schcool-in-getstarted-GetStarted:hover {
+    background: linear-gradient(0.25turn, rgba(194, 29, 194, 0.425), rgba(0, 0, 255, 0.414));
+}
+
+#button-setup-for-personal-use-in-getstarted-GetStarted-active-GetStarted {
+    position: fixed;
+    background: linear-gradient(0.25turn, rgb(194, 29, 194), rgb(0, 0, 255));
+    left: 680px;
+    top: 300px;
+    width: 500px;
+    border-radius: 15px;
+    height: 180px;
+}
+
+#button-setup-for-work-or-schcool-in-getstarted-GetStarted-active-GetStarted {
+    position: fixed;
+    background: linear-gradient(0.25turn, rgb(194, 29, 194), rgb(0, 0, 255));
+    left: 680px;
+    top: 500px;
+    width: 500px;
+    border-radius: 15px;
+    height: 180px;
+}
+
+#animation-comment-in-set-up-for-in-getstarted-GetStarted {
+    position: fixed;
+    width: 250px;
+    left: 320px;
+    top: 300px;
+    animation: animation-comment-in-set-up-for-in-getstarted-GetStarted-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes animation-comment-in-set-up-for-in-getstarted-GetStarted-ani-Key {
+    from { opacity: 0; width: 250px; }
+    to { opacity: 1; width: 250px; }
+}
+
+#animation-camera-in-set-up-for-getstarted-GetStarted {
+    position: fixed;
+    width: 170px;
+    left: 500px;
+    top: 280px;
+    transform: rotate(12deg);
+    animation: animation-camera-in-set-up-for-getstarted-GetStarted-ani-Key 0.7s ease-in-out 1;
+}
+@keyframes animation-camera-in-set-up-for-getstarted-GetStarted-ani-Key {
+    from { transform: rotate(-360deg); opacity: 0; left: 400px; top: 350px; }
+    to { transform: rotate(12deg); opacity: 1; left: 500px; top: 280px; }
+}
+
+#animation-file-ico-in-set-up-for-getstarted-GetStarted {
+    position: fixed;
+    width: 100px;
+    left: 520px;
+    top: 420px;
+    transform: rotate(13deg);
+    animation: animation-file-ico-in-set-up-for-getstarted-GetStarted-ani-Key 0.7s ease-in-out 1;
+}
+@keyframes animation-file-ico-in-set-up-for-getstarted-GetStarted-ani-Key {
+    from { transform: rotate(-10deg); opacity: 0; left: 400px; top: 350px; }
+    to { transform: rotate(12deg); opacity: 1; left: 520px; top: 420px; }
+}
+
+#animation-mail-in-set-up-for-getstarted-GetStarted {
+    position: fixed;
+    width: 100px;
+    left: 280px;
+    top: 450px;
+    transform: rotate(-70deg);
+    animation: animation-mail-in-set-up-for-getstarted-GetStarted-ani-Key 0.7s ease-in-out 1;
+}
+@keyframes animation-mail-in-set-up-for-getstarted-GetStarted-ani-Key {
+    from { transform: rotate(-10deg); opacity: 0; left: 400px; top: 350px; }
+    to { transform: rotate(-70deg); opacity: 1; left: 280px; top: 450px; }
+}
+
+#animation-galery-in-set-up-for-getstarted-GetStarted {
+    position: fixed;
+    width: 100px;
+    left: 300px;
+    top: 330px;
+    transform: rotate(-13deg);
+    animation: animation-galery-in-set-up-for-getstarted-GetStarted-ani-Key 0.7s ease-in-out 1;
+}
+@keyframes animation-galery-in-set-up-for-getstarted-GetStarted-ani-Key {
+    from { transform: rotate(-10deg); opacity: 0; left: 400px; top: 350px; }
+    to { transform: rotate(-13deg); opacity: 1; left: 300px; top: 330px; }
+}
+
+#image-wallpaper-one-in-getstarted-GetStarted {
+    width: 200px;
+    border-radius: 13px;
+    position: fixed;
+    left: 680px;
+    top: 280px;
+    transition: 0.5s;
+}
+#image-wallpaper-one-in-getstarted-GetStarted:hover {
+    transform: rotate(-12deg);
+}
+
+#image-wallpaper-two-in-getstarted-GetStarted {
+    width: 200px;
+    border-radius: 13px;
+    position: fixed;
+    left: 980px;
+    top: 280px;
+    transition: 0.5s;
+}
+#image-wallpaper-two-in-getstarted-GetStarted:hover {
+    transform: rotate(-12deg);
+}
+
+#image-wallpaper-three-in-getstarted-GetStarted {
+    width: 200px;
+    border-radius: 13px;
+    position: fixed;
+    left: 680px;
+    top: 420px;
+    transition: 0.5s;
+}
+#image-wallpaper-three-in-getstarted-GetStarted:hover {
+    transform: rotate(-12deg);
+}
+
+#image-wallpaper-four-in-getstarted-GetStarted {
+    width: 200px;
+    border-radius: 13px;
+    position: fixed;
+    left: 980px;
+    top: 420px;
+    transition: 0.5s;
+}
+#image-wallpaper-four-in-getstarted-GetStarted:hover {
+    transform: rotate(-12deg);
+}
+
+#image-wallpaper-five-in-getstarted-GetStarted {
+    width: 200px;
+    border-radius: 13px;
+    position: fixed;
+    left: 680px;
+    top: 580px;
+    transition: 0.5s;
+}
+#image-wallpaper-five-in-getstarted-GetStarted:hover {
+    transform: rotate(-12deg);
+}
+
+#animation-monitor-displey-in-personalize-your-device-in-GetStarted {
+    width: 250px;
+    position: fixed;
+    left: 290px;
+    top: 300px;
+    animation: animation-monitor-displey-in-personalize-your-device-in-GetStarted-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes animation-monitor-displey-in-personalize-your-device-in-GetStarted-ani-Key {
+    from { opacity: 0; width: 200px; }
+    to { opacity: 1; width: 250px; }
+}
+
+#animation-palette-in-personalize-your-device-in-GetStarted {
+    width: 100px;
+    position: fixed;
+    left: 270px;
+    top: 420px;
+    animation: animation-palette-in-personalize-your-device-in-GetStarted-ani-Key 0.5s ease-in-out 1;
+}
+@keyframes animation-palette-in-personalize-your-device-in-GetStarted-ani-Key {
+    from { opacity: 0; top: 600px; }
+    to { opacity: 1; top: 420px; }
+}
+
+#animation-brush-in-personalize-your-device-in-GetStarted {
+    width: 150px;
+    position: fixed;
+    left: 320px;
+    top: 230px;
+    animation: animation-brush-in-personalize-your-device-in-GetStarted-ani-Key 0.5s ease-in-out 1;
+}
+@keyframes animation-brush-in-personalize-your-device-in-GetStarted-ani-Key {
+    from { opacity: 0; transform: rotate(150deg); }
+    to { opacity: 1; transform: rotate(0deg); }
+}
+
+#animation-two-for-brush-in-personalize-your-device-in-GetStarted {
+    width: 150px;
+    position: fixed;
+    left: 430px;
+    top: 230px;
+    animation: animation-two-for-brush-in-personalize-your-device-in-GetStarted-ani-Key 0.5s ease-in-out 1;
+}
+@keyframes animation-two-for-brush-in-personalize-your-device-in-GetStarted-ani-Key {
+    from { left: 320px; }
+    to { left: 430px; }
+}
+
+#animation-sled-brush-red-in-animation-to-personalize-your-device-in-GetStarted {
+    background-color: red;
+    position: fixed;
+    left: 350px;
+    top: 389px;
+    width: 120px;
+    height: 9px;
+    border-radius: 5px;
+    animation: animation-sled-brush-red-in-animation-to-personalize-your-device-in-GetStarted-ani-Key 0.5s ease-in-out 1;
+}
+@keyframes animation-sled-brush-red-in-animation-to-personalize-your-device-in-GetStarted-ani-Key {
+    from { width: 0px; }
+    to { width: 120px; }
+}
+
+#name-wifi {
+    background-color: rgb(29, 2, 18);
+    color: white;
+    width: 380px;
+    height: 39px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    border-bottom: 5px solid rgb(88, 13, 74);
+    border-radius: 7px;
+    
+    position: fixed;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    top: 300px;
+    font-family: seguivargetstarted;
+    left: 680px;
+    outline: none;
+}
+
+#password-wifi {
+    background-color: rgb(29, 2, 18);
+    color: white;
+    width: 380px;
+    height: 39px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    border-bottom: 5px solid rgb(88, 13, 74);
+    border-radius: 7px;
+    
+    position: fixed;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    top: 500px;
+    font-family: seguivargetstarted;
+    left: 680px;
+    outline: none;
+}
+
+#animation-in-connecting-wifi-in-getstarted-GetStarted {
+    width: 240px;
+    position: fixed;
+    left: 310px;
+    top: 300px;
+    animation: animation-in-connecting-wifi-in-getstarted-GetStarted-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes animation-in-connecting-wifi-in-getstarted-GetStarted-ani-Key {
+    from { opacity: 0; transform: rotate(180deg); top: 500px; }
+    to { opacity: 1; transform: rotate(0deg); top: 300px; }
+}
+
+#animation-in-connecting-wifi-block-in-getstarted-GetStarted {
+    width: 100px;
+    position: fixed;
+    left: 500px;
+    top: 280px;
+    animation: animation-in-connecting-wifi-block-in-getstarted-GetStarted-ani-Key 0.7s ease-in-out 1;
+}
+@keyframes animation-in-connecting-wifi-block-in-getstarted-GetStarted-ani-Key {
+    from { opacity: 0; top: 500px; }
+    to { opacity: 1; top: 280px; }
+}
+
+#animation-keyboard-in-keyboard-selection-in-GetStarted {
+    width: 200px;
+    position: fixed;
+    left: 290px;
+    top: 300px;
+    animation: animation-keyboard-in-keyboard-selection-in-GetStarted-ani-Key 0.5s ease-in-out 1;
+}
+@keyframes animation-keyboard-in-keyboard-selection-in-GetStarted-ani-Key {
+    from { opacity: 0; top: 500px; width: 170px; }
+    to { opacity: 2; top: 300px; width: 200; }
+}
+
+#animation-numpad-in-keyboard-selection-in-GetStarted {
+    width: 110px;
+    position: fixed;
+    top: 410px;
+    left: 440px;
+    animation: animation-numpad-in-keyboard-selection-in-GetStarted-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes animation-numpad-in-keyboard-selection-in-GetStarted-ani-Key {
+    from { opacity: 0; top: 590px; width: 90px; }
+    to { opacity: 1; top: 410px; width: 110px; }
+}
+
+#animation-keyboard-blue-in-keyboard-selection-in-GetStarted {
+    width: 120px;
+    position: fixed;
+    left: 470px;
+    top: 308px;
+    animation: animation-keyboard-blue-in-keyboard-selection-in-GetStarted-ani-Key 0.4s ease-in-out 1;
+}
+@keyframes animation-keyboard-blue-in-keyboard-selection-in-GetStarted-ani-Key {
+    from { opacity: 0; top: 490px; width: 100px; }
+    to { opacity: 1; top: 308px; width: 120px; }
+}
+
+#two-keyboard-layout-select-in-getstarted-GetStarted {
+    background-color: rgb(19, 1, 21);
+    border-radius: 15px;
+    color: white;
+    height: 310px;
+    
+    width: 570px;
+    position: fixed;
+    left: 680px;
+    top: 300px;
+    border: purple solid 3px;
+    font-size: 30px;
+    outline: none;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+#two-keyboard-layout-select-in-getstarted-GetStarted::-webkit-scrollbar {
+    width: 0;
+}
+
+#img-solment-bros-account-in-get-started-in-sign-in-solment-bros-account-GetStarted {
+    width: 500px;
+    position: fixed;
+    left: 642px;
+    top: 260px;
+}
+
+#input-email-Solment-Bros-Accont-Root {
+    background-color: rgb(29, 2, 18);
+    color: white;
+    width: 380px;
+    height: 39px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    border-bottom: 5px solid rgb(88, 13, 74);
+    border-radius: 7px;
+    
+    position: fixed;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    top: 470px;
+    font-family: seguivargetstarted;
+    left: 680px;
+    outline: none;
+}
+
+#animation-bbax-log-in-email-to-solmentbros-account-in-getstarted-GetStarted {
+    width: 100px;
+    position: fixed;
+    top: 350px;
+    left: 390px;
+    animation: animation-bbax-log-in-email-to-solmentbros-account-in-getstarted-GetStarted-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes animation-bbax-log-in-email-to-solmentbros-account-in-getstarted-GetStarted-ani-Key {
+    from { opacity: 0; top: 600px; left: 310px; }
+    to { opacity: 1; top: 350px; left: 390px; }
+}
+
+#animation-aviar-log-in-email-to-solmentbros-account-in-getstarted-GetStarted {
+    width: 100px;
+    position: fixed;
+    top: 300px;
+    left: 269px;
+    animation: animation-aviar-log-in-email-to-solmentbros-account-in-getstarted-GetStarted-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes animation-aviar-log-in-email-to-solmentbros-account-in-getstarted-GetStarted-ani-Key {
+    from { opacity: 0; top: 500px; left: 310px; }
+    to { opacity: 1; top: 300px; left: 269px; }
+}
+
+
+#animation-solment-teams-log-in-email-to-solmentbros-account-in-getstarted-GetStarted {
+    width: 100px;
+    position: fixed;
+    top: 420px;
+    left: 280px;
+    animation: animation-solment-teams-log-in-email-to-solmentbros-account-in-getstarted-GetStarted-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes animation-solment-teams-log-in-email-to-solmentbros-account-in-getstarted-GetStarted-ani-Key {
+    from { opacity: 0; top: 600px; left: 100px; }
+    to { opacity: 1; top: 420px; left: 280px; }
+}
+
+#animation-solment-protection-log-in-email-to-solmentbros-account-in-getstarted-GetStarted {
+    width: 100px;
+    position: fixed;
+    top: 231px;
+    left: 390px;
+    animation: animation-solment-protection-log-in-email-to-solmentbros-account-in-getstarted-GetStarted-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes animation-solment-protection-log-in-email-to-solmentbros-account-in-getstarted-GetStarted-ani-Key {
+    from { opacity: 0; top: 500px; left: 200px; }
+    to { opacity: 1; top: 231px; left: 390px; }
+}
+
+#animation-solment-store-log-in-email-to-solmentbros-account-in-getstarted-GetStarted {
+    width: 100px;
+    position: fixed;
+    top: 295px;
+    left: 510px;
+    animation: animation-solment-store-log-in-email-to-solmentbros-account-in-getstarted-GetStarted-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes animation-solment-store-log-in-email-to-solmentbros-account-in-getstarted-GetStarted-ani-Key {
+    from { opacity: 0; top: 610px; left: 200px; }
+    to { opacity: 1; top: 295px; left: 510px; }
+}
+
+#animation-mail-log-in-email-to-solmentbros-account-in-getstarted-GetStarted {
+    width: 100px;
+    position: fixed;
+    top: 416px;
+    left: 505px;
+    animation: animation-mail-log-in-email-to-solmentbros-account-in-getstarted-GetStarted-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes animation-mail-log-in-email-to-solmentbros-account-in-getstarted-GetStarted-ani-Key {
+    from { opacity: 0; top: 510px; left: 700px; }
+    to { opacity: 1; top: 416px; left: 505px; }
+}
+
+#animation-solment-bros-log-in-email-to-solmentbros-account-in-getstarted-GetStarted {
+    width: 100px;
+    position: fixed;
+    top: 470px;
+    left: 387px;
+    animation: animation-solment-bros-log-in-email-to-solmentbros-account-in-getstarted-GetStarted-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes animation-solment-bros-log-in-email-to-solmentbros-account-in-getstarted-GetStarted-ani-Key {
+    from { opacity: 0; top: 650px; left: 600px; }
+    to { opacity: 1; top: 470px; left: 387px; }
+}
+
+#input-password-Solment-Bros-Accont-Root {
+    background-color: rgb(29, 2, 18);
+    color: white;
+    width: 380px;
+    height: 39px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    border-bottom: 5px solid rgb(88, 13, 74);
+    border-radius: 7px;
+    
+    position: fixed;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    top: 470px;
+    font-family: seguivargetstarted;
+    left: 680px;
+    outline: none;
+}
+
+#input-username-Solment-Bros-Accont-Root {
+    background-color: rgb(29, 2, 18);
+    color: white;
+    width: 380px;
+    height: 39px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    border-bottom: 5px solid rgb(88, 13, 74);
+    border-radius: 7px;
+    
+    position: fixed;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    top: 470px;
+    font-family: seguivargetstarted;
+    left: 680px;
+    outline: none;
+}
+
+#img-install-object-to-sign-in-in-sign-in-in-getstarted-GetStarted {
+    position: fixed;
+    left: 680px;
+    top: 375px;
+    width: 37px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    transition: 0.6s;
+}
+#img-install-object-to-sign-in-in-sign-in-in-getstarted-GetStarted:hover {
+    transform: scale(1.1);
+}
+
+#input-ckeckbox-in-text-forgot-password-in-creation-password-to-solmentbros-in-GetStarted {
+    transform: scale(1.6);
+    position: fixed;
+    left: 680px;
+    top: 545px;
+}
+
+#input-surname-Solment-Bros-Accont-Root {
+    background-color: rgb(29, 2, 18);
+    color: white;
+    width: 380px;
+    height: 39px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    border-bottom: 5px solid rgb(88, 13, 74);
+    border-radius: 7px;
+    
+    position: fixed;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    top: 470px;
+    font-family: seguivargetstarted;
+    left: 680px;
+    outline: none;
+}
+
+#input-name-Solment-Bros-Accont-Root {
+    background-color: rgb(29, 2, 18);
+    color: white;
+    width: 380px;
+    height: 39px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    border-bottom: 5px solid rgb(88, 13, 74);
+    border-radius: 7px;
+    
+    position: fixed;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    top: 550px;
+    font-family: seguivargetstarted;
+    left: 680px;
+    outline: none;
+}
+
+#animation-lock-in-set-up-pin-in-GetStarted {
+    width: 250px;
+    position: fixed;
+    left: 290px;
+    top: 300px;
+    animation: animation-lock-in-set-up-pin-in-GetStarted-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes animation-lock-in-set-up-pin-in-GetStarted-ani-Key {
+    from { opacity: 0; top: 400px; }
+    to { opacity: 1; top: 300px; }
+}
+
+#animation-pin-code-img-in-set-up-pin-in-GetStarted {
+    width: 250px;
+    position: fixed;
+    left: 380px;
+    top: 310px;
+    animation: animation-pin-code-img-in-set-up-pin-in-GetStarted-ani-Key 0.7s ease-in-out 1;
+}
+@keyframes animation-pin-code-img-in-set-up-pin-in-GetStarted-ani-Key {
+    from { opacity: 0; top: 410px; left: 310px; }
+    to { opacity: 1; top: 310px; left: 380px; }
+}
+
+#animation-key-img-in-set-up-pin-in-GetStarted {
+    width: 200px;
+    position: fixed;
+    left: 230px;
+    top: 450px;
+    animation: animation-key-img-in-set-up-pin-in-GetStarted-ani-Key 0.5s ease-in-out 1;
+}
+@keyframes animation-key-img-in-set-up-pin-in-GetStarted-ani-Key {
+    from { opacity: 0; top: 550px; left: 300px; }
+    to { opacity: 1; top: 450px; left: 230px; }
+}
+
+#input-pin-GetStarted {
+    background-color: rgb(29, 2, 18);
+    color: white;
+    width: 380px;
+    height: 39px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    border-bottom: 5px solid rgb(88, 13, 74);
+    border-radius: 7px;
+    
+    position: fixed;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    top: 350px;
+    font-family: seguivargetstarted;
+    left: 680px;
+    outline: none;
+}
+
+#input-pin-confirm-GetStarted {
+    background-color: rgb(29, 2, 18);
+    color: white;
+    width: 380px;
+    height: 39px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    border-bottom: 5px solid rgb(88, 13, 74);
+    border-radius: 7px;
+    
+    position: fixed;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    top: 450px;
+    font-family: seguivargetstarted;
+    left: 680px;
+    outline: none;
+}
+
+#animation-solment-protection-img-in-choose-privacy-settings-for-your-device-in-GetStarted {
+    position: fixed;
+    left: 450px;
+    top: 400px;
+    width: 150px;
+    animation: animation-solment-protection-img-in-choose-privacy-settings-for-your-device-in-GetStarted-ani-Key 0.5s ease-in-out 1;
+}
+@keyframes animation-solment-protection-img-in-choose-privacy-settings-for-your-device-in-GetStarted-ani-Key {
+    from { opacity: 0; top: 500px; left: 300px; }
+    to { opacity: 1; top: 400px; left: 450px; }
+}
+
+#animation-privacy-policy-img-in-choose-privacy-settings-for-your-device-in-GetStarted {
+    position: fixed;
+    width: 120px;
+    left: 250px;
+    top: 270px;
+    animation: animation-privacy-policy-img-in-choose-privacy-settings-for-your-device-in-GetStarted-ani-Key 0.7s ease-in-out 1;
+}
+@keyframes animation-privacy-policy-img-in-choose-privacy-settings-for-your-device-in-GetStarted-ani-Key {
+    from { opacity: 0; top: 400px; left: 500px; }
+    to { opacity: 1; top: 270px; left: 250px; }
+}
+
+#privacy-settings-div-GetStarted {
+    position: fixed;
+    left: 680px;
+    top: 390px;
+    background-color: rgba(33, 3, 31, 0.94);
+    width: 610px;
+    height: 300px;
+    border-radius: 15px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+.label-to-switch-one-GetStarted {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+    left: 500px;
+    top: -80px;
+}
+
+.label-to-switch-one-GetStarted input {display:none;}
+
+.switch-GetStarted {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    -webkit-transition: .4s;
+    transition: .4s;
+}
+
+.switch-GetStarted:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background: linear-gradient(0.25turn, rgb(255, 255, 255), rgb(199, 144, 182));
+    -webkit-transition: .4s;
+    transition: .4s;
+}
+
+#checkbox-input-to-switch-in-privacy-settings-GetStarted:checked + .switch-GetStarted {
+    background: linear-gradient(0.25turn, rgb(194, 29, 194), rgb(0, 0, 255));
+}
+
+#checkbox-input-to-switch-in-privacy-settings-GetStarted:focus + .switch-GetStarted {
+    box-shadow: 0 0 1px #ec39b9;
+}
+
+#checkbox-input-to-switch-in-privacy-settings-GetStarted:checked + .switch-GetStarted:before {
+    -webkit-transform: translateX(26px);
+    -ms-transform: translateX(26px);
+    transform: translateX(26px);
+}
+
+.label-to-switch-one-GetStarted.round {
+    border-radius: 34px;
+}
+
+.label-to-switch-one-GetStarted.round:before {
+    border-radius: 50%;
+}
+
+#experience-game-GetStarted {
+    position: fixed;
+    left: 680px;
+    top: 340px;
+    width: 270px;
+    height: 80px;
+    background-color: rgba(21, 2, 17, 0.918);
+    border-radius: 5px;
+}
+
+#experience-game-active-GetStarted {
+    position: fixed;
+    left: 678px;
+    top: 338px;
+    width: 270px;
+    height: 80px;
+    background-color: rgba(21, 2, 17, 0.918);
+    border-radius: 5px;
+    border: 3px solid rgb(218, 30, 93);
+}
+
+#game-log-in-experience-game-GetStarted {
+    position: relative;
+    top: 20px;
+    left: 10px;
+    width: 60px;
+}
+
+#checkbox-gaming-in-experience-game-GetStarted {
+    position: relative;
+    top: -97px;
+    left: 200px;
+    transform: scale(2.2);
+    ;
+}
+
+#experience-school-GetStarted {
+    position: fixed;
+    left: 970px;
+    top: 340px;
+    width: 270px;
+    height: 80px;
+    background-color: rgba(21, 2, 17, 0.918);
+    border-radius: 5px;
+}
+
+#experience-school-active-GetStarted {
+    position: fixed;
+    left: 968px;
+    top: 338px;
+    width: 270px;
+    height: 80px;
+    background-color: rgba(21, 2, 17, 0.918);
+    border-radius: 5px;
+    border: 3px solid rgb(218, 30, 93);
+}
+
+#school-log-in-experience-school-GetStarted {
+    position: relative;
+    top: 10px;
+    left: 10px;
+    width: 60px;
+}
+
+#checkbox-school-in-experience-school-GetStarted {
+    position: relative;
+    top: -114px;
+    left: 200px;
+    transform: scale(2.2);
+    
+}
+
+#experience-family-GetStarted {
+    position: fixed;
+    left: 680px;
+    top: 450px;
+    width: 270px;
+    height: 80px;
+    background-color: rgba(21, 2, 17, 0.918);
+    border-radius: 5px;
+}
+
+#experience-family-active-GetStarted {
+    position: fixed;
+    left: 678px;
+    top: 448px;
+    width: 270px;
+    height: 80px;
+    background-color: rgba(21, 2, 17, 0.918);
+    border-radius: 5px;
+    border: 3px solid rgb(218, 30, 93);
+}
+
+#experience-entertainment-GetStarted {
+    position: fixed;
+    left: 970px;
+    top: 450px;
+    width: 270px;
+    height: 80px;
+    background-color: rgba(21, 2, 17, 0.918);
+    border-radius: 5px;
+}
+
+#experience-entertainment-active-GetStarted {
+    position: fixed;
+    left: 968px;
+    top: 448px;
+    width: 270px;
+    height: 80px;
+    background-color: rgba(21, 2, 17, 0.918);
+    border-radius: 5px;
+    border: 3px solid rgb(218, 30, 93);
+}
+
+#experience-creativity-GetStarted {
+    position: fixed;
+    left: 680px;
+    top: 560px;
+    width: 270px;
+    height: 80px;
+    background-color: rgba(21, 2, 17, 0.918);
+    border-radius: 5px;
+}
+
+#experience-creativity-active-GetStarted {
+    position: fixed;
+    left: 678px;
+    top: 558px;
+    width: 270px;
+    height: 80px;
+    background-color: rgba(21, 2, 17, 0.918);
+    border-radius: 5px;
+    border: 3px solid rgb(218, 30, 93);
+}
+
+#experience-business-GetStarted {
+    position: fixed;
+    left: 970px;
+    top: 560px;
+    width: 270px;
+    height: 80px;
+    background-color: rgba(21, 2, 17, 0.918);
+    border-radius: 5px;
+}
+
+#experience-business-active-GetStarted {
+    position: fixed;
+    left: 968px;
+    top: 558px;
+    width: 270px;
+    height: 80px;
+    background-color: rgba(21, 2, 17, 0.918);
+    border-radius: 5px;
+    border: 3px solid rgb(218, 30, 93);
+}
+
+#animation-card-in-select-your-experience-GetStarted {
+    position: fixed;
+    left: 340px;
+    top: 300px;
+    width: 280px;
+    transform: rotate(20deg);
+    animation: animation-card-in-select-your-experience-GetStarted-ani-Key 0.5s ease-in-out 1;
+}
+@keyframes animation-card-in-select-your-experience-GetStarted-ani-Key {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(20deg); }
+}
+
+#animation-card-in-select-your-experience-fixed-GetStarted {
+    position: fixed;
+    left: 340px;
+    top: 300px;
+    width: 280px;
+    animation: animation-card-in-select-your-experience-fixed-GetStarted-ani-Key 0.5s ease-in-out 1;
+}
+@keyframes animation-card-in-select-your-experience-fixed-GetStarted-ani-Key {
+    from { opacity: 0; top: 400px; }
+    to { opacity: 1; top: 300px; }
+}
+
+#animation-card-in-select-your-experience-two-GetStarted {
+    position: fixed;
+    left: 320px;
+    top: 250px;
+    width: 280px;
+    transform: rotate(-1deg);
+    animation: animation-card-in-select-your-experience-two-GetStarted-ani-Key 0.5s ease-in-out 1;
+}
+@keyframes animation-card-in-select-your-experience-two-GetStarted-ani-Key {
+    from { transform: rotate(0deg); top: 300px; }
+    to { transform: rotate(-1deg); top: 250px; }
+}
+
+#animation-card-in-select-your-experience-three-GetStarted {
+    position: fixed;
+    left: 290px;
+    top: 220px;
+    width: 280px;
+    transform: rotate(-30deg);
+    animation: animation-card-in-select-your-experience-three-GetStarted-ani-Key 0.5s ease-in-out 1;
+}
+@keyframes animation-card-in-select-your-experience-three-GetStarted-ani-Key {
+    from { transform: rotate(0deg); top: 300px; left: 320px; }
+    to { transform: rotate(-30deg); top: 220px; left: 290px; }
+}
+
+#load-screen-for-desktop-GetStarted {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-image: url('IMAG/12_1197636-loading-wallpaper.gif');
+    background-repeat: no-repeat;
+    background-size: 100%;
+    cursor: none;
+    animation: load-screen-for-desktop-GetStarted-ani-Key 0.8s ease-in-out 1;
+}
+@keyframes load-screen-for-desktop-GetStarted-ani-Key {
+    from { opacity: 0; background-size: 89%; }
+    to { opacity: 1; background-size: 100%; }
+}
+
+#load-screen-for-desktop-stoped-GetStarted {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-image: url('IMAG/12_1197636-loading-wallpaper.gif');
+    background-repeat: no-repeat;
+    background-size: 89%;
+    cursor: none;
+    opacity: 0;
+    animation: load-screen-for-desktop-stoped-GetStarted-ani-Key 0.8s ease-in-out 1;
+}
+@keyframes load-screen-for-desktop-stoped-GetStarted-ani-Key {
+    from { opacity: 1; background-size: 100%; }
+    to { opacity: 0; background-size: 89%; }
+}
+
+#img-solment-all-in-load-screen-GetStarted {
+    width: 300px;
+    display: block;
+    position: relative;
+    top: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    animation: img-solment-all-in-load-screen-GetStarted-ani-Key 1s ease-in-out 1;
+}
+@keyframes img-solment-all-in-load-screen-GetStarted-ani-Key {
+    from { opacity: 0; width: 250px; }
+    to { opacity: 1; width: 300px; }
+}
+
+#load-screen-for-desktop-black-GetStarted {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: black;
+    background-size: 100%;
+    cursor: none;
+    animation: load-screen-for-desktop-black-GetStarted-ani-Key 1s ease-in-out 1;
+}
+@keyframes load-screen-for-desktop-black-GetStarted-ani-Key {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+#load-screen-for-desktop-black-stoped-GetStarted {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: black;
+    opacity: 0;
+    background-size: 100%;
+    cursor: none;
+    animation: load-screen-for-desktop-black-stoped-GetStarted-ani-Key 1s ease-in-out 1;
+}
+@keyframes load-screen-for-desktop-black-stoped-GetStarted-ani-Key {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+
+#loading-animation-installing-solment-all-StSeJt-two {
+    border: 16px solid rgb(255, 255, 255);
+    border-radius: 50%;
+    border-top: 16px solid transparent;
+    width: 20px;
+    height: 20px;
+    -webkit-animation: spin 2s linear infinite;
+    animation: spin 2s linear infinite;
+    position: relative;
+    top: 350px;
+    left: 740px;
+}
+
+/* this code need delete */
+#container-to-div-s-GetStarted-container-time {
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+/* this code need delete up */

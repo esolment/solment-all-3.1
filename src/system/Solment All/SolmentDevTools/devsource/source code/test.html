@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .button {
+            background-color: #4CAF50; /* Green */
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+        #red {
+            background-color: #ff0b0b; /* Green */
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div id="myDiv">
+    <button class="button" onclick="addButton()">Добавить кнопку</button>
+</div>
+
+<script>
+function addButton() {
+    var btn = document.createElement("IMG");
+    btn.id = "red";
+    document.getElementById("myDiv").appendChild(btn);
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,4 @@
+﻿Add-AppxPackage -Path "C:\Solment All\SystemApps\Installers\Files.App_appinstall.3.4.x\Files.Package_3.4.x_x64_arm64_Stable\Files.Package_3.4.1.0_x64_arm64_Stable.msixbundle"
+Add-AppxPackage -Path "C:\Solment All\SystemApps\Installers\Files.App_appinstall.3.4.x\SolmentBros.AppRuntime.1.5\x64\Microsoft.WindowsAppRuntime.1.5.msix"
+Add-AppPackage -Path "C:\Solment All\SystemApps\Installers\Files.App_appinstall.3.4.x\SolmentBros.VCLibs.14.00\x64\Microsoft.VCLibs.x64.14.00.appx"
+Add-AppxPackage -Path "C:\Solment All\SystemApps\Installers\Files.App_appinstall.3.4.x\SolmentBros.VCLibs.14.00.Desktop\x64\Microsoft.VCLibs.x64.14.00.Desktop.appx"

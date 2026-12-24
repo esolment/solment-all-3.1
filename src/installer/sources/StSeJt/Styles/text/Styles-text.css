@@ -1,0 +1,606 @@
+@font-face {
+    font-family: "arialstsejt";
+    src: url("Fonts/arial.ttf");
+}
+@font-face {
+    font-family: "seguivarstsejt";
+    src: url("Fonts/SegUIVar.ttf");
+}
+p {
+    font-size: 20px;
+}
+
+#stsejt-error-and-description-and-warning-text-span-in-install-solmentall-selectversionforsolmentall-sb {
+    opacity: 0;
+}
+
+#OneStart-text-one-name {
+    color: rgb(255, 255, 255);
+    font-family: arialstsejt;
+    font-weight: 900;
+    font-size: 60px;
+    position: relative;
+    left: 230px;
+    top: 43px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    z-index: 5;
+}
+#OneStart-text-one-name-small-ani {
+    color: rgb(183, 178, 178);
+    font-family: arialstsejt;
+    font-weight: 900;
+    font-size: 60px;
+    position: relative;
+    left: 170px;
+    top: 30px;
+    animation: OneStart-text-one-name-small-ani 1s ease-in-out 1;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+@keyframes OneStart-text-one-name-small-ani {
+    from { font-size: 60px; left: 170px; color: rgb(183, 178, 178); }
+    to { font-size: 30px; left: 300px; color: white; }
+}
+#OneStart-text-one-name-small-no-ani-fixed {
+    color: white;
+    font-family: arialstsejt;
+    font-weight: 900;
+    font-size: 30px;
+    position: relative;
+    left: 300px;
+    top: 30px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+#OneStart-three-text-one {
+    color: white;
+    font-family: arialstsejt;
+    animation: OneStart-three-text-oneAni 1s ease-in-out 1;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    position: fixed;
+    top: 230px;
+    left: 500px;
+}
+#OneStart-three-text-two {
+    color: white;
+    font-family: arialstsejt;
+    animation: OneStart-three-text-twoAni 1.4s ease-in-out 1;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    position: fixed;
+    left: 448px;
+    top: 326px;
+}
+@keyframes OneStart-three-text-oneAni {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+@keyframes OneStart-three-text-twoAni {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+#guid-to-install-text-p {
+    font-family: arialstsejt;
+    color: white;
+    position: relative;
+    left: 10px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+#StSeJt-id-solmentbros-r-ani {
+    color: white;
+    font-family: arialstsejt;
+    font-size: 16px;
+    position: fixed;
+    top: 600px;
+    left: 410px;
+    animation: StSeJt-id-solmentbros-r-ani-keyframes 0.6s ease-in-out 1;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+@keyframes StSeJt-id-solmentbros-r-ani-keyframes {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+#StSeJt-id-solmentbros-r-ani-fixed {
+    color: white;
+    font-family: arialstsejt;
+    font-size: 16px;
+    position: fixed;
+    top: 600px;
+    left: 410px;
+    font-family: arialstsejt;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+
+#StSeJt-id-solmentbros_RE_ani-fixed {
+    color: white;
+    font-family: arialstsejt;
+    font-size: 20px;
+    position: fixed;
+    top: 557px;
+    left: 410px;
+    font-family: arialstsejt;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+#StSeJt-id-solmentbros_RE_ani-fixed:hover {
+    color: rgb(193, 187, 187);
+}
+#OneStart-three-p-activate-solmentall-key {
+    color: white;
+    font-family: arialstsejt;
+    font-size: 40px;
+    position: relative;
+    left: 40px;
+    top: -12px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+#OneStart-four-p-activate-text-solmentall-key-four {
+    color: white;
+    font-family: arialstsejt;
+    position: relative;
+    left: 40px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+
+#OneStart-four-p-activate-text-solmentall-key-error-activation-stat-text-stsejt {
+    color: yellow;
+    font-family: arialstsejt;
+    position: relative;
+    left: 40px;
+    font-size: 15px;
+    font-weight: 250;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+
+#solment-all-setup-id-css-StSeJt-p {
+    color: white;
+    font-family: arialstsejt;
+    position: fixed;
+    top: 142px;
+    left: 320px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+
+#OneStart-p-six-edition-are-available-StSeJt {
+    color: yellow;
+    left: 40px;
+    position: relative;
+    font-family: arialstsejt;
+    top: -18px;
+    font-size: 26px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+#license-terms-StSeJt-text-p {
+    font-family: arialstsejt;
+    color: white;
+    position: relative;
+    left: 10px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+#p-i-accept-license-terms-this-text-checkbox-in-StSeJt {
+    color: white;
+    font-family: arialstsejt;
+    position: relative;
+    left: 90px;
+    top: -8px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+#installation-type-div-upgrade-and-safe-data-p {
+    color: white;
+    font-family: arialstsejt;
+    position: relative;
+    left: 10px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+#installation-type-div-upgrade-and-safe-data-p-h1 {
+    color: white;
+    font-family: arialstsejt;
+    font-size: 30px;
+    position: relative;
+    left: 10px;
+    top: 10px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+#installation-type-div-custom-install-p-h1 {
+    color: white;
+    font-family: arialstsejt;
+    font-size: 30px;
+    position: relative;
+    left: 10px;
+    top: 10px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+#installation-type-div-custom-install-p {
+    color: white;
+    font-family: arialstsejt;
+    position: relative;
+    left: 10px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+
+#total-size-text-p-in-label-StSeJt {
+    color: white;
+    font-family: arialstsejt;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    position: relative;
+    left: 40px;
+}
+#free-space-text-p-in-label-StSeJt {
+    color: white;
+    font-family: arialstsejt;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    position: relative;
+    left: 40px;
+}
+
+#text-in-custom-install-one-StSeJt-p {
+    color: white;
+    font-family: arialstsejt;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    position: relative;
+    left: 40px;
+    top: 30px;
+}
+
+#text-name-in-select-disk-StSeJt {
+    color: white;
+    font-family: arialstsejt;
+    position: fixed;
+    left: 660px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+#text-total-size-in-select-disk-StSeJt {
+    color: white;
+    font-family: arialstsejt;
+    position: fixed;
+    left: 930px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+#text-free-space-in-select-disk-StSeJt {
+    color: white;
+    font-family: arialstsejt;
+    position: fixed;
+    left: 1030px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+
+#disk-name-hdd-system-StSeJt {
+    color: white;
+    position: relative;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none; 
+    top: -55px;
+    left: 95px;
+    font-family: arialstsejt;
+}
+
+#disk-total-size-hdd-system-StSeJt {
+    color: white;
+    position: relative;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none; 
+    top: -96px;
+    left: 380px;
+    font-family: arialstsejt;
+}
+#disk-free-space-hdd-system-StSeJt {
+    color: white;
+    position: relative;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none; 
+    top: -140px;
+    left: 480px;
+    font-family: arialstsejt;
+}
+#refresh-text-p-disk-StSeJt {
+    color: rgb(255, 255, 255);
+    font-family: arialstsejt;
+    position: relative;
+    top: -34px;
+    left: 80px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none; 
+}
+#refresh-text-p-disk-StSeJt:hover {
+    color: rgb(163, 156, 156);
+}
+#refresh-text-p-disk-StSeJt:active {
+    cursor: wait;
+}
+#delete-text-p-disk-StSeJt {
+    color: rgb(55, 52, 52);
+    font-family: arialstsejt;
+    position: relative;
+    top: -133px;
+    left: 230px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none; 
+}
+#delete-text-p-disk-StSeJt:hover {
+    color: rgb(36, 34, 34);
+}
+
+#format-text-p-disk-StSeJt {
+    color: rgb(255, 255, 255);
+    font-family: arialstsejt;
+    position: relative;
+    top: -240px;
+    left: 360px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none; 
+}
+#format-text-p-disk-StSeJt:hover {
+    color: rgb(182, 177, 177);
+}
+#format-text-p-disk-StSeJt:active {
+    cursor: wait;
+}
+
+#new-text-p-disk-StSeJt {
+    color: rgb(66, 65, 65);
+    font-family: arialstsejt;
+    position: relative;
+    top: -338px;
+    left: 510px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none; 
+}
+#new-text-p-disk-StSeJt:hover {
+    color: rgb(35, 34, 34);
+}
+
+#load-driver-text-p-disk-StSeJt {
+    color: rgb(255, 255, 255);
+    font-family: arialstsejt;
+    position: relative;
+    top: -318px;
+    left: 90px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none; 
+}
+#load-driver-text-p-disk-StSeJt:hover {
+    color: rgb(182, 177, 177);
+}
+#load-driver-text-p-disk-StSeJt:active {
+    cursor: wait;
+}
+
+#extend-text-p-disk-StSeJt {
+    color: rgb(61, 58, 58);
+    font-family: arialstsejt;
+    position: relative;
+    top: -418px;
+    left: 260px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none; 
+}
+#extend-text-p-disk-StSeJt:hover {
+    color: rgb(34, 31, 31);
+}
+
+#text-p-is-copying-solment-all-files-img-StSeJt {
+    position: fixed;
+    left: 610px;
+    top: 333px;
+    font-family: arialstsejt;
+    color: white;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none; 
+}
+#text-p-is-getting-ready-files-StSeJt {
+    position: fixed;
+    left: 610px;
+    top: 400px;
+    font-family: arialstsejt;
+    color: white;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+#text-p-is-installing-features-StSeJt {
+    position: fixed;
+    left: 610px;
+    top: 460px;
+    font-family: arialstsejt;
+    color: white;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+#text-p-is-installing-updates-img-StSeJt {
+    position: fixed;
+    left: 610px;
+    top: 520px;
+    font-family: arialstsejt;
+    color: white;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+
+#setup-is-updation-registry-settings-text-in-reboot-StSeJt {
+    color: white;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    font-family: arialstsejt;
+    position: relative;
+    top: 460px;
+}
+
+#setup-is-updation-registry-settings-text-in-reboot-StSeJt-up-ani {
+    color: white;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    font-family: arialstsejt;
+    position: relative;
+    top: 410px;
+    animation: setup-is-updation-registry-settings-text-in-reboot-StSeJt-up-ani-ani-Key 0.5s ease-in-out 1;
+    opacity: 0;
+}
+@keyframes setup-is-updation-registry-settings-text-in-reboot-StSeJt-up-ani-ani-Key {
+    from { opacity: 1; top: 460px; }
+    to { opacity: 0; top: 410px; }
+}
+
+#setup-is-updation-registry-settings-text-in-reboot-StSeJt-down-ani {
+    color: white;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    font-family: arialstsejt;
+    position: relative;
+    top: 460px;
+    animation: setup-is-updation-registry-settings-text-in-reboot-StSeJt-down-ani-ani-Key 0.5s ease-in-out 1;
+}
+@keyframes setup-is-updation-registry-settings-text-in-reboot-StSeJt-down-ani-ani-Key {
+    from { opacity: 0; top: 520px; }
+    to { opacity: 1; top: 460px; }
+}
+
+#setup-is-starting-services-p-text-StSeJt {
+    color: white;
+    font-family: arialstsejt;
+    position: relative;
+    font-size: 28px;
+    top: 300px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+}
+
+#setup-p-load-system-text-StSeJt {
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    color: white;
+    position: relative;
+    top: 300px;
+    font-family: arialstsejt;
+}
+
+#restart-two-in-StSeJt-to-version-solment-all-text-p-StSeJt {
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    color: white;
+    position: fixed;
+    top: -20px;
+    left: 650px;
+    font-size: 60px;
+    animation: restart-two-in-StSeJt-to-version-solment-all-text-p-StSeJt-ani-Key 0.9s ease-in-out 1;
+    font-family: arialstsejt;
+    font-weight: 900;
+}
+@keyframes restart-two-in-StSeJt-to-version-solment-all-text-p-StSeJt-ani-Key {
+    from { opacity: 0; left: 1200px; }
+    to { opacity: 1; left: 650px; }
+}
+
+#restart-two-in-StSeJt-to-get-ready-to-running-your-pc-for-first-use-text-p-StSeJt {
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    color: white;
+    position: relative;
+    top: 300px;
+    font-size: 50px;
+    animation: restart-two-in-StSeJt-to-get-ready-to-running-your-pc-for-first-use-text-p-StSeJt-ani-Key 0.9s ease-in-out 1;
+    font-family: arialstsejt;
+}
+@keyframes restart-two-in-StSeJt-to-get-ready-to-running-your-pc-for-first-use-text-p-StSeJt-ani-Key {
+    from { opacity: 0; top: 1000px; }
+    to { opacity: 1; top: 300px; }
+}
+#restart-two-in-StSeJt-to-get-ready-to-running-your-pc-for-first-use-text-p-StSeJt-two {
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    color: white;
+    position: relative;
+    top: 260px;
+    font-size: 50px;
+    opacity: 0;
+    animation: restart-two-in-StSeJt-to-get-ready-to-running-your-pc-for-first-use-text-p-StSeJt-two-ani-Key 0.5s ease-in-out 1;
+    font-family: arialstsejt;
+}
+@keyframes restart-two-in-StSeJt-to-get-ready-to-running-your-pc-for-first-use-text-p-StSeJt-two-ani-Key {
+    from { opacity: 1; top: 300px; }
+    to { opacity: 0; top: 260px; }
+}
+#restart-two-in-StSeJt-to-checking-your-performance-text-p-StSeJt {
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    color: white;
+    position: relative;
+    top: 300px;
+    font-size: 50px;
+    animation: restart-two-in-StSeJt-to-checking-your-performance-text-p-StSeJt-ani-Key 0.5s ease-in-out 1;
+    font-family: arialstsejt;
+}
+@keyframes restart-two-in-StSeJt-to-checking-your-performance-text-p-StSeJt-ani-Key {
+    from { top: 350px; opacity: 0; }
+    to { top: 300px; opacity: 1; }
+}

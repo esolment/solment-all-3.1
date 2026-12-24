@@ -1,0 +1,5 @@
+@format <dgts>
+
+gen(
+	log('dgts') = ('database');
+)

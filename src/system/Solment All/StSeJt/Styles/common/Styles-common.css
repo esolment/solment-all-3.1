@@ -1,0 +1,1124 @@
+#GetStartedStartPRGRMMSSTM_imgLogoSolOS {
+    animation: GetStartedStartPRGRMMSSTM_imgLogoSolOS-ani 0.8s ease-in-out 1;
+    width: 200px;
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+@keyframes GetStartedStartPRGRMMSSTM_imgLogoSolOS-ani {
+    from {
+        opacity: 0;
+        width: 170px;
+        top: 60%;
+    }
+    to {
+        opacity: 1;
+        width: 200px;
+    }
+}
+#OneStart-one {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    text-align: center;
+    background-color: black;
+    cursor: none;
+}
+#OneStart-one-GetStartedPRGRMMSSTM {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    text-align: center;
+    background-color: rgba(35, 9, 26, 0.863);
+    backdrop-filter: blur(20px);
+    cursor: none;
+    animation: OneStart-one-GetStartedPRGRMMSSTM-ani 1s ease-in-out 1;
+}
+@keyframes OneStart-one-GetStartedPRGRMMSSTM-ani {
+    from { background-color: black; }
+    to { background-color: rgba(35, 9, 26, 0.863); }
+}
+
+#OneStart-one-GetStartedPRGRMMSSTM-OFF {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    text-align: center;
+    background-color: rgba(35, 9, 26, 0.863);
+    backdrop-filter: blur(20px);
+    opacity: 0;
+    animation: OneStart-one-GetStartedPRGRMMSSTM-OFF-ani 0.6s ease-in-out 1;
+}
+@keyframes OneStart-one-GetStartedPRGRMMSSTM-OFF-ani {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+#image-one-oneStart {
+    top: 200px;
+    position: relative;
+    width: 200px;
+    cursor: none;
+}
+#stSeJtRestartPartInInstallSAOSFLESHLineLoad {
+    position: relative;
+    left: 40px;
+    height: 20px;
+    width: 670px;
+    animation: stSeJtRestartPartInInstallSAOSFLESHLineLoad-ani 10s ease-in-out 1;
+    background: linear-gradient(0.25turn, blue, #be1e94);
+}
+@keyframes stSeJtRestartPartInInstallSAOSFLESHLineLoad-ani {
+    from { width: 0; }
+    to { width: 670px; }
+}
+
+#image-one-oneStart-ani {
+    animation: start-one-image-one-oneStart-ani 1s ease-in-out 1;
+    top: 200px;
+    position: relative;
+    width: 200px;
+    cursor: none;
+    animation-delay: 1s;
+}
+@keyframes start-one-image-one-oneStart-ani {
+    from { top: 200px; }
+    to { top: 300px; }
+}
+#image-one-oneStart-two {
+    top: 300px;
+    position: relative;
+    width: 200px;
+}
+#image-two-oneStart {
+    text-align: center;
+    width: 450px;
+    display: block;
+    position: relative;
+    top: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+#image-two-oneStart_RE {
+    text-align: center;
+    width: 400px;
+    display: block;
+    position: relative;
+    top: 280px;
+    margin-left: auto;
+    margin-right: auto;
+}
+#image-two-oneStart-ani {
+    text-align: center;
+    width: 450px;
+    display: block;
+    position: relative;
+    top: 285px;
+    margin-left: auto;
+    margin-right: auto;
+    animation: image-animation-two-oneStart-ani 1s ease-in-out 1;
+}
+@keyframes image-animation-two-oneStart-ani {
+    from { top: 285px; opacity: 0; }
+    to { top: 300px; opacity: 1}
+}
+#image-two-oneStart-ani-two {
+    animation: image-animation-two-oneStart-ani-two 1s ease-in-out 1;
+    text-align: center;
+    top: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    display: block;
+    width: 450px;
+}
+@keyframes image-animation-two-oneStart-ani-two {
+    from { opacity: 1; top: 300px; }
+    to { opacity: 0; top: 400px; }
+}
+#image-one-oneStart-two-ani-two {
+    top: 300px;
+    position: relative;
+    width: 200px;
+    animation: image-one-oneStart-two-ani-twoAni 1s ease-in-out 1;
+}
+@keyframes image-one-oneStart-two-ani-twoAni {
+    from { width: 200px; top: 300px; opacity: 1; }
+    to { width: 190px; top: 400px; opacity: 0; }
+}
+#OneStart-one-opacity {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    text-align: center;
+    background-color: black;
+    cursor: none;
+    animation: OneStart-one-opacity-ani 1s ease-in-out 1;
+}
+@keyframes OneStart-one-opacity-ani {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+#image-one-oneStart-two-three {
+    position: relative;
+    width: 130px;
+    display: block;
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+    right: 200px;
+    top: 295px;
+    z-index: 5;
+}
+#OneStart-three {
+    width: 700px;
+    height: 164px;
+    position: relative;
+    background-color: rgba(68, 16, 64, 0.674);
+    display: block;
+    margin-top: auto;
+    top: 90px;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+}
+#OneStart-three-ani {
+    width: 700px;
+    height: 164px;
+    position: relative;
+    background-color: rgba(68, 16, 64, 0.674);
+    display: block;
+    margin-top: auto;
+    top: 90px;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+    animation: OneStart-three-aniAnimation 1s ease-in-out 1;
+}
+@keyframes OneStart-three-aniAnimation {
+    from { width: 700px; height: 164px; top: 90px; }
+    to { width: 740px; height: 530px; top: 90px; }
+}
+#OneStart-three-no-ani-fixed {
+    width: 740px;
+    height: 530px;
+    position: relative;
+    background-color: rgba(68, 16, 64, 0.674);
+    display: block;
+    margin-top: auto;
+    top: 90px;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+}
+#image-one-oneStart-two-three-IN-OneStart-three-container-ani {
+    width: 40px;
+    position: fixed;
+    animation: image-one-oneStart-two-three-IN-OneStart-three-container-aniAni 1s ease-in-out 1;
+    top: 150px;
+    left: 650px;
+}
+@keyframes image-one-oneStart-two-three-IN-OneStart-three-container-aniAni {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+#image-one-oneStart-two-three-IN-OneStart-three-container-no-ani-fixed {
+    width: 40px;
+    position: fixed;
+    top: 150px;
+    left: 650px;
+}
+#Select-html-language-to-install {
+    background-color: rgb(29, 2, 18);
+    color: white;
+    width: 380px;
+    height: 39px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    border-bottom: 5px solid rgb(88, 13, 74);
+    border-radius: 7px;
+    
+    position: relative;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    top: 60px;
+    left: 300px;
+    outline: none;
+}
+#Select-html-keyboard-or-input-method {
+    background-color: rgb(29, 2, 18);
+    color: white;
+    width: 380px;
+    height: 39px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    border-bottom: 5px solid rgb(88, 13, 74);
+    border-radius: 7px;
+    
+    position: relative;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    top: 120px;
+    left: 300px;
+    outline: none;
+}
+@keyframes Select-windows-to-language-and-keyboard {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+#button-guid-to-install-in-StSeJt {
+    width: 26px;
+    position: fixed;
+    top: 13px;
+    right: 13px;
+    transition: 0.7s;
+}
+#button-guid-to-install-in-StSeJt:hover {
+    transform: scale(1.4);   
+}
+#window-to-button-guid-in-install-javascript-css {
+    position: fixed;
+    background-color: rgba(68, 16, 64, 0.674);
+    width: 320px;
+    height: 650px;
+    left: 40px;
+    top: 60px;
+    border-radius: 12px;
+    border: 4px solid rgba(98, 5, 98, 0.882);
+    text-align: left;
+}
+#buttonClose-in-guid-in-install {
+    border-radius: 12px;
+    width: 40px;
+}
+#buttonClose-in-guid-in-install:hover {
+    background-color: rgb(149, 12, 12);
+    border-radius: 12px;
+    transition: all .1s linear;
+}
+
+#OneStart-three-no-ani-fixed-animation-loading-one-in-one-window {
+    width: 740px;
+    height: 530px;
+    position: relative;
+    background-color: rgba(68, 16, 64, 0.674);
+    display: block;
+    margin-top: auto;
+    top: 90px;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+    border: none;
+    animation: OneStart-three-no-ani-fixed-animation-loading-one-in-one-window-ani-Key 0.9s ease-in-out 1;
+}
+@keyframes OneStart-three-no-ani-fixed-animation-loading-one-in-one-window-ani-Key {
+    from { border-radius: 15px; width: 740px; height: 530px; border: none; top: 90px; }
+    to { border-radius: 10px; width: 450px; height: 337px; border: purple solid 4px; top: 200px; }
+}
+#animation-v5-to-button-install-now-StSeJt {
+    width: 450px;
+    border-radius: 10px;
+}
+#OneStart-three-no-ani-fixed-animation-loading-one-in-one-window-fixed {
+    width: 450px;
+    height: 337px;
+    position: relative;
+    background-color: rgba(68, 16, 64, 0.674);
+    display: block;
+    margin-top: auto;
+    top: 200px;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    border: purple solid 4px;
+}
+#OneStart-three-no-ani-fixed-animation-loading-one-in-one-window-ani-contrary-ani-StSeJt {
+    width: 450px;
+    height: 337px;
+    position: relative;
+    background-color: rgba(68, 16, 64, 0.674);
+    display: block;
+    margin-top: auto;
+    top: 200px;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    border: purple solid 4px;
+    animation: OneStart-three-no-ani-fixed-animation-loading-one-in-one-window-ani-contrary-ani-StSeJt-ani-Key 0.7s ease-in-out infinite;
+}
+@keyframes OneStart-three-no-ani-fixed-animation-loading-one-in-one-window-ani-contrary-ani-StSeJt-ani-Key {
+    from { background-color: rgba(68, 16, 64, 0.674); width: 450px; height: 337px; top: 200px; border-radius: 10px;  }
+    to { background-color: rgba(34, 2, 32, 0.955); width: 750px; height: 590px; top: 130px; left: 140px; border-radius: none; border-top-right-radius: 10px; border-bottom-right-radius: 10px;  }
+}
+#animation-v5-to-button-install-now-StSeJt-ani-contary {
+    width: 450px;
+    border-radius: 10px;
+    animation: animation-v5-to-button-install-now-StSeJt-ani-contary-ani-Key 0.7s ease-in-out 1;
+}
+@keyframes animation-v5-to-button-install-now-StSeJt-ani-contary-ani-Key {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+#OneStart-three-no-ani-fixed-animation-loading-one-in-one-window-ani-contrary-ani-StSeJt-fixed {
+    width: 750px;
+    height: 590px;
+    position: relative;
+    background-color: rgba(34, 2, 32, 0.955);
+    display: block;
+    margin-top: auto;
+    top: 130px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+    left: 140px;
+    border: purple solid 4px;
+}
+
+#OneStart-sto-ani-need-need-StSeJt {
+    height: 590px;
+    width: 300px;
+    top: 138px;
+    left: 500px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    background-color: rgba(103, 7, 103, 0.732);
+    border: purple solid 4px;
+    position: fixed;
+    animation: OneStart-sto-ani-need-need-StSeJt-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes OneStart-sto-ani-need-need-StSeJt-ani-Key {
+    from { left: 500px; opacity: 0; }
+    to { left: 222px; opacity: 1; }
+}
+#OneStart-sto-ani-need-need-StSeJt-fixed {
+    height: 590px;
+    width: 300px;
+    top: 138px;
+    left: 222px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    background-color: rgba(103, 7, 103, 0.732);
+    border: purple solid 4px;
+    position: fixed;
+}
+#activatecodeiod {
+    position: relative;
+    left: 40px;
+    background-color: rgb(29, 2, 18);
+    color: white;
+    width: 380px;
+    height: 39px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    border-bottom: 5px solid rgb(88, 13, 74);
+    border-radius: 7px;
+    
+    position: relative;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    top: 20px;
+    outline: none;
+}
+
+#solment-all-setup-id-css-StSeJt {
+    width: 38px;
+    position: relative;
+    top: 10px;
+    left: 30px;
+}
+
+#animation-activate-solment-all-StSeJt-one {
+    width: 90px;
+    position: fixed;
+    top: 330px;
+    left: 325px;
+    animation: animation-activate-solment-all-StSeJt-one-ani-key 0.6s ease-in-out 1;
+}
+@keyframes animation-activate-solment-all-StSeJt-one-ani-key {
+    from { opacity: 0; width: 75px; }
+    to { opacity: 1; width: 90px; }
+}
+
+#animation-two-animation-for-this-object-activate-solment-all-StSeJt-one {
+    width: 90px;
+    position: fixed;
+    top: 330px;
+    left: 325px;
+}
+
+#animation-activate-solment-all-StSeJt-two {
+    width: 150px;
+    position: fixed;
+    top: 360px;
+    left: 310px;
+    animation: animation-activate-solment-all-StSeJt-two-ani-key 0.6s ease-in-out 1;
+}
+@keyframes animation-activate-solment-all-StSeJt-two-ani-key {
+    from { opacity: 0; top: 379px; }
+    to { opacity: 1; top: 360px; }
+}
+
+#animation-two-animation-for-this-object-activate-solment-all-StSeJt-two {
+    width: 139px;
+    position: fixed;
+    top: 360px;
+    left: 310px;
+    animation: animation-two-animation-for-this-object-activate-solment-all-StSeJt-two-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes animation-two-animation-for-this-object-activate-solment-all-StSeJt-two-ani-Key {
+     from { width: 150px; }
+     to { width: 139px; }
+}
+
+#animation-three-animation-for-this-object-activate-solment-all-StSeJt-one {
+    width: 90px;
+    position: fixed;
+    top: 330px;
+    left: 325px;
+}
+
+#animation-activate-solment-all-StSeJt-four {
+    width: 250px;
+    position: fixed;
+    top: 250px;
+    left: 245px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#SELECT-select-the-version-solment-all-to-install-StSeJt {
+    background-color: rgb(19, 1, 21);
+    border-radius: 15px;
+    color: white;
+    height: 300px;
+    width: 600px;
+    position: relative;
+    left: 40px;
+    overflow: hidden;
+    border: purple solid 3px;
+    font-size: 40px;
+    outline: none;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    top: -10px;
+}
+#animation-select-the-solment-all-version-StSeJt-one {
+    width: 180px;
+    position: fixed;
+    top: 300px;
+    left: 260px;
+    animation: animation-select-the-solment-all-version-StSeJt-one-ani-Key 0.7s ease-in-out 1;
+}
+@keyframes animation-select-the-solment-all-version-StSeJt-one-ani-Key {
+    from { opacity: 0; width: 160px; }
+    to { opacity: 1; width: 180px; }
+}
+#animation-select-the-solment-all-version-box-installer-img-StSeJt-two {
+    width: 170px;
+    position: fixed;
+    top: 380px;
+    left: 340px;
+    animation: animation-select-the-solment-all-version-box-installer-img-StSeJt-two-ani-Key 1s ease-in-out 1;
+}
+@keyframes animation-select-the-solment-all-version-box-installer-img-StSeJt-two-ani-Key {
+    from { opacity: 0; width: 150px; }
+    to { opacity: 1; width: 170px; }
+}
+#animation-select-the-solment-all-version-StSeJt-one-fixed-two {
+    width: 180px;
+    position: fixed;
+    top: 300px;
+    left: 260px;
+}
+
+#animation-license-terms-img-StSeJt-one {
+    width: 117px;
+    position: fixed;
+    top: 400px;
+    left: 380px;
+    animation: animation-license-terms-img-StSeJt-one-ani-Key 0.5s ease-in-out 1;
+}
+@keyframes animation-license-terms-img-StSeJt-one-ani-Key {
+    from { opacity: 0; width: 150px; }
+    to { opacity: 1; width: 117px; }
+}
+
+#SELECT-license-terms-text {
+    background-color: rgb(19, 1, 21);
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 9px;
+    height: 340px;
+    width: 650px;
+    position: relative;
+    left: 40px;
+    overflow-x: auto;
+    border: purple solid 3px;
+    font-size: 15px;
+    outline: none;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    top: -10px;
+}
+
+#checkbox-license-terms-accept-i {
+    width: 20px;
+    height: 20px;
+    
+    position: relative;
+    left: 40px;
+    top: 40px;
+}
+
+#installation-type-div-upgrade-and-safe-data {
+    width: 670px;
+    height: 200px;
+    position: relative;
+    left: 40px;
+    background-color: transparent;
+    border-radius: 10px;
+}
+#installation-type-div-upgrade-and-safe-data:hover {
+    background: linear-gradient(rgb(193, 15, 151), rgb(49, 13, 180));
+}
+#installation-type-div-custom-install-solment-all {
+    width: 600px;
+    height: 200px;
+    position: relative;
+    left: 40px;
+    background-color: transparent;
+    border-radius: 10px;
+}
+#installation-type-div-custom-install-solment-all:hover {
+    background: linear-gradient(rgb(193, 15, 151), rgb(49, 13, 180));
+}
+#download-solment-all-package-animation-one {
+    width: 200px;
+    position: fixed;
+    top: 350px;
+    left: 270px;
+    animation: download-solment-all-package-animation-one-ani-Key 0.5s ease-in-out 1;
+}
+@keyframes download-solment-all-package-animation-one-ani-Key {
+    from { opacity: 0; width: 180px; }
+    to { opacity: 1; width: 200px; }
+}
+#download-dvd-disk-animation-two {
+    width: 145px;
+    position: fixed;
+    top: 340px;
+    left: 297px;
+    animation: download-dvd-disk-animation-two-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes download-dvd-disk-animation-two-ani-Key {
+    from { width: 130px; top: 460px; }
+    to { width: 145px; top: 340px; }
+}
+#installAndSafeAllData-window-install {
+    width: 100%;
+    height: 100%;
+    cursor: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    margin: 0;
+    background-color: black;
+}
+#total-size-input-StSeJt {
+    background-color: rgb(29, 2, 18);
+    color: white;
+    width: 380px;
+    height: 39px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    border-bottom: 5px solid rgb(88, 13, 74);
+    border-radius: 7px;
+    
+    position: relative;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    left: 40px;
+    top: -10px;
+    outline: none;
+}
+#free-space-input-StSeJt {
+    background-color: rgb(29, 2, 18);
+    color: white;
+    width: 380px;
+    height: 39px;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    user-select: none;
+    border-bottom: 5px solid rgb(88, 13, 74);
+    border-radius: 7px;
+    
+    position: relative;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+    left: 40px;
+    top: -10px;
+    outline: none;
+}
+
+#download-dvd-disk-animation-in-custom-three {
+    width: 110px;
+    position: fixed;
+    top: 340px;
+    left: 360px;
+    animation: download-dvd-disk-animation-in-custom-three-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes download-dvd-disk-animation-in-custom-three-ani-Key {
+    from { width: 145px; left: 297px; }
+    to { width: 110px; left: 360px; }
+}
+
+#disk-select-div-StSeJt {
+     background-color: rgba(0, 0, 0, 0.942);
+     position: relative;
+     left: 40px;
+     width: 600px;
+     height: 300px;
+     top: -20px;
+     border: rgb(76, 4, 76) solid 3px;
+     border-radius: 15px;
+}
+#drive-sdd-and-hdd-and-hard-disk-StSeJt {
+    width: 600px;
+    height: 50px;
+    top: 60px;
+    position: relative;
+    background-color: transparent;
+}
+#drive-sdd-and-hdd-and-hard-disk-StSeJt:hover {
+    background: linear-gradient(rgb(126, 15, 109), rgb(11, 11, 91));
+}
+
+#image-disk-logo-hdd-system-StSeJt {
+    width: 43px;
+    top: 4px;
+    position: relative;
+}
+
+#drive-sdd-and-hdd-and-hard-disk-StSeJt-active-disk {
+    width: 600px;
+    height: 50px;
+    top: 60px;
+    position: relative;
+    background: linear-gradient(rgb(221, 48, 195), rgb(35, 35, 208));
+}
+
+#download-solment-all-package-animation-two-animation-for-this-object {
+    width: 90px;
+    position: fixed;
+    top: 420px;
+    left: 400px;
+    animation: download-solment-all-package-animation-two-animation-for-this-object-ani-Key 0.5s ease-in-out 1;
+}
+@keyframes download-solment-all-package-animation-two-animation-for-this-object-ani-Key {
+    from { width: 200px; left: 270px; top: 350px; }
+    to { width: 90px; left: 400px; top: 420px; }
+}
+
+#monitor-animation-one-in-disk-select-a-partition-to-install {
+    width: 210px;
+    position: fixed;
+    top: 300px;
+    left: 250px;
+    animation: monitor-animation-one-in-disk-select-a-partition-to-install-ani-Key 0.6s ease-in-out 1;
+}
+@keyframes monitor-animation-one-in-disk-select-a-partition-to-install-ani-Key {
+    from { opacity: 0; width: 300px; }
+    to { opacity: 1; width: 210px; }
+}
+
+#refresh-img-disk-StSeJt {
+    position: relative;
+    width: 30px;
+    left: 40px;
+    top: 20px;
+}
+#delete-img-disk-StSeJt {
+    position: relative;
+    width: 30px;
+    top: -80px;
+    left: 190px;
+    filter: brightness(19%);
+}
+#format-img-disk-StSeJt {
+    position: relative;
+    width: 40px;
+    top: -180px;
+    left: 317px;
+}
+#new-img-disk-StSeJt {
+    position: relative;
+    width: 30px;
+    top: -285px;
+    left: 470px;
+    filter: brightness(19%);
+}
+
+#download-dvd-disk-animation-in-custom-four-animation-for-this-object-to-load-driver-disk-general-StSeJt {
+    width: 30px;
+    position: fixed;
+    top: 660px;
+    left: 575px;
+    animation: download-dvd-disk-animation-in-custom-four-animation-for-this-object-to-load-driver-disk-general-StSeJt-ani-Key 1s ease-in-out 1;
+}
+@keyframes download-dvd-disk-animation-in-custom-four-animation-for-this-object-to-load-driver-disk-general-StSeJt-ani-Key {
+    from { width: 110px; left: 360px; top: 340px; }
+    to { width: 30px; left: 575px; top: 660px; }
+}
+
+#extend-img-disk-StSeJt {
+    position: relative;
+    width: 30px;
+    top: -365px;
+    left: 220px;
+    filter: brightness(20%);
+}
+
+#loading-animation-installing-solment-all-StSeJt {
+    border: 16px solid rgb(255, 255, 255);
+    border-radius: 50%;
+    border-top: 16px solid transparent;
+    width: 20px;
+    height: 20px;
+    -webkit-animation: spin 2s linear infinite; /* Safari */
+    animation: spin 2s linear infinite;
+    position: fixed;
+    left: 1180px;
+    top: 640px;
+  }
+  
+  /* Safari */
+  @-webkit-keyframes spin {
+    0% { -webkit-transform: rotate(0deg); }
+    100% { -webkit-transform: rotate(360deg); }
+  }
+  
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+#installing-one-object-is-copying-solment-all-files-img-StSeJt {
+    width: 30px;
+    position: fixed;
+    left: 570px;
+    top: 350px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+#installing-one-object-is-getting-files-ready-for-installation-img-StSeJt {
+    width: 30px;
+    position: fixed;
+    left: 570px;
+    top: 415px;
+    animation: installing-one-object-is-getting-files-ready-for-installation-img-StSeJt-ani-Key 0.9s ease-in-out 1;
+}
+@keyframes installing-one-object-is-getting-files-ready-for-installation-img-StSeJt-ani-Key {
+    from { top: 350px; }
+    to { top: 415px; }
+}
+#installing-one-installing-finishing-up-is-copying-solment-all-files-for-installation-img-StSeJt {
+    width: 30px;
+    position: fixed;
+    left: 570px;
+    top: 350px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#installing-one-installing-features-ready-for-installation-img-StSeJt {
+    width: 30px;
+    position: fixed;
+    left: 570px;
+    top: 480px;
+    animation: installing-one-installing-features-ready-for-installation-img-StSeJt-ani-Key 0.9s ease-in-out 1;
+}
+@keyframes installing-one-installing-features-ready-for-installation-img-StSeJt-ani-Key {
+    from { top: 415px; }
+    to { top: 480px; }
+}
+
+#installing-one-installing-finishing-up-is-getting-files-ready-for-installation-for-installation-img-StSeJt {
+    width: 30px;
+    position: fixed;
+    left: 570px;
+    top: 415px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#installing-one-installing-installing-updates-for-installation-img-StSeJt {
+    width: 30px;
+    position: fixed;
+    left: 570px;
+    top: 540px;
+    animation: installing-one-installing-installing-updates-for-installation-img-StSeJt-ani-Key 0.9s ease-in-out 1;
+}
+@keyframes installing-one-installing-installing-updates-for-installation-img-StSeJt-ani-Key {
+    from { top: 480px; }
+    to { top: 540px; }
+}
+
+#installing-one-installing-finishing-up-is-installing-fetures-ready-for-installation-for-installation-img-StSeJt {
+    width: 30px;
+    position: fixed;
+    left: 570px;
+    top: 479px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#install-icon-in-install-solment-all-system-all-3start {
+    width: 140px;
+    position: fixed;
+    top: 420px;
+    left: 370px;
+    animation: install-icon-in-install-solment-all-system-all-3start-ani-Key 0.5s ease-in-out 1;
+}
+@keyframes install-icon-in-install-solment-all-system-all-3start-ani-Key {
+    from { opacity: 0; width: 200px; left: 270px; top: 350px; }
+    to { opacity: 1; width: 140px; left: 370px; top: 420px; }
+}
+
+#restart-timeout-in-installation-this-is-not-code-reboot-this-is-timeout {
+    height: 12px;
+    width: 670px;
+    position: fixed;
+    top: 320px;
+    border-radius: 2px;
+    left: 570px;
+    background-color: rgb(97, 92, 92);
+}
+#restart-timeout-in-installation-this-is-not-code-reboot-this-is-timeout-two {
+    height: 12px;
+    width: 670px;
+    position: fixed;
+    top: 320px;
+    border-radius: 2px;
+    left: 570px;
+    background: linear-gradient(0.25turn, blue, #be1e94);
+    animation: restart-timeout-in-installation-this-is-not-code-reboot-this-is-timeout-two-ani-Key 5s ease-in-out 1;
+}
+@keyframes restart-timeout-in-installation-this-is-not-code-reboot-this-is-timeout-two-ani-Key {
+    from { width: 0px; }
+    to { width: 670px; }
+}
+
+#restart-to-install-StSeJt {
+    background-color: black;
+    animation: restart-to-install-StSeJt-ani-Key 1s ease-in-out 1;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    margin: 0;
+    cursor: none;
+    left: 0;
+    text-align: center;
+}
+@keyframes restart-to-install-StSeJt-ani-Key {
+    from { opacity: 0; background-color: transparent; }
+    to { opacity: 1; background-color: black; }
+}
+
+#start-logo-solmentbros-in-visual-restart-StSeJt {
+    width: 160px;
+    position: relative;
+    top: 350px;
+    animation: start-logo-solmentbros-in-visual-restart-StSeJt-ani-Key 1s ease-in-out 1;
+}
+@keyframes start-logo-solmentbros-in-visual-restart-StSeJt-ani-Key {
+    from { opacity: 0; width: 3px; top: 380px; }
+    to { opacity: 1; width: 160px; top: 350px; }
+}
+
+#restart-to-install-StSeJt-fixed {
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    margin: 0;
+    cursor: none;
+    left: 0;
+    text-align: center;
+}
+
+#start-logo-solmentbros-in-visual-restart-StSeJt-animation-two-partition-one {
+    width: 160px;
+    position: relative;
+    top: 320px;
+    animation: start-logo-solmentbros-in-visual-restart-StSeJt-animation-two-partition-one-ani-Key 0.4s ease-in-out 1;
+}
+@keyframes start-logo-solmentbros-in-visual-restart-StSeJt-animation-two-partition-one-ani-Key {
+    from { top: 350px; }
+    to { top: 320px; }
+}
+
+#start-logo-solmentbros-in-visual-restart-StSeJt-animation-two-partition-two {
+    width: 160px;
+    position: relative;
+    top: 280px;
+    animation: start-logo-solmentbros-in-visual-restart-StSeJt-animation-two-partition-two-ani-Key 0.8s ease-in-out 1;
+}
+@keyframes start-logo-solmentbros-in-visual-restart-StSeJt-animation-two-partition-two-ani-Key {
+    from { top: 350px; }
+    to { top: 280px; }
+}
+
+#start-logo-solmentbros-in-visual-restart-StSeJt-animation-two-partition-two-fixed {
+    width: 160px;
+    position: relative;
+    top: 280px;
+}
+
+#loading-in-restart-getting-ready-StSeJt {
+    width: 120px;
+    position: relative;
+    top: 350px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#loading-in-restart-getting-ready-StSeJt-two {
+    width: 150px;
+    position: relative;
+    top: 315px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+#loading-text-just-a-moment-system-StSeJt-39393939234489 {
+    color: white;
+    position: relative;
+    top: 330px;
+    font-size: 33px;
+    font-weight: 200;
+    font-family: Arial, Helvetica, sans-serif;
+    animation: animationkeyframeoneplagin 1s ease-in-out 1;
+}
+
+#start-logo-solmentbros-in-visual-restart-StSeJt-animation-two-partition-three-fixed {
+    width: 160px;
+    position: relative;
+    top: 350px;
+    animation: start-logo-solmentbros-in-visual-restart-StSeJt-animation-two-partition-three-fixed-ani-Key 0.5s ease-in-out 1;
+    font-size: 20px;
+}
+@keyframes start-logo-solmentbros-in-visual-restart-StSeJt-animation-two-partition-three-fixed-ani-Key {
+    from { top: 280px; }
+    to { top: 350px; }
+}
+
+#setup-load-in-restart-in-install-StSeJt {
+    position: relative;
+    top: 460px;
+}
+
+#start-logo-solmentbros-in-visual-restart-StSeJt-animation-two-partition-three-fixed-fixed-no-ani {
+    width: 160px;
+    position: relative;
+    top: 350px;
+    font-size: 20px;
+}
+
+#restart-to-install-StSeJt-fixed-ani-transparent {
+    background-color: transparent;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    margin: 0;
+    cursor: none;
+    left: 0;
+    text-align: center;
+    animation: restart-to-install-StSeJt-fixed-ani-transparent-ani-Key 1s ease-in-out 1;
+}
+@keyframes restart-to-install-StSeJt-fixed-ani-transparent-ani-Key {
+    from { background-color: black; }
+    to { background-color: transparent; }
+}
+
+#restart-to-install-StSeJt-fixed-ani-transparen-fixed {
+    background-color: transparent;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    margin: 0;
+    cursor: none;
+    left: 0;
+    text-align: center;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#loading-animation-installing-solment-all-StSeJt-two {
+    border: 16px solid rgb(255, 255, 255);
+    border-radius: 50%;
+    border-top: 16px solid transparent;
+    width: 20px;
+    height: 20px;
+    -webkit-animation: spin 2s linear infinite;
+    animation: spin 2s linear infinite;
+    position: relative;
+    top: 350px;
+    left: 740px;
+}
+  
+@-webkit-keyframes spin {
+    0% { -webkit-transform: rotate(0deg); }
+    100% { -webkit-transform: rotate(360deg); }
+}
+  
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+#start-logo-solmentbros-in-visual-restart-StSeJt-animation-two-partition-three-fixed-ani-two-in-reboot-two {
+    width: 70px;
+    position: relative;
+    top: 40px;
+    animation: start-logo-solmentbros-in-visual-restart-StSeJt-animation-two-partition-three-fixed-ani-two-in-reboot-two-ani-Key 1s ease-in-out 1;
+    font-size: 20px;
+    right: 160px;
+}
+@keyframes start-logo-solmentbros-in-visual-restart-StSeJt-animation-two-partition-three-fixed-ani-two-in-reboot-two-ani-Key {
+    from { top: 350px; width: 160px; right: 0; }
+    to { top: 40px; width: 70px; right: 160px;}
+}
+
+#restart-two-in-StSeJt-to-get-ready-to-running-your-pc-for-first-use-animaiton-gif-img-StSeJt {
+    position: relative;
+    top: 330px;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#restart-to-install-StSeJt-fixed-ani-stop-StSeJt {
+    background-color: transparent;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    margin: 0;
+    cursor: none;
+    left: 0;
+    text-align: center;
+    animation: restart-to-install-StSeJt-fixed-ani-stop-StSeJt-ani-Key 1s ease-in-out 1;
+}
+@keyframes restart-to-install-StSeJt-fixed-ani-stop-StSeJt-ani-Key {
+    from { background-color: black; }
+    to { background-color: transparent; }
+}

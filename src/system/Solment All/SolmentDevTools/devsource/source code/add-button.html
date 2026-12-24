@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .taskbar {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background-color: #202225;
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .taskbar .icons {
+            display: flex;
+        }
+
+        .taskbar .icons .icon {
+            color: white;
+            margin-right: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="taskbar">
+    <div class="icons">
+        <div class="icon" onclick="openApp('app1')">Icon 1</div>
+        <div class="icon" onclick="openApp('app2')">Icon 2</div>
+        <div class="icon" onclick="openApp('app3')">Icon 3</div>
+    </div>
+</div>
+
+<script>
+    function openApp(appName) {
+        // Здесь вы можете добавить код для открытия приложения
+        alert('Открытие приложения ' + appName);
+    }
+</script>
+
+</body>
+</html>

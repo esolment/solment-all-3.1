@@ -1,0 +1,155 @@
+#button-next-in-install-window-one {
+    background: linear-gradient(120deg, darkmagenta, rgb(158, 9, 143), rgb(46, 26, 155));
+    background-size: 200% 100%;
+    background-position: 100%;
+    transition: background-position .5s;
+    color: white;
+    font-size: 20px;
+    width: 100px;
+    height: 40px;
+    border-radius: 7px;
+    position: fixed;
+    top: 580px;
+    left: 1010px;
+    
+    animation: button-next-in-install-window-one-ani-Key 0.6s ease-in-out 1;
+}
+#button-next-in-install-window-one:hover {
+    background-position: 0 0;
+}
+#button-next-in-install-window-one:active {
+    transition: scale(0.5);
+}
+@keyframes button-next-in-install-window-one-ani-Key {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+#button-next-in-install-window-one-animation-two {
+    background: linear-gradient(120deg, darkmagenta, rgb(158, 9, 143), rgb(46, 26, 155));
+    background-size: 200% 100%;
+    background-position: 100%;
+    transition: background-position .5s;
+    color: white;
+    font-size: 20px;
+    width: 100px;
+    height: 40px;
+    border-radius: 7px;
+    position: fixed;
+    top: 580px;
+    left: 1010px;
+    
+    animation: button-next-in-install-window-one-ani-two-install-now-Key 0.6s ease-in-out 1;
+}
+@keyframes button-next-in-install-window-one-ani-two-install-now-Key {
+    from { top: 580px; left: 1010px; width: 100px; height: 40px; }
+    to { left: 660px; top: 336px; width: 230px; height: 56px; }
+}
+#button-next-in-install-window-one-animation-two-fixed {
+    background: linear-gradient(120deg, darkmagenta, rgb(158, 9, 143), rgb(46, 26, 155));
+    background-size: 200% 100%;
+    background-position: 100%;
+    transition: background-position .5s;
+    color: white;
+    font-size: 20px;
+    width: 230px;
+    height: 56px;
+    border-radius: 7px;
+    position: fixed;
+    top: 336px;
+    left: 660px;
+    
+}
+#button-next-in-install-window-one-animation-two-fixed:hover {
+    background-position: 0 0;
+}
+#button-next-in-install-window-one-animation-two-fixed:active {
+    transition: scale(0.5);
+}
+
+
+
+#button-next-in-install-window-one-activate-window {
+    background-color: rgb(74, 72, 72);
+    color: white;
+    font-size: 20px;
+    width: 100px;
+    height: 40px;
+    border-radius: 7px;
+    position: fixed;
+    top: 664px;
+    left: 1150px;
+    
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#button-next-in-install-window-one-activate-window-no-ani {
+    background-color: rgb(74, 72, 72);
+    color: white;
+    font-size: 20px;
+    width: 100px;
+    height: 40px;
+    border-radius: 7px;
+    position: fixed;
+    top: 664px;
+    left: 1150px;
+}
+
+#button-next-in-install-window-one-activate-window-activate {
+    background: linear-gradient(120deg, darkmagenta, rgb(158, 9, 143), rgb(46, 26, 155));
+    background-size: 200% 100%;
+    background-position: 100%;
+    transition: background-position .5s;
+    color: white;
+    font-size: 20px;
+    width: 100px;
+    height: 40px;
+    border-radius: 7px;
+    position: fixed;
+    top: 664px;
+    left: 1150px;
+    
+    animation: button-next-in-install-window-one-ani-Key 0.6s ease-in-out 1;
+}
+#button-next-in-install-window-one-activate-window-activate:hover {
+    background-position: 0 0;
+}
+#button-next-in-install-window-one-activate-window-activate:active {
+    transition: scale(0.5);
+}
+
+#button-next-in-install-window-one-activate-window-activate-no-ani {
+    background: linear-gradient(120deg, darkmagenta, rgb(158, 9, 143), rgb(46, 26, 155));
+    background-size: 200% 100%;
+    background-position: 100%;
+    transition: background-position .5s;
+    color: white;
+    font-size: 20px;
+    width: 100px;
+    height: 40px;
+    border-radius: 7px;
+    position: fixed;
+    top: 664px;
+    left: 1150px;
+}
+#button-next-in-install-window-one-activate-window-activate-no-ani:hover {
+    background-position: 0 0;
+}
+#button-next-in-install-window-one-activate-window-activate-no-ani:active {
+    transition: scale(0.5);
+}
+
+#button-i-dont-have-a-product-key-in-one-start-sto-activate-code-StSeJt {
+    color: white;
+    font-family: seguivarstsejt;
+    background: transparent;
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    position: fixed;
+    top: 675px;
+    left: 900px;
+    
+}
+#button-i-dont-have-a-product-key-in-one-start-sto-activate-code-StSeJt:hover {
+    color: rgb(206, 202, 202);
+}

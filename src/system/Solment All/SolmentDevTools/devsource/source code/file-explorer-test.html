@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>File Manager</title>
+  <style>
+    .file-manager {
+      width: 400px;
+      height: 500px;
+      border: 1px solid #ccc;
+    }
+
+    .file-manager-header {
+      background-color: #f5f5f5;
+      padding: 10px;
+    }
+
+    .file-manager-body {
+      height: calc(100% - 100px);
+    }
+
+    .file-list {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .file-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+    }
+
+    .file-item:hover {
+      background-color: #f5f5f5;
+    }
+
+    .file-manager-footer {
+      background-color: #f5f5f5;
+      padding: 10px;
+    }
+
+    .delete-file-button {
+      background-color: #ff0000;
+      color: #fff;
+      border-radius: 50%;
+      border: none;
+      width: 20px;
+      height: 20px;
+      font-size: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="file-manager">
+    <div class="file-manager-header">
+      <h1>File Manager</h1>
+    </div>
+    <div class="file-manager-body">
+      <ul class="file-list">
+        <li class="file-item">
+          File 1
+          <button class="delete-file-button">X</button>
+        </li>
+        <li class="file-item">
+          File 2
+          <button class="delete-file-button">X</button>
+        </li>
+        <li class="file-item">
+          File 3
+          <button class="delete-file-button">X</button>
+        </li>
+        <li class="file-item">
+          File 4
+          <button class="delete-file-button">X</button>
+        </li>
+      </ul>
+    </div>
+    <div class="file-manager-footer">
+      <button class="add-file-button">Add File</button>
+    </div>
+  </div>
+
+  <script>
+    const addFileButton = document.querySelector('.add-file-button');
+const fileList = document.querySelector('.file-list');
+
+addFileButton.addEventListener('click', () => {
+  const fileName = prompt('Enter file name:');
+  
+  if (fileName) {
+    const fileItem = document.createElement('li');
+    fileItem.classList.add('file-item');
+    
+    const fileNameSpan = document.createElement('span');
+    fileNameSpan.textContent = fileName;
+
+    const deleteFileButton = document.createElement('button');
+    deleteFileButton.classList.add('delete-file-button');
+    deleteFileButton.textContent = 'X';
+    
+    fileItem.appendChild(fileNameSpan);
+    fileItem.appendChild(deleteFileButton);
+    
+    fileList.appendChild(fileItem);
+    
+    deleteFileButton.addEventListener('click', () => {
+      fileList.removeChild(fileItem);
+    });
+  }
+});
+
+
+  </script>
+</body>
+</html> 
+
+<!-- <style>
+  .file-manager {
+  width: 300px;
+  margin: auto;
+}
+
+.file-manager-header,
+.file-manager-footer {
+  padding: 10px;
+  background-color: #f8f9fa;
+}
+
+.file-manager-body {
+  padding: 10px;
+}
+
+.file-list {
+  list-style-type: none;
+}
+
+.file-item,
+.folder-item {
+  margin-bottom: 10px;
+}
+
+.delete-file-button,
+.edit-file-button,
+.delete-folder-button,
+.open-folder-button {
+  margin-left: 10px;
+}
+
+</style>
+<div class="file-manager">
+  <div class="file-manager-header">
+    <h1>File Manager</h1>
+  </div>
+  <div class="file-manager-body">
+    <ul class="file-list">
+       File items will be added here 
+    </ul>
+  </div>
+  <div class="file-manager-footer">
+    <button class="add-file-button">Add File</button>
+    <button class="add-folder-button">Add Folder</button>
+  </div>
+</div>
+
+<script>
+  const addFileButton = document.querySelector('.add-file-button');
+  const addFolderButton = document.querySelector('.add-folder-button');
+  const fileList = document.querySelector('.file-list');
+
+  addFileButton.addEventListener('click', () => {
+    const fileName = prompt('Enter file name:');
+    
+    if (fileName) {
+      const fileItem = document.createElement('li');
+      fileItem.classList.add('file-item');
+      
+      const fileNameSpan = document.createElement('span');
+      fileNameSpan.textContent = fileName;
+
+      const deleteFileButton = document.createElement('button');
+      deleteFileButton.classList.add('delete-file-button');
+      deleteFileButton.textContent = 'X';
+
+      const editFileButton = document.createElement('button'); // New button for editing files
+      editFileButton.classList.add('edit-file-button');
+      editFileButton.textContent = 'Edit';
+      
+      fileItem.appendChild(fileNameSpan);
+      fileItem.appendChild(deleteFileButton);
+      fileItem.appendChild(editFileButton); // Append the edit button to the file item
+      
+      fileList.appendChild(fileItem);
+      
+      deleteFileButton.addEventListener('click', () => {
+        fileList.removeChild(fileItem);
+      });
+
+      editFileButton.addEventListener('click', () => { // New event listener for editing files
+        const newFileName = prompt('Enter new file name:');
+        if (newFileName) {
+          fileNameSpan.textContent = newFileName;
+        }
+      });
+    }
+  });
+
+  addFolderButton.addEventListener('click', () => {
+    const folderName = prompt('Enter folder name:');
+
+    if (folderName) {
+      const folderItem = document.createElement('li');
+      folderItem.classList.add('folder-item');
+      
+      const folderNameSpan = document.createElement('span');
+      folderNameSpan.textContent = folderName;
+
+      const deleteFolderButton = document.createElement('button');
+      deleteFolderButton.classList.add('delete-folder-button');
+      deleteFolderButton.textContent = 'X';
+
+      const openFolderButton = document.createElement('button'); // New button for opening folders
+      openFolderButton.classList.add('open-folder-button');
+      openFolderButton.textContent = 'Open';
+      
+      folderItem.appendChild(folderNameSpan);
+      folderItem.appendChild(deleteFolderButton);
+      folderItem.appendChild(openFolderButton); // Append the open button to the folder item
+      
+      fileList.appendChild(folderItem);
+      
+      deleteFolderButton.addEventListener('click', () => {
+        fileList.removeChild(folderItem);
+      });
+
+      openFolderButton.addEventListener('click', () => { // New event listener for opening folders
+        alert(`Opening folder: ${folderName}`);
+        // Add your logic here to handle opening of folders
+      });
+    }
+  });
+</script> -->

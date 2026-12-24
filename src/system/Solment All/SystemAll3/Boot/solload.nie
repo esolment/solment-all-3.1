@@ -1,0 +1,12 @@
+function solloadSystemAllLoadRootServices() {
+    if (SYSTEM_TEMP_TYPE_ROOTFATSYSLOADER == 0) {
+
+        
+
+    } else if (SYSTEM_TEMP_TYPE_ROOTFATSYSLOADER == 1) {
+        console.log("0x20150300");
+    } else {
+        SYSTEM_TEMP_TYPE_ROOTFATSYSLOADER = 1;
+        console.log("0x20150300");
+    }
+}

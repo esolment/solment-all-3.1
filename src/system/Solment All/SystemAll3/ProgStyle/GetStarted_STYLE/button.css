@@ -1,0 +1,104 @@
+#button-next-no-active-in-getstarted-GetStarted {
+    background-color: rgb(74, 72, 72);
+    color: white;
+    font-size: 20px;
+    width: 100px;
+    height: 40px;
+    border-radius: 7px;
+    position: fixed;
+    font-family: seguivargetstarted;
+    top: 720px;
+    left: 1170px;
+    cursor: pointer;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#button-next-no-active-in-getstarted-GetStarted-active-GetStarted {
+    background: linear-gradient(120deg, darkmagenta, rgb(158, 9, 143), rgb(46, 26, 155));
+    background-size: 200% 100%;
+    background-position: 100%;
+    transition: background-position .5s;
+    color: white;
+    font-size: 20px;
+    width: 100px;
+    height: 40px;
+    font-family: seguivargetstarted;
+    border-radius: 7px;
+    position: fixed;
+    top: 720px;
+    left: 1170px;
+    cursor: pointer;
+}
+#button-next-no-active-in-getstarted-GetStarted-active-GetStarted:hover {
+    background-position: 0 0;
+}
+#button-next-no-active-in-getstarted-GetStarted-active-GetStarted:active {
+    transition: scale(0.5);
+}
+
+#button-add-layout-in-selection-keyboard-layout-in-GetStarted {
+    background-color: transparent;
+    color: white;
+    font-size: 20px;
+    width: 200px;
+    height: 40px;
+    border-radius: 0px;
+    position: fixed;
+    font-family: seguivargetstarted;
+    border: none;
+    top: 722px;
+    left: 950px;
+    cursor: pointer;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+#button-add-layout-in-selection-keyboard-layout-in-GetStarted:hover {
+    color: rgb(161, 156, 156);
+}
+
+#button-skip-to-skip-set-up-pin-in-GetStarted {
+    background-color: transparent;
+    color: white;
+    font-size: 20px;
+    width: 200px;
+    height: 40px;
+    border-radius: 0px;
+    position: fixed;
+    font-family: seguivargetstarted;
+    border: none;
+    top: 722px;
+    left: 1000px;
+    cursor: pointer;
+    animation: Select-windows-to-language-and-keyboard 1s ease-in-out 1;
+}
+
+#button-skip-to-skip-set-up-pin-in-GetStarted:hover {
+    color: rgb(161, 156, 156);
+}
+
+#button-finish-active-in-getstarted-GetStarted-active-GetStarted {
+    background: linear-gradient(120deg, darkmagenta, rgb(158, 9, 143), rgb(46, 26, 155));
+    background-size: 200% 100%;
+    background-position: 100%;
+    transition: background-position .5s;
+    color: white;
+    font-size: 20px;
+    width: 100px;
+    height: 40px;
+    font-family: seguivargetstarted;
+    border-radius: 7px;
+    position: fixed;
+    top: 500px;
+    left: 700px;
+    cursor: pointer;
+    animation: button-finish-active-in-getstarted-GetStarted-active-GetStarted-ani-Key 0.8s ease-in-out 1;
+}
+@keyframes button-finish-active-in-getstarted-GetStarted-active-GetStarted-ani-Key {
+    from { top: 720px; left: 1170px; }
+    to { top: 500px; left: 700px; }
+}
+#button-finish-active-in-getstarted-GetStarted-active-GetStarted:hover {
+    background-position: 0 0;
+}
+#button-finish-active-in-getstarted-GetStarted-active-GetStarted:active {
+    transition: scale(0.5);
+}
